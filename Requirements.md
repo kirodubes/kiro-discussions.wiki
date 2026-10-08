@@ -15,7 +15,8 @@ The installer checks memory and disk space before it lets you continue.
 
 KiroTux is a Wayland system, so the graphics driver matters more than on X11.
 Pick the right driver in the boot menu: see the NVIDIA question in the [FAQ](FAQ).
-Hardware test results will be added here after release testing.
+
+v26.10.07 was tested on real hardware before release: three desktops and two laptops.
 
 ## Secure Boot
 
