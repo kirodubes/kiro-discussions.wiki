@@ -5,6 +5,11 @@ hardware (screen, Wi-Fi, sound) before you install.
 
 Start the installer from the desktop. It's Calamares, set up for Wayland, with its steps as tabs along the top.
 
+## Installing in a virtual machine
+
+Use QEMU/KVM (virt-manager) with a `virtio` graphics card and 3D acceleration turned on. VirtualBox has problems with the desktop shell; see
+[Known Issues: VirtualBox](Known-Issues#virtualbox-the-desktop-shell-doesnt-show-properly).
+
 ## The steps
 
 1. **Welcome**: language, plus a check of memory and disk space.
