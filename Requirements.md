@@ -14,7 +14,12 @@ The installer checks memory and disk space before it lets you continue.
 ## Graphics
 
 KiroTux is a Wayland system, so the graphics driver matters more than on X11.
-Hardware notes (Intel, AMD, NVIDIA) will be added here after release testing.
+Pick the right driver in the boot menu: see the NVIDIA question in the [FAQ](FAQ).
+Hardware test results will be added here after release testing.
+
+## Secure Boot
+
+Turn Secure Boot off. The ISO isn't signed for it.
 
 ## Virtual machines
 

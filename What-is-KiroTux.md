@@ -1,6 +1,6 @@
 # What is KiroTux
 
-KiroTux is built from Kiro. It uses the same packages, the same repositories and the same rolling Arch Linux base.
+KiroTux is built on Kiro. It uses the same packages, the same repositories and the same rolling Arch Linux base.
 The difference is the ISO itself: an image put together and tested for one Wayland desktop.
 
 ## What you get

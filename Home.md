@@ -1,6 +1,6 @@
 # KiroTux
 
-KiroTux is the Wayland line of [Kiro](https://kiroproject.be), sold as ready-made ISOs.
+KiroTux is built on [Kiro](https://kiroproject.be): the Wayland line of Kiro, sold as ready-made ISOs.
 Each KiroTux ISO boots straight into a tuned Wayland desktop, installs it with a Wayland installer, and comes with
 a premium settings app built for that desktop.
 
