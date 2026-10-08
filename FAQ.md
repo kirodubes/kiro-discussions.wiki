@@ -23,7 +23,7 @@ the Wayland installer and the premium settings app.
 
 ### Where can I buy it?
 
-The shop link will be posted on [Buying and Download](Buying-and-Download) at launch.
+On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350). See [Buying and Download](Buying-and-Download).
 
 ### Is there any telemetry or tracking?
 

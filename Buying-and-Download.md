@@ -2,7 +2,7 @@
 
 KiroTux ISOs are sold through Ko-fi. After buying you receive a download link.
 
-> The shop page, price and download details will be posted here at launch.
+**[Get KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350)**
 
 ## Verify the download
 
