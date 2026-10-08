@@ -1,6 +1,8 @@
 # Buying and Download
 
-KiroTux ISOs are sold through Ko-fi. After buying you receive a download link.
+KiroTux works with donations through Ko-fi: there is no fixed price, but a minimum donation is needed. Give what
+KiroTux is worth to you, and you get the ISO together with the premium settings app and its updates. After your
+donation you receive a download link.
 
 **[Get KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350)**
 
