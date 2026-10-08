@@ -3,22 +3,95 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 In KiroTux Hyprland DMS it opens with **Ctrl+Alt+H**.
 
-## Pages
+The app writes only its own settings file next to the edition's config, so your own config stays untouched and
+you can always go back to the edition defaults.
 
-- **Look**: theme and appearance
-- **Windows**: gaps, borders and window behaviour
-- **Wallpaper**
-- **Keyboard**: layouts and options
-- **Presets**: save and switch complete setups, with undo
-- **Displays**: resolution, scale and layout; changes revert after 15 seconds unless you keep them
-- **Mouse & Touchpad**
-- **Default and startup apps**
-- **Power**
-- **Night light**
-- **Keys**: keyboard shortcuts
+## Look
 
-## Why it helps
+Icons, cursor, font and light or dark style for every GTK app. DankMaterialShell colours your apps from the
+wallpaper; tick the box if you'd rather pick the GTK theme yourself. A banner warns when your settings are out of
+sync, and **Fix all** repairs them in one go.
 
-- Display changes that revert on their own if the screen goes black
-- Presets with undo, so you can experiment safely
-- Settings that stay in sync, instead of tracking down several config files
+![Look](images/premium/look.png)
+
+## Windows
+
+Borders (with gradient), gaps, corner rounding, opacity, blur, shadows and animations. Changes show on your windows
+right away: **Apply** keeps them, **Revert** drops the preview.
+
+![Windows](images/premium/windows.png)
+
+## Wallpaper
+
+Browse the Kiro wallpapers or your Variety downloads and apply one, or step through Variety's collection.
+
+![Wallpaper](images/premium/wallpaper.png)
+
+## Displays
+
+Resolution, refresh rate, scale, rotation and position for every screen. Changes show at once, and if you don't
+confirm within 15 seconds the old settings come back, so a wrong setting never leaves you with a black screen.
+
+![Displays](images/premium/displays.png)
+
+## Mouse & Touchpad
+
+Pointer speed and acceleration, focus follows mouse, natural scrolling, tap to click, ignore the touchpad while
+typing, and keyboard repeat with a field to test it.
+
+![Mouse & Touchpad](images/premium/mouse.png)
+
+## Keyboard
+
+Your keyboard layout, plus an optional second one to switch to with Alt+Shift.
+
+![Keyboard](images/premium/keyboard.png)
+
+## Default apps
+
+Choose the terminal, file manager, web browser and text editor that your keys open.
+
+![Default apps](images/premium/apps.png)
+
+## Startup apps
+
+Apps that open by themselves when you log in.
+
+![Startup apps](images/premium/startup.png)
+
+## App placement
+
+Choose on which screen an app opens.
+
+![App placement](images/premium/placement.png)
+
+## Power
+
+When to lock the screen, turn it off, and go to sleep. The screen is always locked before the computer sleeps.
+
+![Power](images/premium/power.png)
+
+## Night light
+
+A warmer screen in the evening, with a warmth slider. It uses DankMaterialShell's own night mode.
+
+![Night light](images/premium/night.png)
+
+## Keys
+
+Every keyboard shortcut your desktop has right now, with a search box: type "terminal" or "super+shift".
+
+![Keys](images/premium/keys.png)
+
+## Presets
+
+Ready-made window looks (Kiro default, Minimal, Glass, Calm), your own saved looks with import and export, and
+**Undo** for your last changes.
+
+![Presets](images/premium/presets.png)
+
+## Status
+
+What the app detected: the edition, its config file and the shell.
+
+![Status](images/premium/status.png)

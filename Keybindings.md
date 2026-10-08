@@ -2,7 +2,7 @@
 
 These are the default keybindings of KiroTux Hyprland DMS.
 On the desktop, press **Super + Ctrl + S** to show this list.
-The Keys page of the [Premium Settings App](Premium-Settings-App) covers keyboard shortcuts too.
+The Keys page of the [Premium Settings App](Premium-Settings-App) lists every shortcut, with a search box.
 
 ```
 ── 1. Applications & Launchers ────────────────────────────────────────────────
