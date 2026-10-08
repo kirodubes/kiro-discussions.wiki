@@ -11,7 +11,6 @@ Update regularly, and read the output before you confirm.
 ## Premium components
 
 The premium settings app is updated separately and delivered to buyers.
-How that works will be posted here at launch.
 
 ## New ISOs
 
