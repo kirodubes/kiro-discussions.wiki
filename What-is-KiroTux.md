@@ -14,9 +14,9 @@ The difference is the ISO itself: an image put together and tested for one Wayla
 
 ## Editions
 
-| Edition | Desktop | Status |
-|---|---|---|
-| KiroTux Hyprland DMS | Hyprland + DankMaterialShell | first release, in preparation |
+| Edition | Desktop |
+|---|---|
+| KiroTux Hyprland DMS | Hyprland + DankMaterialShell |
 
 More editions follow, each with its own premium settings app.
 
