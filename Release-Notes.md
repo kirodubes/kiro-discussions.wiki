@@ -13,6 +13,6 @@ Arch Linux base, put together and tested as one ISO for one Wayland desktop.
 - **Its own login screen and file-manager setup.**
 - **The premium settings app** (Ctrl + Alt + H) for this desktop. See [Premium Settings App](Premium-Settings-App).
 - **Packages:** `kiro-hyprland-dms` (the desktop config, also free on Kiro), `kirotux-hyprland-premium` (the
-  settings app), `kiro-sddm-simplicity-hyprland` (the login
+  settings app), `kirotux-sddm-simplicity-hyprland` (the login
   screen), `kirotux-thunar`.
 - **Versions:** Hyprland 0.56.2, DankMaterialShell 1.6.2, kernels `linux` 7.2.9 and `linux-lts` 6.18.55.
