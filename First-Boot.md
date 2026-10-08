@@ -1,0 +1,23 @@
+# First Boot
+
+Log in on the KiroTux login screen. You land in Hyprland with DankMaterialShell.
+
+## The first five keys to know
+
+| Keys | What it does |
+|---|---|
+| Super + Return | Terminal |
+| Super + D | Launch apps |
+| Super + S | Control center |
+| Ctrl + Alt + H | Premium settings app |
+| Super + Ctrl + S | Show all keybindings |
+
+The full list is on [Keybindings](Keybindings).
+
+## Things to do first
+
+1. **Update the system** in a terminal: `sudo pacman -Syu`. See [Updating](Updating).
+2. **Check the keyboard layout.** The default is `us,be`. Change it on the Keyboard page of the
+   [Premium Settings App](Premium-Settings-App).
+3. **Set up your displays** on the Displays page. Changes revert after 15 seconds unless you keep them.
+4. **Pick a look** on the Look and Wallpaper pages, then save it as a preset.

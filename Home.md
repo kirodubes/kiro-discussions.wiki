@@ -1,1 +1,34 @@
-Welcome to the kiro-discussions wiki!
+# KiroTux
+
+KiroTux is the Wayland line of [Kiro](https://kiroproject.be), sold as ready-made ISOs.
+Each KiroTux ISO boots straight into a tuned Wayland desktop, installs it with a Wayland installer, and comes with
+a premium settings app built for that desktop.
+
+The first edition is **KiroTux Hyprland DMS**: Hyprland with DankMaterialShell.
+
+> **Status:** in preparation. Price, shop link and release date will be posted here and on the
+> [YouTube channel](https://www.youtube.com/@ErikDubois).
+
+## Getting started
+
+- [What is KiroTux](What-is-KiroTux)
+- [Free Kiro vs KiroTux](Free-Kiro-vs-KiroTux)
+- [Requirements](Requirements)
+- [Buying and Download](Buying-and-Download)
+- [Installation](Installation)
+- [First Boot](First-Boot)
+
+## Using KiroTux
+
+- [Edition: Hyprland DMS](Edition-Hyprland-DMS)
+- [Premium Settings App](Premium-Settings-App)
+- [Keybindings](Keybindings)
+- [Updating](Updating)
+
+## Help and news
+
+- [FAQ](FAQ)
+- [Known Issues](Known-Issues)
+- [Release Notes](Release-Notes)
+- [Gallery](Gallery)
+- [YouTube Videos](YouTube-Videos)

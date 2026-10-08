@@ -1,0 +1,13 @@
+# Known Issues
+
+## VirtualBox: the desktop shell doesn't show properly
+
+DankMaterialShell needs proper 3D acceleration. In VirtualBox the bar can be missing, or the graphics can break,
+depending on the graphics controller.
+
+**Use QEMU/KVM instead** (virt-manager), with a `virtio` graphics card and 3D acceleration turned on.
+
+---
+
+More issues will be listed here as they are found. Report a problem on the
+[Discussions board](https://github.com/kirodubes/kiro-discussions/discussions).
