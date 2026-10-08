@@ -4,7 +4,7 @@
 - [What is KiroTux](What-is-KiroTux)
 - [Free Kiro vs KiroTux](Free-Kiro-vs-KiroTux)
 - [Requirements](Requirements)
-- [Buying and Download](Buying-and-Download)
+- [Donate and Download](Donate-and-Download)
 - [Installation](Installation)
 - [First Boot](First-Boot)
 

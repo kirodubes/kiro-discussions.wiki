@@ -10,9 +10,9 @@ people ask most.
 
 ### Is Kiro still free?
 
-Yes. Kiro and its desktop configs stay free. KiroTux is a separate, paid ISO line.
+Yes. Kiro and its desktop configs stay free. KiroTux is a separate ISO line that you get with a donation.
 
-### What do I pay for?
+### What does my donation get me?
 
 The ready-made, tested Wayland ISO and the premium settings app. See [Free Kiro vs KiroTux](Free-Kiro-vs-KiroTux).
 
@@ -21,9 +21,9 @@ The ready-made, tested Wayland ISO and the premium settings app. See [Free Kiro 
 Yes. On Kiro, install the `kiro-hyprland-dms` package. You get the same desktop without the Wayland live session,
 the Wayland installer and the premium settings app.
 
-### Where can I buy it?
+### Where do I get it?
 
-On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350). See [Buying and Download](Buying-and-Download).
+On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350). See [Donate and Download](Donate-and-Download).
 
 ### Is there any telemetry or tracking?
 

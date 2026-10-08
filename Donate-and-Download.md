@@ -1,4 +1,4 @@
-# Buying and Download
+# Donate and Download
 
 KiroTux works with donations through Ko-fi: there is no fixed price, but a minimum donation is needed. Give what
 KiroTux is worth to you, and you get the ISO together with the premium settings app and its updates. After your

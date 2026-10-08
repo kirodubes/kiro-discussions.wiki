@@ -3,7 +3,7 @@
 Kiro stays free. The Hyprland DMS desktop config (`kiro-hyprland-dms`) stays free as well, and any Kiro user can
 install it with one package.
 
-So what do you pay for? The ready-made, tested ISO and the premium settings app.
+So what does your donation get you? The ready-made, tested ISO and the premium settings app.
 
 | | Free Kiro + `kiro-hyprland-dms` | KiroTux Hyprland DMS |
 |---|---|---|
@@ -18,7 +18,7 @@ So what do you pay for? The ready-made, tested ISO and the premium settings app.
 
 Yes. You get the same desktop. You miss the Wayland live session, the Wayland installer and the premium settings app.
 
-## Why sell an ISO of free software?
+## Why ask a donation for an ISO of free software?
 
-The code is free software and stays that way. KiroTux sells the work of putting it together, testing it, and the
-premium settings app, which is new code.
+The code is free software and stays that way. Your donation supports the work of putting it together, testing it,
+and the premium settings app, which is new code.

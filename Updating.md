@@ -10,7 +10,7 @@ Update regularly, and read the output before you confirm.
 
 ## Premium components
 
-The premium settings app is updated separately and delivered to buyers.
+The premium settings app is updated separately and delivered to donors.
 
 ## New ISOs
 

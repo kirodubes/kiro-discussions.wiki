@@ -1,20 +1,20 @@
 # KiroTux
 
-KiroTux is built on [Kiro](https://kiroproject.be): the Wayland line of Kiro, sold as ready-made ISOs.
+KiroTux is built on [Kiro](https://kiroproject.be): the Wayland line of Kiro, ready-made ISOs you get with a donation.
 Each KiroTux ISO boots straight into a tuned Wayland desktop, installs it with a Wayland installer, and comes with
 a premium settings app built for that desktop.
 
 The first edition is **KiroTux Hyprland DMS**: Hyprland with DankMaterialShell.
 
 > **First release:** v26.10.07, October 7, 2026. See [Release Notes](Release-Notes) for what is in it and
-> [Buying and Download](Buying-and-Download) to get it.
+> [Donate and Download](Donate-and-Download) to get it.
 
 ## Getting started
 
 - [What is KiroTux](What-is-KiroTux)
 - [Free Kiro vs KiroTux](Free-Kiro-vs-KiroTux)
 - [Requirements](Requirements)
-- [Buying and Download](Buying-and-Download)
+- [Donate and Download](Donate-and-Download)
 - [Installation](Installation)
 - [First Boot](First-Boot)
 

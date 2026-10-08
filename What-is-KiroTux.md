@@ -10,7 +10,7 @@ The difference is the ISO itself: an image put together and tested for one Wayla
 - **A Wayland-only package set.** No X11 desktops on the image, configured for Wayland from the first boot.
 - **Its own login screen and file-manager setup.**
 - **The premium settings app** for that desktop. See [Premium Settings App](Premium-Settings-App).
-- **Updates for buyers** of the premium components.
+- **Updates for donors** of the premium components.
 
 ## Editions
 
