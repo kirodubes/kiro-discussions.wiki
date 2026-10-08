@@ -1,8 +1,8 @@
 # Edition: Hyprland DMS
 
-**Hyprland** is a tiling Wayland compositor with smooth animations.
-**DankMaterialShell (DMS)** is the desktop shell on top of it: the bar, app launcher, control center, notification
-center, clipboard history and lock screen.
+**[Hyprland](https://github.com/hyprwm/Hyprland)** is a tiling Wayland compositor with smooth animations.
+**[DankMaterialShell (DMS)](https://github.com/AvengeMedia/DankMaterialShell)** is the desktop shell on top of it:
+the bar, app launcher, control center, notification center, clipboard history and lock screen.
 
 ## What's on the desktop
 
@@ -23,3 +23,10 @@ Super + Shift + Space toggles floating, Super + F goes fullscreen, and Super + G
 There are ten workspaces (Super + 1 to 0) and a scratchpad (Super + U).
 
 All keys are on [Keybindings](Keybindings).
+
+## Upstream projects
+
+KiroTux packages and configures these projects; their own docs go deeper.
+
+- Hyprland: [GitHub](https://github.com/hyprwm/Hyprland) · [Hyprland wiki](https://wiki.hyprland.org/)
+- DankMaterialShell: [GitHub](https://github.com/AvengeMedia/DankMaterialShell)
