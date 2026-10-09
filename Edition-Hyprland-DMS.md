@@ -28,5 +28,6 @@ All keys are on [Keybindings](Keybindings).
 
 KiroTux packages and configures these projects; their own docs go deeper.
 
-- Hyprland: [GitHub](https://github.com/hyprwm/Hyprland) · [Hyprland wiki](https://wiki.hyprland.org/)
-- DankMaterialShell: [GitHub](https://github.com/AvengeMedia/DankMaterialShell)
+- Hyprland: [GitHub](https://github.com/hyprwm/Hyprland) · [Hyprland wiki](https://wiki.hypr.land)
+- DankMaterialShell: [GitHub](https://github.com/AvengeMedia/DankMaterialShell) · [Dank Linux docs](https://danklinux.com/docs)
+- Arch Wiki: [Hyprland](https://wiki.archlinux.org/title/Hyprland)

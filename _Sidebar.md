@@ -21,6 +21,12 @@
 - [Gallery](Gallery)
 - [YouTube Videos](YouTube-Videos)
 
+**Upstream docs**
+- [Hyprland wiki](https://wiki.hypr.land)
+- [Arch Wiki: Hyprland](https://wiki.archlinux.org/title/Hyprland)
+- [DMS docs](https://danklinux.com/docs)
+- [DMS on GitHub](https://github.com/AvengeMedia/DankMaterialShell)
+
 **Kiro**
 - [Website](https://kiroproject.be)
 - [Discussions](https://github.com/kirodubes/kiro-discussions/discussions)
