@@ -21,5 +21,7 @@ grows; there is no fixed schedule. To get the latest version, log in to Ko-fi, o
 Your donation also covers every new KiroTux Hyprland DMS ISO, from the same Ko-fi purchase. Only an ISO that is
 substantially different, such as a new edition with another desktop, is a separate product.
 
+A new ISO comes out roughly every 4 to 6 months, as work allows.
+
 You don't need a new ISO to stay up to date: an installed system updates with `pacman`.
 New ISOs are for new installations. See [Release Notes](Release-Notes).
