@@ -9,6 +9,8 @@ The first edition is **KiroTux Hyprland DMS**: Hyprland with DankMaterialShell.
 > **Current release:** v26.10.08, October 8, 2026 (first release: v26.10.07). See [Release Notes](Release-Notes)
 > for what is in it and [Donate and Download](Donate-and-Download) to get it.
 
+**Watch the launch video:** [KIROTUX 001: Meet KiroTux](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
+
 ## Getting started
 
 - [What is KiroTux](What-is-KiroTux)
