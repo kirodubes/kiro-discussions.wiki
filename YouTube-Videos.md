@@ -6,8 +6,10 @@ Newest first. Total running time: 26:14.
 
 ## KIROTUX 004: Hyprland settings app tour (9:00)
 
-A tour of the premium settings app: set up KiroTux Hyprland DMS with clicks instead of config files.
-See [Premium Settings App](Premium-Settings-App).
+A menu-by-menu tour of the premium settings app, the main reason to get the ISO. It covers the look (GTK and Qt
+theming, icons, cursors, fonts), window borders and gaps, wallpapers, a dual-monitor layout that reverts itself if
+something goes wrong, mouse and keyboard, default and startup apps, app placement per screen, power, night light,
+keys and one-click presets. See [Premium Settings App](Premium-Settings-App).
 
 [![KIROTUX 004: Hyprland settings app tour](https://i.ytimg.com/vi/3MFVJs5AXYY/hqdefault.jpg)](https://www.youtube.com/watch?v=3MFVJs5AXYY)
 
@@ -15,7 +17,10 @@ https://www.youtube.com/watch?v=3MFVJs5AXYY
 
 ## KIROTUX 003: KiroTux Hyprland DMS first look (6:21)
 
-The first login after the install: the welcome screen and DankMaterialShell on Wayland. See [First Boot](First-Boot).
+The first login after the install. It shows the lean, Wayland-only app list, the welcome screen and the DMS
+settings (plugins, displays, colors, notifications, bar style). It also shows Variety wallpapers (Alt + N), the DMS
+panels (Super + S, Super + Shift + S) and the premium app (Ctrl + Alt + H). DMS is made by another developer,
+so check its GitHub documentation for DMS features. See [First Boot](First-Boot).
 
 [![KIROTUX 003: KiroTux Hyprland DMS first look](https://i.ytimg.com/vi/eARHii6V8t0/hqdefault.jpg)](https://www.youtube.com/watch?v=eARHii6V8t0)
 
@@ -23,7 +28,9 @@ https://www.youtube.com/watch?v=eARHii6V8t0
 
 ## KIROTUX 002: How to install KiroTux Hyprland DMS (6:19)
 
-The full Calamares install, start to finish. It works offline, so you don't need Wi-Fi.
+The full install, start to finish. It explains each boot menu line (AMD/Intel/VMs, NVIDIA, older NVIDIA,
+linux-lts) and boots straight into a default Hyprland DMS desktop. From there it runs the familiar Calamares
+install, which works completely offline. For testing in a VM, use virt-manager with QEMU rather than VirtualBox.
 See [Installation](Installation).
 
 [![KIROTUX 002: How to install KiroTux Hyprland DMS](https://i.ytimg.com/vi/u4LRuC3Y8Vk/hqdefault.jpg)](https://www.youtube.com/watch?v=u4LRuC3Y8Vk)
@@ -32,7 +39,10 @@ https://www.youtube.com/watch?v=u4LRuC3Y8Vk
 
 ## KIROTUX 001: Meet KiroTux (4:34)
 
-A Wayland-only Arch ISO with Hyprland and DankMaterialShell: the launch video.
+The launch video. KiroTux is Kiro on Wayland: an Arch ISO with Hyprland and DankMaterialShell, its own theming
+and a desktop that's finished on first boot. Each KiroTux ISO ships a premium settings app that makes things like a
+dual-monitor setup a few clicks. Kiro itself stays free; KiroTux is a donation on Ko-fi, see
+[Donate and Download](Donate-and-Download).
 
 [![KIROTUX 001: Meet KiroTux](https://i.ytimg.com/vi/-Cb_iqy3rZg/hqdefault.jpg)](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
 
