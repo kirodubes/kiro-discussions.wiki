@@ -6,8 +6,8 @@ a premium settings app built for that desktop.
 
 The first edition is **KiroTux Hyprland DMS**: Hyprland with DankMaterialShell.
 
-> **First release:** v26.10.07, October 7, 2026. See [Release Notes](Release-Notes) for what is in it and
-> [Donate and Download](Donate-and-Download) to get it.
+> **Current release:** v26.10.08, October 8, 2026 (first release: v26.10.07). See [Release Notes](Release-Notes)
+> for what is in it and [Donate and Download](Donate-and-Download) to get it.
 
 ## Getting started
 
