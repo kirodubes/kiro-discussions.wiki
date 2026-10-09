@@ -2,7 +2,19 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 26:14.
+Newest first. Total running time: 43:33.
+
+## KIROTUX 005: Rice Hyprland with DankMaterialShell (17:19)
+
+Theming the desktop without touching a config file. It covers the lean 4 GB ISO and its essential apps, Variety
+wallpaper keys (Alt + N, Alt + P, Alt + F) and the keybindings list (Super + Ctrl + S). In DMS it shows bar styles,
+wallpapers per monitor and per light/dark mode, transitions, Material You colors from your wallpaper, blur and
+animations, cursors, weather, workspaces, the dock and the launcher. It ends with where the premium app fits next to
+DMS. For DMS questions, see the Dank Linux documentation.
+
+[![KIROTUX 005: Rice Hyprland with DankMaterialShell](https://i.ytimg.com/vi/8wZdRvPMFXQ/hqdefault.jpg)](https://www.youtube.com/watch?v=8wZdRvPMFXQ)
+
+https://www.youtube.com/watch?v=8wZdRvPMFXQ
 
 ## KIROTUX 004: Hyprland settings app tour (9:00)
 
