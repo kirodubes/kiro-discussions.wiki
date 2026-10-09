@@ -10,7 +10,7 @@ Theming the desktop without touching a config file. It covers the lean 4 GB ISO 
 wallpaper keys (Alt + N, Alt + P, Alt + F) and the keybindings list (Super + Ctrl + S). In DMS it shows bar styles,
 wallpapers per monitor and per light/dark mode, transitions, Material You colors from your wallpaper, blur and
 animations, cursors, weather, workspaces, the dock and the launcher. It ends with where the premium app fits next to
-DMS. For DMS questions, see the Dank Linux documentation.
+DMS. For DMS questions, see the [Dank Linux documentation](https://danklinux.com/docs).
 
 [![KIROTUX 005: Rice Hyprland with DankMaterialShell](https://i.ytimg.com/vi/8wZdRvPMFXQ/hqdefault.jpg)](https://www.youtube.com/watch?v=8wZdRvPMFXQ)
 
@@ -32,7 +32,7 @@ https://www.youtube.com/watch?v=3MFVJs5AXYY
 The first login after the install. It shows the lean, Wayland-only app list, the welcome screen and the DMS
 settings (plugins, displays, colors, notifications, bar style). It also shows Variety wallpapers (Alt + N), the DMS
 panels (Super + S, Super + Shift + S) and the premium app (Ctrl + Alt + H). DMS is made by another developer,
-so check its GitHub documentation for DMS features. See [First Boot](First-Boot).
+so check its [GitHub page](https://github.com/AvengeMedia/DankMaterialShell) for DMS features. See [First Boot](First-Boot).
 
 [![KIROTUX 003: KiroTux Hyprland DMS first look](https://i.ytimg.com/vi/eARHii6V8t0/hqdefault.jpg)](https://www.youtube.com/watch?v=eARHii6V8t0)
 
