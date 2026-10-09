@@ -8,7 +8,7 @@ sudo pacman -Syu
 
 Update regularly, and read the output before you confirm.
 
-System updates through `pacman` are free for everyone, always.
+System updates through `pacman` come from the same repositories as Kiro, and they are never held back.
 
 ## Premium components
 
