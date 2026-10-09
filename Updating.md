@@ -16,6 +16,14 @@ Your donation covers every update to the premium settings app for KiroTux Hyprla
 grows; there is no fixed schedule. To get the latest version, log in to Ko-fi, open your purchase under
 **Payment History**, and download what is there now.
 
+The update is a package file. Install it from the folder you downloaded it to:
+
+```
+sudo pacman -U kirotux-hyprland-premium-*.pkg.tar.zst
+```
+
+Your own settings stay as they are; restart the app (Ctrl + Alt + H) to use the new version.
+
 ## New ISOs
 
 Your donation also covers every new KiroTux Hyprland DMS ISO, from the same Ko-fi purchase. Only an ISO that is
