@@ -97,6 +97,11 @@ Yes. **firewalld** is enabled on the installed system, with **firewall-config** 
 Yes. **tuned** is enabled and works through the standard power-profiles interface, so you can switch between
 balanced, performance and power saving from the desktop.
 
+### `dms doctor` says "dms.service: Disabled". Is that a problem?
+
+No. KiroTux doesn't use the systemd user service: Hyprland starts the shell itself (`dms run`) when you log in.
+Leave `dms.service` disabled.
+
 ### Can I install other desktops?
 
 The Arch Linux Tweak Tool (ATT) is included and can install other desktops. KiroTux is set up for its own Wayland
