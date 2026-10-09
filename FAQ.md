@@ -79,6 +79,8 @@ If you want zero maintenance, this isn't for you.
 
 ### How do updates work?
 
+The system updates with `pacman`, free for everyone. Your donation covers every update to the premium settings app
+and every new ISO of this edition; a new ISO comes out roughly every 4 to 6 months, as work allows.
 See [Updating](Updating).
 
 ### What if an update breaks something?
