@@ -102,6 +102,13 @@ balanced, performance and power saving from the desktop.
 No. KiroTux doesn't use the systemd user service: Hyprland starts the shell itself (`dms run`) when you log in.
 Leave `dms.service` disabled.
 
+### `dms doctor` mentions XDG_MENU_PREFIX and Dolphin. Do I need to fix that?
+
+No. The warning is only about **Dolphin**, the KDE file manager: its "Open with" list can be empty under
+Hyprland. KiroTux uses Thunar and doesn't ship Dolphin, so you can ignore it. If you install Dolphin yourself and
+its "Open with" list is empty, follow the hint in the warning: set `XDG_MENU_PREFIX=plasma-` in the Hyprland
+environment.
+
 ### Can I install other desktops?
 
 The Arch Linux Tweak Tool (ATT) is included and can install other desktops. KiroTux is set up for its own Wayland
