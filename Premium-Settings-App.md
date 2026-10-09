@@ -25,6 +25,11 @@ right away: **Apply** keeps them, **Revert** drops the preview.
 
 Browse the Kiro wallpapers or your Variety downloads and apply one, or step through Variety's collection.
 
+> **No wallpapers here?** The Variety collection stays empty until Variety has run once. Press **Alt + N**:
+> Variety starts, downloads wallpapers from [Wallhaven](https://wallhaven.cc) and sets the next one. You need an
+> internet connection, and the first one can take a few seconds. Press Alt + N again any time for a new one.
+> All Variety shortcuts are on the [Keybindings](Keybindings) page.
+
 ![Wallpaper](images/premium/wallpaper.png)
 
 ## Displays

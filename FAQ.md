@@ -102,6 +102,12 @@ balanced, performance and power saving from the desktop.
 The Arch Linux Tweak Tool (ATT) is included and can install other desktops. KiroTux is set up for its own Wayland
 desktop, though, and the premium settings app only covers that desktop.
 
+### I don't see any wallpapers. What do I do?
+
+Press **Alt + N**. Variety starts, downloads wallpapers from [Wallhaven](https://wallhaven.cc) and sets the next
+one. After that they also show up on the Wallpaper page of the [Premium Settings App](Premium-Settings-App).
+See [Keybindings](Keybindings) for the other Variety shortcuts.
+
 ## Help
 
 ### Where do I ask questions?
