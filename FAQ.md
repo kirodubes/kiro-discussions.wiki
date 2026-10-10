@@ -16,6 +16,12 @@ Yes. Kiro and its desktop configs stay free. KiroTux is a separate ISO line that
 
 The ready-made, tested Wayland ISO and the premium settings app. See [Free Kiro vs KiroTux](Free-Kiro-vs-KiroTux).
 
+### I'm a YouTube or Patreon member. Do I get the ISO?
+
+No. Memberships support Kiro itself, the videos and the open code. KiroTux has its own donation:
+you choose how much you give (there is a minimum), and you get the ISO plus the premium settings
+app and its updates. See [Donate and Download](Donate-and-Download).
+
 ### Can I get the same desktop for free?
 
 Yes. On Kiro, install the `kiro-hyprland-dms` package. You get the same desktop without the Wayland live session,
