@@ -12,21 +12,25 @@ System updates through `pacman` come from the same repositories as Kiro, and the
 
 ## Premium components
 
-Your donation covers every update to the premium settings app for KiroTux Hyprland DMS. Updates come as the app
-grows; there is no fixed schedule. To get the latest version, log in to Ko-fi, open your purchase under
-**Payment History**, and download what is there now.
+Your donation covers every update to the premium settings app of your edition. Updates come as the app grows;
+there is no fixed schedule, and KiroTux News on your desktop tells you when one is ready. Open the download link you
+got with your donation (on Ko-fi under **Payment History**): the newest package is in the app's folder there
+(`kirotux-hyprland-premium` or `kirotux-niri-premium`), with a README. The last 3 versions stay there, so you can
+go back if an update doesn't suit you.
 
 The update is a package file. Install it from the folder you downloaded it to:
 
 ```
-sudo pacman -U kirotux-hyprland-premium-*.pkg.tar.zst
+sudo pacman -U kirotux-hyprland-premium-26.10-16-any.pkg.tar.zst
 ```
+
+Use the real file name; for niri it starts with `kirotux-niri-premium-`.
 
 Your own settings stay as they are; restart the app (Ctrl + Alt + H) to use the new version.
 
 ## New ISOs
 
-Your donation also covers every new KiroTux Hyprland DMS ISO, from the same Ko-fi purchase. Only an ISO that is
+Your donation also covers every new ISO of your edition, through the same download link. Only an ISO that is
 substantially different, such as a new edition with another desktop, is a separate product.
 
 A new ISO comes out roughly every 4 to 6 months, as work allows.

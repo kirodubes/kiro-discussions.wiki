@@ -10,8 +10,10 @@
 
 **Using KiroTux**
 - [Edition: Hyprland DMS](Edition-Hyprland-DMS)
+- [Edition: Niri DMS](Edition-Niri-DMS)
 - [Premium Settings App](Premium-Settings-App)
-- [Keybindings](Keybindings)
+- [Keybindings: Hyprland DMS](Keybindings)
+- [Keybindings: Niri DMS](Keybindings-Niri-DMS)
 - [Updating](Updating)
 
 **Help and news**
@@ -24,6 +26,7 @@
 **Upstream docs**
 - [Hyprland wiki](https://wiki.hypr.land)
 - [Arch Wiki: Hyprland](https://wiki.archlinux.org/title/Hyprland)
+- [niri wiki](https://github.com/YaLTeR/niri/wiki)
 - [DMS docs](https://danklinux.com/docs)
 - [DMS on GitHub](https://github.com/AvengeMedia/DankMaterialShell)
 

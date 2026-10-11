@@ -4,10 +4,11 @@ KiroTux is built on [Kiro](https://kiroproject.be): the Wayland line of Kiro, re
 Each KiroTux ISO boots straight into a tuned Wayland desktop, installs it with a Wayland installer, and comes with
 a premium settings app built for that desktop.
 
-The first edition is **KiroTux Hyprland DMS**: Hyprland with DankMaterialShell.
+Two editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell) and **KiroTux Niri DMS** (niri with
+DankMaterialShell).
 
-> **Current release:** v26.10.08, October 8, 2026 (first release: v26.10.07). See [Release Notes](Release-Notes)
-> for what is in it and [Donate and Download](Donate-and-Download) to get it.
+> **Current releases:** Hyprland DMS v26.10.08 (October 8, 2026) and Niri DMS v26.10.11 (October 11, 2026, the
+> first niri release). See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
 
 **Watch the launch video:** [KIROTUX 001: Meet KiroTux](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
 
@@ -23,8 +24,10 @@ The first edition is **KiroTux Hyprland DMS**: Hyprland with DankMaterialShell.
 ## Using KiroTux
 
 - [Edition: Hyprland DMS](Edition-Hyprland-DMS)
+- [Edition: Niri DMS](Edition-Niri-DMS)
 - [Premium Settings App](Premium-Settings-App)
-- [Keybindings](Keybindings)
+- [Keybindings: Hyprland DMS](Keybindings)
+- [Keybindings: Niri DMS](Keybindings-Niri-DMS)
 - [Updating](Updating)
 
 ## Help and news

@@ -1,7 +1,8 @@
 # Premium Settings App
 
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
-In KiroTux Hyprland DMS it opens with **Ctrl+Alt+H**.
+It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, Kirotux Niri Premium in
+KiroTux Niri DMS. Both have the same pages; the niri app shows only what niri supports (no blur).
 
 The app writes only its own settings file next to the edition's config, so your own config stays untouched and
 you can always go back to the edition defaults.

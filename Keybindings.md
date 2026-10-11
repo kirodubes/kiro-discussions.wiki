@@ -1,6 +1,7 @@
 # Keybindings
 
-These are the default keybindings of KiroTux Hyprland DMS.
+These are the default keybindings of KiroTux Hyprland DMS. For KiroTux Niri DMS, see
+[Keybindings: Niri DMS](Keybindings-Niri-DMS).
 On the desktop, press **Super + Ctrl + S** to show this list.
 The Keys page of the [Premium Settings App](Premium-Settings-App) lists every shortcut, with a search box.
 

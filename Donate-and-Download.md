@@ -1,21 +1,24 @@
 # Donate and Download
 
-KiroTux works with donations through Ko-fi: there is no fixed price, but a minimum donation is needed. Give what
+KiroTux works with donations through Ko-fi: you choose the amount, above a minimum donation. Give what
 KiroTux is worth to you, and you get the ISO together with the premium settings app. Your donation covers every
 update to the app and every new ISO of this edition; see [Updating](Updating). After your donation you receive a
 download link.
 
-**[Get KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350)**
+Each edition is its own donation:
+
+- **[Get KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350)**
+- **[Get KiroTux Niri DMS on Ko-fi](https://ko-fi.com/s/b8f11814a2)**
 
 ## Verify the download
 
 Every ISO comes with a SHA256 checksum. Check it before you write the ISO to a USB stick:
 
 ```
-sha256sum kirotux-hyprland-dms-*.iso
+sha256sum -c kirotux-*.iso.sha256
 ```
 
-Compare the output with the checksum that comes with the download.
+Run it in the folder with the ISO and its `.sha256` file; it prints `OK` when the download is good.
 
 ## Write it to a USB stick
 

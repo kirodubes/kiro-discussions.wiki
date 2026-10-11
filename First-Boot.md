@@ -1,6 +1,6 @@
 # First Boot
 
-Log in on the KiroTux login screen. You land in Hyprland with DankMaterialShell.
+Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or niri, with DankMaterialShell.
 
 ## The first five keys to know
 
