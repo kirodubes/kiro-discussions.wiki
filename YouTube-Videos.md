@@ -2,7 +2,17 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 43:33.
+Newest first. Total running time: 44:51.
+
+## KIROTUX 006: Niri scrolling tiling on KiroTux (1:18)
+
+A short look at the second KiroTux edition: niri's scrolling tiling, DankMaterialShell, and Kirotux Niri Premium,
+the settings app for this desktop. See [Edition: Niri DMS](Edition-Niri-DMS) and
+[get it on Ko-fi](https://ko-fi.com/s/b8f11814a2).
+
+[![KIROTUX 006: Niri scrolling tiling on KiroTux](https://i.ytimg.com/vi/3NOkXQFlZxY/hqdefault.jpg)](https://www.youtube.com/watch?v=3NOkXQFlZxY)
+
+https://www.youtube.com/watch?v=3NOkXQFlZxY
 
 ## KIROTUX 005: Rice Hyprland with DankMaterialShell (17:19)
 
