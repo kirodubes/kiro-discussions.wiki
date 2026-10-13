@@ -1,6 +1,6 @@
 # Gallery
 
-Screenshots of KiroTux Hyprland DMS, taken on real hardware.
+Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms).
 
 ## DMS colors follow your wallpaper
 
@@ -23,5 +23,16 @@ Out of the box DMS uses a fixed color theme. To get this behavior, choose the dy
 | Dashboard, night sky | App launcher, sea blue |
 
 Wallpapers come from Variety's default sources (Wallhaven) and belong to their artists.
+
+## Niri DMS
+
+The same DankMaterialShell, on the niri scrolling-tiling compositor. See [Edition: Niri DMS](Edition-Niri-DMS).
+
+| | |
+|---|---|
+| ![Desktop and quick settings](images/gallery/09-niri-desktop.jpg) | ![App launcher](images/gallery/10-niri-launcher.jpg) |
+| Desktop and quick settings | App launcher (Super + D) |
+| ![GTK theme with Kirotux Niri Premium](images/gallery/11-niri-gtk-theme.jpg) | |
+| Kirotux Niri Premium applying a GTK theme to Thunar | |
 
 More screenshots are on [Premium Settings App](Premium-Settings-App).

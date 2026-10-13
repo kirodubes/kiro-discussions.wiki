@@ -5,6 +5,10 @@ columns on an endless strip you scroll through, so a new window never squeezes t
 **[DankMaterialShell (DMS)](https://github.com/AvengeMedia/DankMaterialShell)** is the desktop shell on top of it:
 the bar, app launcher, control center, notification center, clipboard history and lock screen.
 
+![KiroTux Niri DMS desktop with the settings and the control center open](images/desktop/niri-dms.webp)
+
+More screenshots in the [Gallery](Gallery#niri-dms).
+
 **[Get KiroTux Niri DMS on Ko-fi](https://ko-fi.com/s/b8f11814a2)**
 
 **Watch:** KIROTUX 006: Niri scrolling tiling on KiroTux (1:18)
