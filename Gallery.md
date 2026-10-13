@@ -32,7 +32,7 @@ The same DankMaterialShell, on the niri scrolling-tiling compositor. See [Editio
 |---|---|
 | ![Desktop and quick settings](images/gallery/09-niri-desktop.jpg) | ![App launcher](images/gallery/10-niri-launcher.jpg) |
 | Desktop and quick settings | App launcher (Super + D) |
-| ![GTK theme with Kirotux Niri Premium](images/gallery/11-niri-gtk-theme.jpg) | ![DMS settings and control center](images/gallery/12-niri-settings.jpg) |
+| ![GTK theme with Kirotux Niri Premium](images/gallery/11-niri-gtk-theme.jpg) | ![DMS settings and control center](images/gallery/12-niri-dms-settings.jpg) |
 | Kirotux Niri Premium applying a GTK theme to Thunar | DMS settings (Super + Shift + S) and control center |
 
 More screenshots are on [Premium Settings App](Premium-Settings-App).
