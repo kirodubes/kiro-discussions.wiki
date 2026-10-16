@@ -72,6 +72,8 @@ The fixed DMS theme in a dark and a light setup, with everyday apps, two columns
 | Volume control and this wiki in Firefox | Package manager and the Kiro keybindings app (Super + Ctrl + S) |
 | ![Meld and keybindings.txt](images/gallery/37-niri-light-meld-keybindings.jpg) | ![DMS dashboard, wallpaper tab](images/gallery/38-niri-light-dashboard.jpg) |
 | Meld, keybindings.txt in Sublime Text | DMS dashboard, wallpaper tab, over Fish Tweak Tool |
+| ![Arch Linux Tweak Tool and the keybindings](images/gallery/39-niri-dark-att-keybindings.jpg) | ![Arch Linux Tweak Tool and Thunar](images/gallery/40-niri-light-att-thunar.jpg) |
+| Arch Linux Tweak Tool and keybindings.txt in Alacritty (dark) | Arch Linux Tweak Tool and Thunar (light) |
 
 ## Hyprland Noctalia
 
