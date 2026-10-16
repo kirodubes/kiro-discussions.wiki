@@ -13,14 +13,18 @@ Icons, cursor, font and light or dark style for every GTK app. DankMaterialShell
 wallpaper; tick the box if you'd rather pick the GTK theme yourself. A banner warns when your settings are out of
 sync, and **Fix all** repairs them in one go.
 
-![Look](images/premium/look.png)
+| Hyprland | Niri |
+|---|---|
+| ![Look — Hyprland](images/premium/look.png) | ![Look — Niri](images/premium/niri/look.png) |
 
 ## Windows
 
 Borders (with gradient), gaps, corner rounding, opacity, blur, shadows and animations. Changes show on your windows
 right away: **Apply** keeps them, **Revert** drops the preview.
 
-![Windows](images/premium/windows.png)
+| Hyprland | Niri |
+|---|---|
+| ![Windows — Hyprland](images/premium/windows.png) | ![Windows — Niri](images/premium/niri/windows.png) |
 
 ## Wallpaper
 
@@ -31,73 +35,97 @@ Browse the Kiro wallpapers or your Variety downloads and apply one, or step thro
 > internet connection, and the first one can take a few seconds. Press Alt + N again any time for a new one.
 > All Variety shortcuts are on the [Keybindings](Keybindings) page.
 
-![Wallpaper](images/premium/wallpaper.png)
+| Hyprland | Niri |
+|---|---|
+| ![Wallpaper — Hyprland](images/premium/wallpaper.png) | ![Wallpaper — Niri](images/premium/niri/wallpaper.png) |
 
 ## Displays
 
 Resolution, refresh rate, scale, rotation and position for every screen. Changes show at once, and if you don't
 confirm within 15 seconds the old settings come back, so a wrong setting never leaves you with a black screen.
 
-![Displays](images/premium/displays.png)
+| Hyprland | Niri |
+|---|---|
+| ![Displays — Hyprland](images/premium/displays.png) | ![Displays — Niri](images/premium/niri/displays.png) |
 
 ## Mouse & Touchpad
 
 Pointer speed and acceleration, focus follows mouse, natural scrolling, tap to click, ignore the touchpad while
 typing, and keyboard repeat with a field to test it.
 
-![Mouse & Touchpad](images/premium/mouse.png)
+| Hyprland | Niri |
+|---|---|
+| ![Mouse & Touchpad — Hyprland](images/premium/mouse.png) | ![Mouse & Touchpad — Niri](images/premium/niri/mouse.png) |
 
 ## Keyboard
 
 Your keyboard layout, plus an optional second one to switch to with Alt+Shift.
 
-![Keyboard](images/premium/keyboard.png)
+| Hyprland | Niri |
+|---|---|
+| ![Keyboard — Hyprland](images/premium/keyboard.png) | ![Keyboard — Niri](images/premium/niri/keyboard.png) |
 
 ## Default apps
 
 Choose the terminal, file manager, web browser and text editor that your keys open.
 
-![Default apps](images/premium/apps.png)
+| Hyprland | Niri |
+|---|---|
+| ![Default apps — Hyprland](images/premium/apps.png) | ![Default apps — Niri](images/premium/niri/apps.png) |
 
 ## Startup apps
 
 Apps that open by themselves when you log in.
 
-![Startup apps](images/premium/startup.png)
+| Hyprland | Niri |
+|---|---|
+| ![Startup apps — Hyprland](images/premium/startup.png) | ![Startup apps — Niri](images/premium/niri/startup.png) |
 
 ## App placement
 
 Choose on which screen an app opens.
 
-![App placement](images/premium/placement.png)
+| Hyprland | Niri |
+|---|---|
+| ![App placement — Hyprland](images/premium/placement.png) | ![App placement — Niri](images/premium/niri/placement.png) |
 
 ## Power
 
 When to lock the screen, turn it off, and go to sleep. The screen is always locked before the computer sleeps.
 
-![Power](images/premium/power.png)
+| Hyprland | Niri |
+|---|---|
+| ![Power — Hyprland](images/premium/power.png) | ![Power — Niri](images/premium/niri/power.png) |
 
 ## Night light
 
 A warmer screen in the evening, with a warmth slider. It uses DankMaterialShell's own night mode.
 
-![Night light](images/premium/night.png)
+| Hyprland | Niri |
+|---|---|
+| ![Night light — Hyprland](images/premium/night.png) | ![Night light — Niri](images/premium/niri/night.png) |
 
 ## Keys
 
 Every keyboard shortcut your desktop has right now, with a search box: type "terminal" or "super+shift".
 
-![Keys](images/premium/keys.png)
+| Hyprland | Niri |
+|---|---|
+| ![Keys — Hyprland](images/premium/keys.png) | ![Keys — Niri](images/premium/niri/keys.png) |
 
 ## Presets
 
 Ready-made window looks (Kiro default, Minimal, Glass, Calm), your own saved looks with import and export, and
 **Undo** for your last changes.
 
-![Presets](images/premium/presets.png)
+| Hyprland | Niri |
+|---|---|
+| ![Presets — Hyprland](images/premium/presets.png) | ![Presets — Niri](images/premium/niri/presets.png) |
 
 ## Status
 
 What the app detected: the edition, its config file and the shell.
 
-![Status](images/premium/status.png)
+| Hyprland | Niri |
+|---|---|
+| ![Status — Hyprland](images/premium/status.png) | ![Status — Niri](images/premium/niri/status.png) |
