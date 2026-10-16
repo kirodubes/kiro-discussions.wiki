@@ -18,8 +18,9 @@ The difference is the ISO itself: an image put together and tested for one Wayla
 |---|---|
 | KiroTux Hyprland DMS | Hyprland + DankMaterialShell |
 | KiroTux Niri DMS | niri + DankMaterialShell |
+| KiroTux Hyprland Noctalia | Hyprland + Noctalia |
 
-More editions follow, each with its own premium settings app.
+More editions follow. Each compositor has its own premium settings app: the two Hyprland editions share one.
 
 ## Requirements
 

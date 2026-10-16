@@ -9,6 +9,7 @@ Each edition is its own donation:
 
 - **[Get KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350)**
 - **[Get KiroTux Niri DMS on Ko-fi](https://ko-fi.com/s/b8f11814a2)**
+- **[Get KiroTux Hyprland Noctalia on Ko-fi](https://ko-fi.com/s/affc718633)**
 
 ## Verify the download
 
