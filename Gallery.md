@@ -25,6 +25,28 @@ Out of the box DMS uses a fixed color theme. To get this behavior, choose the dy
 
 Wallpapers come from Variety's default sources (Wallhaven) and belong to their artists.
 
+## Hyprland DMS, dark and light
+
+The fixed DMS theme in a dark and a light setup, with everyday apps. See [Edition: Hyprland DMS](Edition-Hyprland-DMS).
+
+### Dark
+
+| | |
+|---|---|
+| ![Thunar and the package manager](images/gallery/23-dms-dark-thunar-packages.jpg) | ![The hyprland.lua config and the KiroTux website](images/gallery/24-dms-dark-config-website.jpg) |
+| Thunar and the package manager | The hyprland.lua config in Sublime Text, the KiroTux website next to it |
+| ![Volume control, Meld and the calculator](images/gallery/25-dms-dark-volume-meld.jpg) | ![DMS app launcher](images/gallery/26-dms-dark-launcher.jpg) |
+| Volume control, Meld and the calculator | DMS app launcher (Super + D) over Pacman Log Viewer and Logout settings |
+
+### Light
+
+| | |
+|---|---|
+| ![Volume control and this wiki in Firefox](images/gallery/27-dms-light-volume-wiki.jpg) | ![Kiro keybindings app and the package manager](images/gallery/28-dms-light-keybindings-app.jpg) |
+| Volume control and this wiki in Firefox | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![keybindings.txt and Meld](images/gallery/29-dms-light-keybindings-meld.jpg) | ![DMS dashboard, wallpaper tab](images/gallery/30-dms-light-dashboard.jpg) |
+| keybindings.txt in Sublime Text, Meld comparing pacman.conf | DMS dashboard, wallpaper tab, over Fish Tweak Tool |
+
 ## Niri DMS
 
 The same DankMaterialShell, on the niri scrolling-tiling compositor. See [Edition: Niri DMS](Edition-Niri-DMS).
