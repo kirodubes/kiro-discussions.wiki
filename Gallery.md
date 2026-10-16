@@ -58,6 +58,21 @@ The same DankMaterialShell, on the niri scrolling-tiling compositor. See [Editio
 | ![GTK theme with Kirotux Niri Premium](images/gallery/11-niri-gtk-theme.jpg) | ![DMS settings and control center](images/gallery/12-niri-dms-settings.jpg) |
 | Kirotux Niri Premium applying a GTK theme to Thunar | DMS settings (Super + Shift + S) and control center |
 
+### Dark and light
+
+The fixed DMS theme in a dark and a light setup, with everyday apps, two columns per screen.
+
+| | |
+|---|---|
+| ![Package manager and Thunar](images/gallery/31-niri-dark-packages-thunar.jpg) | ![The KiroTux website and the niri config](images/gallery/32-niri-dark-website-config.jpg) |
+| Package manager and Thunar | The KiroTux website, config.kdl in Sublime Text next to it |
+| ![Meld and the volume control](images/gallery/33-niri-dark-meld-volume.jpg) | ![DMS app launcher](images/gallery/34-niri-dark-launcher.jpg) |
+| Meld comparing pacman.conf, volume control | DMS app launcher (Super + D) over Pacman Log Viewer and Logout settings |
+| ![Volume control and this wiki in Firefox](images/gallery/35-niri-light-volume-wiki.jpg) | ![Package manager and the Kiro keybindings app](images/gallery/36-niri-light-keybindings-app.jpg) |
+| Volume control and this wiki in Firefox | Package manager and the Kiro keybindings app (Super + Ctrl + S) |
+| ![Meld and keybindings.txt](images/gallery/37-niri-light-meld-keybindings.jpg) | ![DMS dashboard, wallpaper tab](images/gallery/38-niri-light-dashboard.jpg) |
+| Meld, keybindings.txt in Sublime Text | DMS dashboard, wallpaper tab, over Fish Tweak Tool |
+
 ## Hyprland Noctalia
 
 Hyprland with the Noctalia shell, in a dark and a light setup. See [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia).
