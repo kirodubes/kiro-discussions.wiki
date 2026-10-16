@@ -15,6 +15,7 @@
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
+- [Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia)
 - [Updating](Updating)
 
 **Help and news**

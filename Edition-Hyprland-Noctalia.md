@@ -29,7 +29,8 @@ Super + Shift + Space toggles floating, Super + F goes fullscreen, and Super + G
 
 There are ten workspaces (Super + 1 to 0) and a scratchpad (Super + U).
 
-Press **Super + Ctrl + S** for the searchable list of all keys.
+Press **Super + Ctrl + S** for the searchable list of all keys. All keys are on
+[Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia).
 
 ## Upstream projects
 
