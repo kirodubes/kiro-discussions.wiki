@@ -1,6 +1,7 @@
 # Gallery
 
-Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms).
+Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms) and
+[Hyprland Noctalia](#hyprland-noctalia).
 
 ## DMS colors follow your wallpaper
 
@@ -34,5 +35,31 @@ The same DankMaterialShell, on the niri scrolling-tiling compositor. See [Editio
 | Desktop and quick settings | App launcher (Super + D) |
 | ![GTK theme with Kirotux Niri Premium](images/gallery/11-niri-gtk-theme.jpg) | ![DMS settings and control center](images/gallery/12-niri-dms-settings.jpg) |
 | Kirotux Niri Premium applying a GTK theme to Thunar | DMS settings (Super + Shift + S) and control center |
+
+## Hyprland Noctalia
+
+Hyprland with the Noctalia shell, in a dark and a light setup. See [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia).
+
+### Dark
+
+| | |
+|---|---|
+| ![Keybindings reference and Arch Linux Tweak Tool](images/gallery/13-noctalia-dark-keybindings-att.jpg) | ![Thunar and the package manager](images/gallery/14-noctalia-dark-thunar-packages.jpg) |
+| Keybindings reference and Arch Linux Tweak Tool | Thunar and the package manager |
+| ![The hyprland.lua config and Firefox](images/gallery/15-noctalia-dark-sublime-firefox.jpg) | ![Volume control, Meld and the calculator](images/gallery/16-noctalia-dark-volume-meld.jpg) |
+| The hyprland.lua config in Sublime Text, Firefox next to it | Volume control, Meld and the calculator |
+| ![Noctalia control center, audio page](images/gallery/17-noctalia-dark-control-center.jpg) | |
+| Noctalia control center (Super + S), audio page | |
+
+### Light
+
+| | |
+|---|---|
+| ![Thunar and Arch Linux Tweak Tool](images/gallery/18-noctalia-light-thunar-att.jpg) | ![Volume control and this wiki in Firefox](images/gallery/19-noctalia-light-volume-wiki.jpg) |
+| Thunar and Arch Linux Tweak Tool | Volume control and this wiki in Firefox |
+| ![Kiro keybindings app and the package manager](images/gallery/20-noctalia-light-keybindings-app.jpg) | ![keybindings.txt and Meld](images/gallery/21-noctalia-light-sublime-meld.jpg) |
+| Kiro keybindings app (Super + Ctrl + S) and the package manager | keybindings.txt in Sublime Text, Meld comparing pacman.conf |
+| ![Fish Tweak Tool and Alacritty Tweak Tool](images/gallery/22-noctalia-light-tweak-tools.jpg) | |
+| Fish Tweak Tool and Alacritty Tweak Tool | |
 
 More screenshots are on [Premium Settings App](Premium-Settings-App).

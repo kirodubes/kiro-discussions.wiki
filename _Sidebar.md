@@ -11,6 +11,7 @@
 **Using KiroTux**
 - [Edition: Hyprland DMS](Edition-Hyprland-DMS)
 - [Edition: Niri DMS](Edition-Niri-DMS)
+- [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -29,6 +30,7 @@
 - [niri wiki](https://github.com/YaLTeR/niri/wiki)
 - [DMS docs](https://danklinux.com/docs)
 - [DMS on GitHub](https://github.com/AvengeMedia/DankMaterialShell)
+- [Noctalia docs](https://docs.noctalia.dev)
 
 **Kiro**
 - [Website](https://kiroproject.be)
