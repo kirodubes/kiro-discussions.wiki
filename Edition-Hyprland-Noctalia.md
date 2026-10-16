@@ -1,7 +1,7 @@
 # Edition: Hyprland Noctalia
 
 **[Hyprland](https://github.com/hyprwm/Hyprland)** is a tiling Wayland compositor with smooth animations.
-**[Noctalia](https://github.com/noctalia-dev/noctalia-shell)** is the desktop shell on top of it: the bar, app
+**[Noctalia](https://github.com/noctalia-dev/noctalia)** is the desktop shell on top of it: the bar, app
 launcher, control center, notifications, wallpaper, lock screen and session menu. Hyprland only places the windows;
 everything else on screen is Noctalia.
 
@@ -37,5 +37,5 @@ Press **Super + Ctrl + S** for the searchable list of all keys. All keys are on
 KiroTux packages and configures these projects; their own docs go deeper.
 
 - Hyprland: [GitHub](https://github.com/hyprwm/Hyprland) · [Hyprland wiki](https://wiki.hypr.land)
-- Noctalia: [GitHub](https://github.com/noctalia-dev/noctalia-shell) · [Noctalia docs](https://docs.noctalia.dev)
+- Noctalia: [GitHub](https://github.com/noctalia-dev/noctalia) · [Noctalia docs](https://docs.noctalia.dev)
 - Arch Wiki: [Hyprland](https://wiki.archlinux.org/title/Hyprland)
