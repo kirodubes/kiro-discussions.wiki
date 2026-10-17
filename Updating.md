@@ -28,6 +28,15 @@ Use the real file name; for Niri it starts with `kirotux-niri-premium-`.
 
 Your own settings stay as they are; restart the app (Ctrl + Alt + H) to use the new version.
 
+### Kiro Google Drive
+
+Instead of downloading from the browser, you can mount the download folder in your home folder with **Kiro Google
+Drive** (in your menu after a system update). Sign in with Google, paste the folder link from your donation email,
+and the folder shows up under `~/GoogleDrive`, mounted again at every login. Access is read-only: the app can look
+and download, never change anything on the Drive. Once a day it checks the folder, and Kiro News tells you when a
+new ISO or premium app is there. Then open a terminal in that folder and run `sudo pacman -U` with the package name.
+See the video [KIROTUX 012](https://www.youtube.com/watch?v=CcOuBbnir_Y).
+
 ## New ISOs
 
 Your donation also covers every new ISO of your edition, through the same download link. Only an ISO that is

@@ -2,7 +2,19 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 1:43:52.
+Newest first. Total running time: 1:56:14.
+
+## KIROTUX 012: Kiro Google Drive: your KiroTux ISOs and premium apps, right in your home folder (12:22)
+
+Kiro Google Drive mounts the shared Google Drive folder you get with your donation in your home folder, under
+`~/GoogleDrive`. It walks through updating the system first, signing in with Google (read-only access), pasting
+the folder link from your donation email, and installing a new premium app from that folder with
+`sudo pacman -U`. Once a day the app checks the folder, and Kiro News tells you when a new ISO or premium app
+lands. See [Updating](Updating).
+
+[![KIROTUX 012: Kiro Google Drive](https://i.ytimg.com/vi/CcOuBbnir_Y/hqdefault.jpg)](https://www.youtube.com/watch?v=CcOuBbnir_Y)
+
+https://www.youtube.com/watch?v=CcOuBbnir_Y
 
 ## KIROTUX 010: KiroTux Niri Noctalia install and first look (12:56)
 
