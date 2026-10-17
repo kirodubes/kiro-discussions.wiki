@@ -2,7 +2,46 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 44:51.
+Newest first. Total running time: 1:43:52.
+
+## KIROTUX 010: KiroTux Niri Noctalia install and first look (12:56)
+
+The fourth edition, installed step by step in a virtual machine and then shown around: Niri explained as lanes
+on a highway, Kirotux Niri Premium (Ctrl + Alt + H) for wallpaper, display, keyboard and startup apps, and the
+Noctalia bar, control center and settings. See [Edition: Niri Noctalia](Edition-Niri-Noctalia) and
+[get it on Ko-fi](https://ko-fi.com/s/b537924811).
+
+[![KIROTUX 010: KiroTux Niri Noctalia install and first look](https://i.ytimg.com/vi/Pni5iiioUVo/hqdefault.jpg)](https://www.youtube.com/watch?v=Pni5iiioUVo)
+
+https://www.youtube.com/watch?v=Pni5iiioUVo
+
+## KIROTUX 009: KiroTux Hyprland Noctalia install walkthrough (19:55)
+
+The third edition: Hyprland with the Noctalia shell. What it is, then the install from the boot menu to the
+first login. See [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia) and
+[get it on Ko-fi](https://ko-fi.com/s/affc718633).
+
+[![KIROTUX 009: KiroTux Hyprland Noctalia install walkthrough](https://i.ytimg.com/vi/NOeZ0SOOMQo/hqdefault.jpg)](https://www.youtube.com/watch?v=NOeZ0SOOMQo)
+
+https://www.youtube.com/watch?v=NOeZ0SOOMQo
+
+## KIROTUX 008: KiroTux Niri DMS tour (14:47)
+
+The whole Niri DMS desktop: the scrolling layout, the keybindings, the tweak tools, theming and updates. See
+[Edition: Niri DMS](Edition-Niri-DMS) and [get it on Ko-fi](https://ko-fi.com/s/b8f11814a2).
+
+[![KIROTUX 008: KiroTux Niri DMS tour](https://i.ytimg.com/vi/1EfSkB9n78I/hqdefault.jpg)](https://www.youtube.com/watch?v=1EfSkB9n78I)
+
+https://www.youtube.com/watch?v=1EfSkB9n78I
+
+## KIROTUX 007: KiroTux Niri DMS installation (11:23)
+
+Niri DMS installed offline with Calamares, step by step, then a first tour of the desktop. See
+[Edition: Niri DMS](Edition-Niri-DMS) and [Installation](Installation).
+
+[![KIROTUX 007: KiroTux Niri DMS installation](https://i.ytimg.com/vi/gezsJJdmFgA/hqdefault.jpg)](https://www.youtube.com/watch?v=gezsJJdmFgA)
+
+https://www.youtube.com/watch?v=gezsJJdmFgA
 
 ## KIROTUX 006: Niri scrolling tiling on KiroTux (1:18)
 

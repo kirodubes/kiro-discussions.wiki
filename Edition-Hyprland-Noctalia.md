@@ -11,6 +11,10 @@ More screenshots, dark and light, in the [Gallery](Gallery#hyprland-noctalia).
 
 **[Get KiroTux Hyprland Noctalia on Ko-fi](https://ko-fi.com/s/affc718633)**
 
+**Watch:** KIROTUX 009: KiroTux Hyprland Noctalia install walkthrough (19:55)
+
+[![KIROTUX 009: KiroTux Hyprland Noctalia install walkthrough](https://i.ytimg.com/vi/NOeZ0SOOMQo/hqdefault.jpg)](https://www.youtube.com/watch?v=NOeZ0SOOMQo)
+
 ## What's on the desktop
 
 - **Bar** with workspaces, the active window, media, system tray, clock and quick settings

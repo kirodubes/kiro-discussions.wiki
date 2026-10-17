@@ -11,6 +11,10 @@ More screenshots, dark and light, in the [Gallery](Gallery#niri-noctalia).
 
 **[Get KiroTux Niri Noctalia on Ko-fi](https://ko-fi.com/s/b537924811)**
 
+**Watch:** KIROTUX 010: KiroTux Niri Noctalia install and first look (12:56)
+
+[![KIROTUX 010: KiroTux Niri Noctalia install and first look](https://i.ytimg.com/vi/Pni5iiioUVo/hqdefault.jpg)](https://www.youtube.com/watch?v=Pni5iiioUVo)
+
 ## What's on the desktop
 
 - **Bar** with workspaces, the active window, media, system tray, clock and quick settings
