@@ -19,6 +19,8 @@ The Keys page of the [Premium Settings App](Premium-Settings-App) lists every sh
   super + S               Control center (noctalia)
   super + shift + S       Settings (noctalia)
   super + shift + W       Wallpaper selector (noctalia)
+  super + shift + C       Clipboard history (noctalia)
+  super + shift + N       Notification center (noctalia)
   ctrl + alt + A          Alacritty tweak tool
   ctrl + alt + B          Brave
   ctrl + alt + C          Chromium
@@ -102,6 +104,17 @@ The Keys page of the [Premium Settings App](Premium-Settings-App) lists every sh
   XF86AudioPrev           Previous track
   XF86MonBrightnessUp     Brightness up
   XF86MonBrightnessDown   Brightness down
+
+── 6b. Wallpaper (Variety) ────────────────────────────────────────────────────
+  alt + N                 Next wallpaper
+  alt + Right             Next wallpaper
+  alt + P                 Previous wallpaper
+  alt + Left              Previous wallpaper
+  alt + T                 Trash wallpaper
+  alt + F                 Favorite wallpaper
+  alt + Up                Pause wallpaper
+  alt + Down              Resume wallpaper
+  alt + W                 Wallpaper selector
 
 ── 7. Screenshots ─────────────────────────────────────────────────────────────
   Print                   Screenshot region

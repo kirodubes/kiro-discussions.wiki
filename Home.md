@@ -9,7 +9,7 @@ DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia) and *
 Noctalia).
 
 > **Current releases:** Hyprland DMS v26.10.08 (October 8, 2026), Niri DMS v26.10.11 (October 11, 2026),
-> Hyprland Noctalia v26.10.16 (October 16, 2026) and Niri Noctalia v26.10.16 (October 17, 2026). See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
+> Hyprland Noctalia v26.10.16 (October 16, 2026) and Niri Noctalia v26.10.17 (October 17, 2026). See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
 
 **Watch the launch video:** [KIROTUX 001: Meet KiroTux](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
 

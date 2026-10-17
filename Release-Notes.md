@@ -2,7 +2,7 @@
 
 One entry per KiroTux ISO release, newest first. Each heading names its edition.
 
-## Niri Noctalia v26.10.16 — October 17, 2026
+## Niri Noctalia v26.10.17 — October 17, 2026
 **Why a new ISO:** the first KiroTux Niri Noctalia release. Built on Kiro (the same packages, repositories and
 rolling Arch Linux base), put together and tested as one ISO for the Niri scrolling compositor with the Noctalia shell.
 - **Niri + Noctalia:** windows sit side by side on an endless strip you scroll through, with Noctalia as the desktop
@@ -11,10 +11,13 @@ rolling Arch Linux base), put together and tested as one ISO for the Niri scroll
 - **A Wayland installer:** Calamares, with ext4 as the default. The keyboard layout you pick is the one you get
   after the install.
 - **Wayland only,** with X11 apps running through xwayland-satellite.
+- **Wallpaper, clipboard and notification keys:** Variety on Alt + N (next), Alt + P (previous), Alt + F
+  (favorite) and Alt + W (selector); clipboard history on Super + Shift + C, the notification center on
+  Super + Shift + N.
 - **Its own login screen, file-manager setup and KiroTux News**, which tells you when a new premium app or ISO is ready.
 - **The premium settings app** (Ctrl + Alt + H): Light or Dark switches your apps and Noctalia together. See
   [Premium Settings App](Premium-Settings-App).
-- **Packages:** `kiro-niri-noctalia` 26.10-10 and `kiro-noctalia` 26.10-03 (the desktop config, also free on Kiro),
+- **Packages:** `kiro-niri-noctalia` 26.10-12 and `kiro-noctalia` 26.10-03 (the desktop config, also free on Kiro),
   `kirotux-niri-premium` 26.10-11 (the settings app), `kirotux-sddm-simplicity`, `kirotux-thunar`, `kirotux-news`.
 - **Versions:** Niri 26.04, Noctalia 5.3.0, kernels `linux` 7.2.10 and `linux-lts` 6.18.57.
 - **Tested on:** QEMU, VirtualBox, an NVIDIA desktop (RTX 2060), an Intel desktop and a hybrid Intel + AMD laptop, on
