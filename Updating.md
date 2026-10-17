@@ -28,9 +28,11 @@ Use the real file name; for Niri it starts with `kirotux-niri-premium-`.
 
 Your own settings stay as they are; restart the app (Ctrl + Alt + H) to use the new version.
 
-### Kiro Google Drive
+### KiroTux Drive
 
-![Kiro Google Drive next to Thunar, open in the mounted download folder with the ISO and the premium app](images/gdrive/desktop.webp)
+_Formerly called Kiro Google Drive, as in the video._
+
+![KiroTux Drive next to Thunar, open in the mounted download folder with the ISO and the premium app](images/gdrive/desktop.webp)
 
 Instead of downloading from the browser, you can mount the download folder in your home folder with **Kiro Google
 Drive** (in your menu after a system update). Sign in with Google, paste the folder link from your donation email,
@@ -41,7 +43,7 @@ See the video [KIROTUX 012](https://www.youtube.com/watch?v=CcOuBbnir_Y).
 
 | Before you sign in | Signed in, with a share mounted |
 |---|---|
-| ![Kiro Google Drive before sign-in, with the "Why sign in" questions open](images/gdrive/signed-out.png) | ![Kiro Google Drive signed in, with one share mounted at login](images/gdrive/signed-in.png) |
+| ![KiroTux Drive before sign-in, with the "Why sign in" questions open](images/gdrive/signed-out.png) | ![KiroTux Drive signed in, with one share mounted at login](images/gdrive/signed-in.png) |
 
 ## New ISOs
 
