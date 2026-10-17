@@ -4,6 +4,16 @@
 **[DankMaterialShell (DMS)](https://github.com/AvengeMedia/DankMaterialShell)** is the desktop shell on top of it:
 the bar, app launcher, control center, notification center, clipboard history and lock screen.
 
+![KiroTux Hyprland DMS desktop with the DMS control center open](images/desktop/hyprland-dms.webp)
+
+More screenshots, dark and light, in the [Gallery](Gallery#hyprland-dms-dark-and-light).
+
+**[Get KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350)**
+
+**Watch:** KIROTUX 003: KiroTux Hyprland DMS first look (6:21)
+
+[![KIROTUX 003: KiroTux Hyprland DMS first look](https://i.ytimg.com/vi/eARHii6V8t0/hqdefault.jpg)](https://www.youtube.com/watch?v=eARHii6V8t0)
+
 ## What's on the desktop
 
 - **Bar** with workspaces, system tray, clock and quick settings
