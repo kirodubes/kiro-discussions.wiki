@@ -79,29 +79,18 @@ The fixed DMS theme in a dark and a light setup, with everyday apps, two columns
 
 Hyprland with the Noctalia shell, in a dark and a light setup. See [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia).
 
-### Dark
-
-| | |
+| Dark | Light |
 |---|---|
-| ![Keybindings reference and Arch Linux Tweak Tool](images/gallery/13-noctalia-dark-keybindings-att.jpg) | ![Thunar and the package manager](images/gallery/14-noctalia-dark-thunar-packages.jpg) |
-| Keybindings reference and Arch Linux Tweak Tool | Thunar and the package manager |
-| ![The hyprland.lua config and Firefox](images/gallery/15-noctalia-dark-sublime-firefox.jpg) | ![Volume control, Meld and the calculator](images/gallery/16-noctalia-dark-volume-meld.jpg) |
-| The hyprland.lua config in Sublime Text, Firefox next to it | Volume control, Meld and the calculator |
-| ![Noctalia control center, audio page](images/gallery/17-noctalia-dark-control-center.jpg) | |
-| Noctalia control center (Super + S), audio page | |
-
-### Light
-
-| | |
-|---|---|
-| ![Thunar and Arch Linux Tweak Tool](images/gallery/18-noctalia-light-thunar-att.jpg) | ![Volume control and this wiki in Firefox](images/gallery/19-noctalia-light-volume-wiki.jpg) |
-| Thunar and Arch Linux Tweak Tool | Volume control and this wiki in Firefox |
-| ![Kiro keybindings app and the package manager](images/gallery/20-noctalia-light-keybindings-app.jpg) | ![keybindings.txt and Meld](images/gallery/21-noctalia-light-sublime-meld.jpg) |
-| Kiro keybindings app (Super + Ctrl + S) and the package manager | keybindings.txt in Sublime Text, Meld comparing pacman.conf |
-| ![Fish Tweak Tool and Alacritty Tweak Tool](images/gallery/22-noctalia-light-tweak-tools.jpg) | |
-| Fish Tweak Tool and Alacritty Tweak Tool | |
-
-More screenshots are on [Premium Settings App](Premium-Settings-App).
+| ![Keybindings reference and Arch Linux Tweak Tool](images/gallery/13-noctalia-dark-keybindings-att.jpg) | ![Thunar and Arch Linux Tweak Tool](images/gallery/18-noctalia-light-thunar-att.jpg) |
+| Keybindings reference and Arch Linux Tweak Tool | Thunar and Arch Linux Tweak Tool |
+| ![Thunar and the package manager](images/gallery/14-noctalia-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/19-noctalia-light-volume-wiki.jpg) |
+| Thunar and the package manager | Volume control and this wiki in Firefox |
+| ![The hyprland.lua config and Firefox](images/gallery/15-noctalia-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/20-noctalia-light-keybindings-app.jpg) |
+| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![Volume control, Meld and the calculator](images/gallery/16-noctalia-dark-volume-meld.jpg) | ![keybindings.txt and Meld](images/gallery/21-noctalia-light-sublime-meld.jpg) |
+| Volume control, Meld and the calculator | keybindings.txt in Sublime Text, Meld comparing pacman.conf |
+| ![Noctalia control center, audio page](images/gallery/17-noctalia-dark-control-center.jpg) | ![Fish Tweak Tool and Alacritty Tweak Tool](images/gallery/22-noctalia-light-tweak-tools.jpg) |
+| Noctalia control center (Super + S), audio page | Fish Tweak Tool and Alacritty Tweak Tool |
 
 ## Niri Noctalia
 
@@ -115,8 +104,8 @@ Niri with the Noctalia shell, in a dark and a light setup. See [Edition: Niri No
 | Arch Linux Tweak Tool and keybindings.txt in Alacritty | The package manager and Thunar |
 | ![The Kiro website and the Niri config](images/gallery/43-niri-noctalia-dark-website-config.jpg) | ![Meld and the volume control](images/gallery/44-niri-noctalia-dark-meld-volume.jpg) |
 | Firefox on kiroproject.be, the Niri config in Sublime Text | Meld comparing pacman.conf, volume control |
-| ![Pacman Log Viewer and the Noctalia audio panel](images/gallery/45-niri-noctalia-dark-logs-audio.jpg) | |
-| Pacman Log Viewer and the Noctalia control center, audio page | |
+| ![Pacman Log Viewer and the Noctalia audio panel](images/gallery/45-niri-noctalia-dark-logs-audio.jpg) | ![The ArchLinux Logout screen](images/gallery/51-niri-noctalia-dark-logout.jpg) |
+| Pacman Log Viewer and the Noctalia control center, audio page | The ArchLinux Logout screen (Super + X) |
 
 ### Light
 
@@ -126,5 +115,5 @@ Niri with the Noctalia shell, in a dark and a light setup. See [Edition: Niri No
 | Arch Linux Tweak Tool and Thunar | This wiki in Firefox and the volume control |
 | ![The package manager and the Kiro keybindings app](images/gallery/48-niri-noctalia-light-packages-keybindings.jpg) | ![Meld and keybindings.txt](images/gallery/49-niri-noctalia-light-meld-keybindings.jpg) |
 | The package manager and the Kiro keybindings app (Super + Ctrl + S) | Meld comparing pacman.conf, keybindings.txt in Sublime Text |
-| ![Fish Tweak Tool and the logout settings](images/gallery/50-niri-noctalia-light-tweak-tools.jpg) | |
-| Fish Tweak Tool and the ArchLinux Logout settings | |
+| ![Fish Tweak Tool and the logout settings](images/gallery/50-niri-noctalia-light-tweak-tools.jpg) | ![Kirotux Niri Premium and the Noctalia launcher](images/gallery/52-niri-noctalia-light-premium-launcher.jpg) |
+| Fish Tweak Tool and the ArchLinux Logout settings | Kirotux Niri Premium and the Noctalia launcher (Super + D) |
