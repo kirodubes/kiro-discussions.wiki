@@ -10,16 +10,18 @@ Each edition is its own donation:
 - **[Get KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350)**
 - **[Get KiroTux Niri DMS on Ko-fi](https://ko-fi.com/s/b8f11814a2)**
 - **[Get KiroTux Hyprland Noctalia on Ko-fi](https://ko-fi.com/s/affc718633)**
+- **[Get KiroTux Niri Noctalia on Ko-fi](https://ko-fi.com/s/b537924811)**
 
 ## Verify the download
 
 Every ISO comes with a SHA256 checksum. Check it before you write the ISO to a USB stick:
 
 ```
-sha256sum -c kirotux-*.iso.sha256
+sha256sum -c --ignore-missing kirotux-*.iso.sha256
 ```
 
 Run it in the folder with the ISO and its `.sha256` file; it prints `OK` when the download is good.
+The Drive folder keeps the last few versions; `--ignore-missing` skips the ones you didn't download.
 
 ## Write it to a USB stick
 

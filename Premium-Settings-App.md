@@ -2,8 +2,9 @@
 
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS and KiroTux Hyprland Noctalia,
-Kirotux Niri Premium in KiroTux Niri DMS. Both have the same pages; the niri app shows only what niri supports (no
-blur). The Hyprland screenshots below are from Hyprland DMS; on Hyprland Noctalia it is the same app.
+Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia. Both have the same pages; the Niri app shows only
+what Niri supports (no blur). The screenshots below are from the DMS editions; on the Noctalia editions it is the
+same app.
 
 The app writes only its own settings file next to the edition's config, so your own config stays untouched and
 you can always go back to the edition defaults.
@@ -12,7 +13,7 @@ you can always go back to the edition defaults.
 
 Icons, cursor, font and light or dark style for every GTK app. DankMaterialShell colours your apps from the
 wallpaper; tick the box if you'd rather pick the GTK theme yourself. A banner warns when your settings are out of
-sync, and **Fix all** repairs them in one go. On Hyprland Noctalia, Light or Dark switches the Noctalia bar and
+sync, and **Fix all** repairs them in one go. On the Noctalia editions, Light or Dark switches the Noctalia bar and
 panels too, so everything is light or dark together.
 
 | Hyprland | Niri |
@@ -94,7 +95,8 @@ Choose on which screen an app opens.
 ## Power
 
 When to lock the screen, turn it off, and go to sleep. The screen is always locked before the computer sleeps.
-On Hyprland Noctalia the lock is Noctalia's own lock screen, the same one as Super + Alt + L.
+On Hyprland Noctalia the lock is Noctalia's own lock screen, the same one as Super + Alt + L. On Niri Noctalia this
+page points you to Noctalia's own settings, which handle idle, lock and sleep.
 
 | Hyprland | Niri |
 |---|---|
@@ -103,7 +105,8 @@ On Hyprland Noctalia the lock is Noctalia's own lock screen, the same one as Sup
 ## Night light
 
 A warmer screen in the evening, with a warmth slider. On the DMS editions it uses DankMaterialShell's own night
-mode; on Hyprland Noctalia it uses hyprsunset, so turn Noctalia's own night light off if you use this one.
+mode; on Hyprland Noctalia it uses hyprsunset, so turn Noctalia's own night light off if you use this one. On Niri
+Noctalia, use Noctalia's own night light (Noctalia settings, Super + Shift + S).
 
 | Hyprland | Niri |
 |---|---|

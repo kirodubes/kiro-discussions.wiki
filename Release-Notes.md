@@ -2,6 +2,24 @@
 
 One entry per KiroTux ISO release, newest first. Each heading names its edition.
 
+## Niri Noctalia v26.10.16 — October 17, 2026
+**Why a new ISO:** the first KiroTux Niri Noctalia release. Built on Kiro (the same packages, repositories and
+rolling Arch Linux base), put together and tested as one ISO for the Niri scrolling compositor with the Noctalia shell.
+- **Niri + Noctalia:** windows sit side by side on an endless strip you scroll through, with Noctalia as the desktop
+  shell: bar, app launcher, control center, dock, notifications, wallpaper and lock screen, in light or dark.
+- **A live session that boots straight into the desktop:** try it on your hardware before you install anything.
+- **A Wayland installer:** Calamares, with ext4 as the default. The keyboard layout you pick is the one you get
+  after the install.
+- **Wayland only,** with X11 apps running through xwayland-satellite.
+- **Its own login screen, file-manager setup and KiroTux News**, which tells you when a new premium app or ISO is ready.
+- **The premium settings app** (Ctrl + Alt + H): Light or Dark switches your apps and Noctalia together. See
+  [Premium Settings App](Premium-Settings-App).
+- **Packages:** `kiro-niri-noctalia` 26.10-10 and `kiro-noctalia` 26.10-03 (the desktop config, also free on Kiro),
+  `kirotux-niri-premium` 26.10-11 (the settings app), `kirotux-sddm-simplicity`, `kirotux-thunar`, `kirotux-news`.
+- **Versions:** Niri 26.04, Noctalia 5.3.0, kernels `linux` 7.2.10 and `linux-lts` 6.18.57.
+- **Tested on:** QEMU, VirtualBox, an NVIDIA desktop (RTX 2060), an Intel desktop and a hybrid Intel + AMD laptop, on
+  ext4, encrypted ext4 and btrfs.
+
 ## Hyprland Noctalia v26.10.16 — October 16, 2026
 **Why a new ISO:** the first KiroTux Hyprland Noctalia release. Built on Kiro (the same packages, repositories and
 rolling Arch Linux base), put together and tested as one ISO for Hyprland with the Noctalia shell.
@@ -23,8 +41,8 @@ rolling Arch Linux base), put together and tested as one ISO for Hyprland with t
 
 ## Niri DMS v26.10.11 — October 11, 2026
 **Why a new ISO:** the first KiroTux Niri DMS release. Built on Kiro (the same packages, repositories and rolling
-Arch Linux base), put together and tested as one ISO for the niri scrolling compositor.
-- **niri + DankMaterialShell (DMS):** windows sit side by side on an endless strip you scroll through, with DMS
+Arch Linux base), put together and tested as one ISO for the Niri scrolling compositor.
+- **Niri + DankMaterialShell (DMS):** windows sit side by side on an endless strip you scroll through, with DMS
   as the desktop shell: bar, app launcher, control center, notification center, clipboard history and lock screen.
 - **A live session that boots straight into the desktop:** try it on your hardware before you install anything.
 - **A Wayland installer:** Calamares, with ext4 (default), btrfs or xfs. The keyboard layout you pick is the one
@@ -34,7 +52,7 @@ Arch Linux base), put together and tested as one ISO for the niri scrolling comp
 - **The premium settings app** (Ctrl + Alt + H). See [Premium Settings App](Premium-Settings-App).
 - **Packages:** `kiro-niri-dms` 26.10-10 (the desktop config, also free on Kiro), `kirotux-niri-premium` 26.10-9
   (the settings app), `kirotux-sddm-simplicity`, `kirotux-thunar`, `kirotux-news`.
-- **Versions:** niri 26.04, DankMaterialShell 1.6.3, kernels `linux` 7.2.9 and `linux-lts` 6.18.55.
+- **Versions:** Niri 26.04, DankMaterialShell 1.6.3, kernels `linux` 7.2.9 and `linux-lts` 6.18.55.
 - **Tested on:** QEMU, an NVIDIA desktop (RTX 2060), an Intel desktop and a hybrid Intel + AMD laptop.
 
 ## Hyprland DMS v26.10.08 — October 8, 2026

@@ -4,11 +4,12 @@ KiroTux is built on [Kiro](https://kiroproject.be): the Wayland line of Kiro, re
 Each KiroTux ISO boots straight into a tuned Wayland desktop, installs it with a Wayland installer, and comes with
 a premium settings app built for that desktop.
 
-Three editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (niri with
-DankMaterialShell) and **KiroTux Hyprland Noctalia** (Hyprland with Noctalia).
+Four editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
+DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia) and **KiroTux Niri Noctalia** (Niri with
+Noctalia).
 
-> **Current releases:** Hyprland DMS v26.10.08 (October 8, 2026), Niri DMS v26.10.11 (October 11, 2026) and
-> Hyprland Noctalia v26.10.16 (October 16, 2026, the first Noctalia release). See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
+> **Current releases:** Hyprland DMS v26.10.08 (October 8, 2026), Niri DMS v26.10.11 (October 11, 2026),
+> Hyprland Noctalia v26.10.16 (October 16, 2026) and Niri Noctalia v26.10.16 (October 17, 2026). See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
 
 **Watch the launch video:** [KIROTUX 001: Meet KiroTux](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
 
@@ -26,10 +27,12 @@ DankMaterialShell) and **KiroTux Hyprland Noctalia** (Hyprland with Noctalia).
 - [Edition: Hyprland DMS](Edition-Hyprland-DMS)
 - [Edition: Niri DMS](Edition-Niri-DMS)
 - [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia)
+- [Edition: Niri Noctalia](Edition-Niri-Noctalia)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
 - [Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia)
+- [Keybindings: Niri Noctalia](Keybindings-Niri-Noctalia)
 - [Updating](Updating)
 
 ## Help and news

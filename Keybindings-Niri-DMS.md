@@ -1,7 +1,7 @@
 # Keybindings: Niri DMS
 
 These are the default keybindings of KiroTux Niri DMS. Super is the Windows key.
-On the desktop, press **Super + Shift + /** for niri's overlay of the keys.
+On the desktop, press **Super + Shift + /** for Niri's overlay of the keys.
 The Keys page of the [Premium Settings App](Premium-Settings-App) lists every shortcut, with a search box.
 
 ```
@@ -129,5 +129,5 @@ The Keys page of the [Premium Settings App](Premium-Settings-App) lists every sh
   super + ctrl + S        Show keybindings
   super + Escape          Toggle shortcut inhibit
   super + shift + P       Power off monitors
-  ctrl + alt + Delete     Quit niri
+  ctrl + alt + Delete     Quit Niri
 ```

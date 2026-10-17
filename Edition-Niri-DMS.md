@@ -1,6 +1,6 @@
 # Edition: Niri DMS
 
-**[niri](https://github.com/YaLTeR/niri)** is a scrolling-tiling Wayland compositor: windows open side by side in
+**[Niri](https://github.com/YaLTeR/niri)** is a scrolling-tiling Wayland compositor: windows open side by side in
 columns on an endless strip you scroll through, so a new window never squeezes the others.
 **[DankMaterialShell (DMS)](https://github.com/AvengeMedia/DankMaterialShell)** is the desktop shell on top of it:
 the bar, app launcher, control center, notification center, clipboard history and lock screen.
@@ -35,13 +35,13 @@ toggles floating and Super + W shows a column as tabs. Super + O opens the overv
 
 There are nine workspaces (Super + 1 to 9); Super + mouse wheel scrolls through them.
 
-Press **Super + Shift + /** for niri's own overlay of the keys. All keys are on
+Press **Super + Shift + /** for Niri's own overlay of the keys. All keys are on
 [Keybindings: Niri DMS](Keybindings-Niri-DMS).
 
 ## Upstream projects
 
 KiroTux packages and configures these projects; their own docs go deeper.
 
-- niri: [GitHub](https://github.com/YaLTeR/niri) · [niri wiki](https://github.com/YaLTeR/niri/wiki)
+- Niri: [GitHub](https://github.com/YaLTeR/niri) · [Niri wiki](https://github.com/YaLTeR/niri/wiki)
 - DankMaterialShell: [GitHub](https://github.com/AvengeMedia/DankMaterialShell) · [Dank Linux docs](https://danklinux.com/docs)
-- Arch Wiki: [niri](https://wiki.archlinux.org/title/Niri)
+- Arch Wiki: [Niri](https://wiki.archlinux.org/title/Niri)

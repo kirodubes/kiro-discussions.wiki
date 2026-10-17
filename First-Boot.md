@@ -1,6 +1,6 @@
 # First Boot
 
-Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or niri, with DankMaterialShell or Noctalia.
+Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or Niri, with DankMaterialShell or Noctalia.
 
 ## The first five keys to know
 

@@ -29,7 +29,7 @@ the Wayland installer and the premium settings app.
 
 ### Where do I get it?
 
-On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350), [KiroTux Niri DMS](https://ko-fi.com/s/b8f11814a2) or [KiroTux Hyprland Noctalia](https://ko-fi.com/s/affc718633). See [Donate and Download](Donate-and-Download).
+On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350), [KiroTux Niri DMS](https://ko-fi.com/s/b8f11814a2), [KiroTux Hyprland Noctalia](https://ko-fi.com/s/affc718633) or [KiroTux Niri Noctalia](https://ko-fi.com/s/b537924811). See [Donate and Download](Donate-and-Download).
 
 ### Is there any telemetry or tracking?
 

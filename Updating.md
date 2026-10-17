@@ -24,7 +24,7 @@ The update is a package file. Install it from the folder you downloaded it to:
 sudo pacman -U kirotux-hyprland-premium-26.10-16-any.pkg.tar.zst
 ```
 
-Use the real file name; for niri it starts with `kirotux-niri-premium-`.
+Use the real file name; for Niri it starts with `kirotux-niri-premium-`.
 
 Your own settings stay as they are; restart the app (Ctrl + Alt + H) to use the new version.
 

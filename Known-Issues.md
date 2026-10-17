@@ -10,6 +10,8 @@ depending on the graphics controller.
 Hyprland Noctalia runs fine in VirtualBox (VBoxSVGA): the bar and the installer come up as usual. The screen
 stays at 1024x768 there, a VirtualBox limit.
 
+Niri Noctalia runs fine in VirtualBox too, with the VMSVGA graphics controller and 3D acceleration on.
+
 ---
 
 More issues will be listed here as they are found. Report a problem on the

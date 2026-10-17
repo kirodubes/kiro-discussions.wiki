@@ -12,10 +12,12 @@
 - [Edition: Hyprland DMS](Edition-Hyprland-DMS)
 - [Edition: Niri DMS](Edition-Niri-DMS)
 - [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia)
+- [Edition: Niri Noctalia](Edition-Niri-Noctalia)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
 - [Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia)
+- [Keybindings: Niri Noctalia](Keybindings-Niri-Noctalia)
 - [Updating](Updating)
 
 **Help and news**
@@ -28,7 +30,7 @@
 **Upstream docs**
 - [Hyprland wiki](https://wiki.hypr.land)
 - [Arch Wiki: Hyprland](https://wiki.archlinux.org/title/Hyprland)
-- [niri wiki](https://github.com/YaLTeR/niri/wiki)
+- [Niri wiki](https://github.com/YaLTeR/niri/wiki)
 - [DMS docs](https://danklinux.com/docs)
 - [DMS on GitHub](https://github.com/AvengeMedia/DankMaterialShell)
 - [Noctalia docs](https://docs.noctalia.dev)
