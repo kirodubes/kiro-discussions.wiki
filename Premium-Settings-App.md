@@ -4,9 +4,9 @@ Every KiroTux edition ships its own settings app. You set up the desktop without
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS and KiroTux Hyprland Noctalia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire. They
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
-waybar, the notifications and Alacritty, and the Windows page sets borders, gaps, blur and the open/close
-animations. The screenshots below are from the DMS editions; on the Noctalia editions it is the
-same app.
+waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
+Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
+on the Noctalia editions it is the same app.
 
 The app writes only its own settings file next to the edition's config, so your own config stays untouched and
 you can always go back to the edition defaults.
@@ -138,3 +138,22 @@ What the app detected: the edition, its config file and the shell.
 | Hyprland | Niri |
 |---|---|
 | ![Status — Hyprland](images/premium/status.png) | ![Status — Niri](images/premium/niri/status.png) |
+
+## Kirotux Wayfire Premium
+
+KiroTux Wayfire has its own app with the same pages, made for Wayfire. **Light or Dark** on the Look page also
+recolours waybar, the notifications and Alacritty from your wallpaper. The **Windows** page sets borders, gaps,
+blur and the open/close animations; wobbly windows, the cube and expo stay on, they are this edition's signature.
+**App placement** chooses on which screen an app opens.
+
+| Look | Windows |
+|---|---|
+| ![Look — Wayfire](images/premium/wayfire/look.png) | ![Windows — Wayfire](images/premium/wayfire/windows.png) |
+
+| Wallpaper | Keys |
+|---|---|
+| ![Wallpaper — Wayfire](images/premium/wayfire/wallpaper.png) | ![Keys — Wayfire](images/premium/wayfire/keys.png) |
+
+| App placement | Presets |
+|---|---|
+| ![App placement — Wayfire](images/premium/wayfire/placement.png) | ![Presets — Wayfire](images/premium/wayfire/presets.png) |
