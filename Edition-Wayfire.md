@@ -11,6 +11,10 @@ More screenshots, dark and light, in the [Gallery](Gallery#wayfire).
 
 **[Get KiroTux Wayfire on Ko-fi](https://ko-fi.com/s/3753d043e6)**
 
+**Watch:** KIROTUX 013: Install KiroTux Wayfire, step by step in a VM (10:16)
+
+[![KIROTUX 013: Install KiroTux Wayfire](https://i.ytimg.com/vi/QFcWx3gzeNo/hqdefault.jpg)](https://www.youtube.com/watch?v=QFcWx3gzeNo)
+
 ## What's on the desktop
 
 - **Bar** (waybar) with the clock, volume, network, CPU and memory, and the system tray

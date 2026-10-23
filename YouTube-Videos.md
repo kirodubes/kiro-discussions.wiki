@@ -2,9 +2,22 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 1:56:14.
+Newest first. Total running time: 2:32:04.
 
-## KIROTUX 012: Kiro Google Drive: your KiroTux ISOs and premium apps, right in your home folder (12:22)
+## KIROTUX 013: Install KiroTux Wayfire: Wayland desktop with 3D effects, step by step in a VM (10:16)
+
+The fifth edition, installed in a virtual machine with virt-manager and QEMU: the four boot menu lines, the live
+session that starts straight into Wayfire, and the Calamares installer with its choice of boot loader. Then a look
+around: Super + 1 to 9 and a tap on Super for every workspace, Super + D for the launcher, Super + Ctrl + S for all
+keys, both Ctrl keys to switch between AZERTY and QWERTY, Kirotux Wayfire Premium (Ctrl + Alt + H) for Light or Dark
+and the screen resolution, and Alt + N for a new wallpaper that recolours waybar and Alacritty. See
+[Edition: Wayfire](Edition-Wayfire) and [get it on Ko-fi](https://ko-fi.com/s/3753d043e6).
+
+[![KIROTUX 013: Install KiroTux Wayfire](https://i.ytimg.com/vi/QFcWx3gzeNo/hqdefault.jpg)](https://www.youtube.com/watch?v=QFcWx3gzeNo)
+
+https://www.youtube.com/watch?v=QFcWx3gzeNo
+
+## KIROTUX 012: KiroTux Drive: your KiroTux ISOs and premium apps, right in your home folder (12:22)
 
 KiroTux Drive mounts the shared Google Drive folder you get with your donation in your home folder, under
 `~/GoogleDrive`. It walks through updating the system first, signing in with Google (read-only access), pasting
@@ -12,9 +25,20 @@ the folder link from your donation email, and installing a new premium app from 
 `sudo pacman -U`. Once a day the app checks the folder, and Kiro News tells you when a new ISO or premium app
 lands. The app is now called KiroTux Drive. See [Updating](Updating).
 
-[![KIROTUX 012: Kiro Google Drive](https://i.ytimg.com/vi/CcOuBbnir_Y/hqdefault.jpg)](https://www.youtube.com/watch?v=CcOuBbnir_Y)
+[![KIROTUX 012: KiroTux Drive](https://i.ytimg.com/vi/CcOuBbnir_Y/hqdefault.jpg)](https://www.youtube.com/watch?v=CcOuBbnir_Y)
 
 https://www.youtube.com/watch?v=CcOuBbnir_Y
+
+## KIROTUX 011: Niri and Noctalia tour: keybindings, themes and the premium settings app on KiroTux (25:34)
+
+A walk around KiroTux Niri Noctalia: the keys you need on day one, how Niri scrolls instead of squeezing, the whole
+look from Kirotux Niri Premium (Ctrl + Alt + H) with Light or Dark, theme, focus ring, gaps and presets, more themes
+through ArchLinux Tweak Tool, and how new configuration reaches you through `/etc/skel`: compare it in Meld or run
+`kiro-skell`. See [Edition: Niri Noctalia](Edition-Niri-Noctalia) and [Updating](Updating).
+
+[![KIROTUX 011: Niri and Noctalia tour](https://i.ytimg.com/vi/6BQmNaUJv40/hqdefault.jpg)](https://www.youtube.com/watch?v=6BQmNaUJv40)
+
+https://www.youtube.com/watch?v=6BQmNaUJv40
 
 ## KIROTUX 010: KiroTux Niri Noctalia install and first look (12:56)
 
