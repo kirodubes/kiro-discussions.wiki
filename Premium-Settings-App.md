@@ -2,8 +2,10 @@
 
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS and KiroTux Hyprland Noctalia,
-Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia. Both have the same pages; the Niri app shows only
-what Niri supports (no blur). The screenshots below are from the DMS editions; on the Noctalia editions it is the
+Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire. They
+have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
+waybar, the notifications and Alacritty, and the Windows page sets borders, gaps, blur and the open/close
+animations. The screenshots below are from the DMS editions; on the Noctalia editions it is the
 same app.
 
 The app writes only its own settings file next to the edition's config, so your own config stays untouched and

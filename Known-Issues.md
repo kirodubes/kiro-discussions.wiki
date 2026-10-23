@@ -12,6 +12,9 @@ stays at 1024x768 there, a VirtualBox limit.
 
 Niri Noctalia runs fine in VirtualBox too, with the VMSVGA graphics controller and 3D acceleration on.
 
+Wayfire comes up in VirtualBox even without 3D acceleration: it then draws in software, so the cube, expo and
+wobbly windows are slow there. On real hardware they run smoothly.
+
 ---
 
 More issues will be listed here as they are found. Report a problem on the

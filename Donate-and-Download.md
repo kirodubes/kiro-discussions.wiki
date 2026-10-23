@@ -11,6 +11,7 @@ Each edition is its own donation:
 - **[Get KiroTux Niri DMS on Ko-fi](https://ko-fi.com/s/b8f11814a2)**
 - **[Get KiroTux Hyprland Noctalia on Ko-fi](https://ko-fi.com/s/affc718633)**
 - **[Get KiroTux Niri Noctalia on Ko-fi](https://ko-fi.com/s/b537924811)**
+- **[Get KiroTux Wayfire on Ko-fi](https://ko-fi.com/s/3753d043e6)**
 
 ## Verify the download
 

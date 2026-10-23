@@ -1,6 +1,6 @@
 # Installation
 
-Boot the USB stick. The live session starts straight into the desktop of your edition (Hyprland or Niri, with DankMaterialShell or Noctalia), so you can check your
+Boot the USB stick. The live session starts straight into the desktop of your edition (Hyprland or Niri with DankMaterialShell or Noctalia, or Wayfire with waybar), so you can check your
 hardware (screen, Wi-Fi, sound) before you install.
 
 Start the installer from the desktop. It's Calamares, set up for Wayland, with its steps as tabs along the top.

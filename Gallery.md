@@ -1,7 +1,7 @@
 # Gallery
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
-[Hyprland Noctalia](#hyprland-noctalia) and [Niri Noctalia](#niri-noctalia).
+[Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia) and [Wayfire](#wayfire).
 
 ## DMS colors follow your wallpaper
 
@@ -117,3 +117,21 @@ Niri with the Noctalia shell, in a dark and a light setup. See [Edition: Niri No
 | The package manager and the Kiro keybindings app (Super + Ctrl + S) | Meld comparing pacman.conf, keybindings.txt in Sublime Text |
 | ![Fish Tweak Tool and the logout settings](images/gallery/50-niri-noctalia-light-tweak-tools.jpg) | ![Kirotux Niri Premium and the Noctalia launcher](images/gallery/52-niri-noctalia-light-premium-launcher.jpg) |
 | Fish Tweak Tool and the ArchLinux Logout settings | Kirotux Niri Premium and the Noctalia launcher (Super + D) |
+
+## Wayfire
+
+Wayfire with waybar, dark on the left and light on the right; the bar, notifications and terminal take their
+colours from the wallpaper. See [Edition: Wayfire](Edition-Wayfire).
+
+| | |
+|---|---|
+| ![Kirotux Wayfire Premium and the keybindings](images/gallery/53-wayfire-dark-premium-keybindings.jpg) | ![Kirotux Wayfire Premium and the volume control](images/gallery/58-wayfire-light-premium-volume.jpg) |
+| Dark: Kirotux Wayfire Premium and keybindings.txt in Alacritty | Light: Kirotux Wayfire Premium and the volume control |
+| ![The Kiro website and the Wayfire config](images/gallery/54-wayfire-dark-website-config.jpg) | ![This wiki in Firefox and the Kiro keybindings app](images/gallery/59-wayfire-light-wiki-keybindings.jpg) |
+| Dark: Firefox on kiroproject.be, wayfire.ini in Sublime Text | Light: this wiki in Firefox and the Kiro keybindings app (Super + Ctrl + S) |
+| ![VLC, Thunar and the fuzzel launcher](images/gallery/55-wayfire-dark-vlc-thunar-fuzzel.jpg) | ![Variety preferences and Alacritty](images/gallery/60-wayfire-light-variety-alacritty.jpg) |
+| Dark: VLC, Thunar and the fuzzel launcher (Super + D) | Light: Variety's preferences and Alacritty in the light palette |
+| ![File Roller, Passwords and Keys and the app grid](images/gallery/56-wayfire-dark-app-grid.jpg) | ![Meld and keybindings.txt](images/gallery/61-wayfire-light-meld-keybindings.jpg) |
+| Dark: File Roller, Passwords and Keys and the Kiro-Grid app grid | Light: Meld comparing pacman.conf, keybindings.txt in Sublime Text |
+| ![Kvantum Manager, Galculator and the volume control](images/gallery/57-wayfire-dark-kvantum-calculator-volume.jpg) | ![Pacman Log Viewer, logout settings and Fish Tweak Tool](images/gallery/62-wayfire-light-tweak-tools.jpg) |
+| Dark: Kvantum Manager, Galculator and the volume control | Light: Pacman Log Viewer, the ArchLinux Logout settings and Fish Tweak Tool |

@@ -13,11 +13,13 @@
 - [Edition: Niri DMS](Edition-Niri-DMS)
 - [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia)
 - [Edition: Niri Noctalia](Edition-Niri-Noctalia)
+- [Edition: Wayfire](Edition-Wayfire)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
 - [Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia)
 - [Keybindings: Niri Noctalia](Keybindings-Niri-Noctalia)
+- [Keybindings: Wayfire](Keybindings-Wayfire)
 - [Updating](Updating)
 
 **Help and news**
@@ -34,6 +36,7 @@
 - [DMS docs](https://danklinux.com/docs)
 - [DMS on GitHub](https://github.com/AvengeMedia/DankMaterialShell)
 - [Noctalia docs](https://docs.noctalia.dev)
+- [Wayfire wiki](https://github.com/WayfireWM/wayfire/wiki)
 
 **Kiro**
 - [Website](https://kiroproject.be)

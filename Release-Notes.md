@@ -2,6 +2,30 @@
 
 One entry per KiroTux ISO release, newest first. Each heading names its edition.
 
+## Wayfire v26.10.23 — October 23, 2026
+**Why a new ISO:** the first KiroTux Wayfire release. Built on Kiro (the same packages, repositories and rolling
+Arch Linux base), put together and tested as one ISO for the Wayfire compositor with its 3D effects and waybar.
+- **Wayfire with the effects on:** desktop cube, expo overview of all workspaces, wobbly windows, blur, window
+  rotation and zoom. Windows tile by themselves.
+- **A desktop that follows the wallpaper:** waybar, mako notifications and Alacritty take their colours from the
+  wallpaper. Variety changes it with Alt + N / P (next, previous), Alt + T (trash) and Alt + F (favorite), and
+  every change recolours the desktop. The same keys with Shift do it too.
+- **Two keyboard layouts:** press both Ctrl keys to switch between them. The layout you pick in the installer is
+  the one you get on first login.
+- **A live session that boots straight into the desktop:** try it on your hardware before you install anything.
+  It even comes up in a virtual machine without 3D.
+- **A Wayland installer:** Calamares, with ext4 as the default and a choice of boot loader.
+- **Wayland only,** with X11 apps running through XWayland.
+- **Its own login screen, file-manager setup and KiroTux News**, which tells you when a new premium app or ISO is ready.
+- **The premium settings app** (Ctrl + Alt + H): look, windows, placement, wallpaper, displays, keyboard, mouse and
+  touchpad, keys, power, default apps, startup apps and presets. Light or Dark recolours your apps, waybar, mako
+  and Alacritty together. See [Premium Settings App](Premium-Settings-App).
+- **Packages:** `kiro-wayfire` 26.10-15 (the desktop config, also free on Kiro), `kirotux-wayfire-premium` 26.10-7
+  (the settings app), `kirotux-sddm-simplicity`, `kirotux-thunar`, `kirotux-news`, `python-pywal16` 3.8.15.
+- **Versions:** Wayfire 0.11.0, waybar 0.15.0, kernels `linux` 7.2.11 and `linux-lts` 6.18.57.
+- **Tested on:** an NVIDIA desktop (RTX 2060, both screens on the NVIDIA card), an Intel desktop, an Intel + AMD
+  laptop, QEMU and VirtualBox, on ext4.
+
 ## Niri Noctalia v26.10.17 — October 17, 2026
 **Why a new ISO:** the first KiroTux Niri Noctalia release. Built on Kiro (the same packages, repositories and
 rolling Arch Linux base), put together and tested as one ISO for the Niri scrolling compositor with the Noctalia shell.

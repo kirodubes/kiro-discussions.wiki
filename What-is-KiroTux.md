@@ -20,8 +20,9 @@ The difference is the ISO itself: an image put together and tested for one Wayla
 | KiroTux Niri DMS | Niri + DankMaterialShell |
 | KiroTux Hyprland Noctalia | Hyprland + Noctalia |
 | KiroTux Niri Noctalia | Niri + Noctalia |
+| KiroTux Wayfire | Wayfire + waybar |
 
-More editions follow. Each compositor has its own premium settings app: the two Hyprland editions share one, and so do the two Niri editions.
+More editions follow. Each compositor has its own premium settings app: the two Hyprland editions share one, the two Niri editions share one, and Wayfire has its own.
 
 ## Requirements
 
