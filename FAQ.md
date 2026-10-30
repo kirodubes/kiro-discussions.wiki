@@ -94,6 +94,24 @@ See [Updating](Updating).
 **Timeshift** is installed. Set it up once and take snapshots before big changes or on a schedule, then roll back
 when something goes wrong. Arch also lets you downgrade a single package from the local package cache.
 
+### Can I use systemd-boot instead of GRUB? What about Limine or rEFInd?
+
+Yes. The installer has a **Bootloader** step: GRUB is the default, systemd-boot is the other choice (UEFI only; a
+BIOS machine always gets GRUB). Pick it there, before you install.
+
+Most people care about the bootloader because of snapshots, and here **ATT** makes life easy. Pick **btrfs** in the
+partitioning step, then open the **Btrfs** tab in ATT: one click installs and configures snapper + snap-pac (a
+snapshot pair on every pacman action, old pairs pruned automatically) and Btrfs Assistant to browse and restore.
+Want to pick a snapshot from the boot menu? Stay on GRUB and add `grub-btrfs`.
+
+**Limine** and **rEFInd** are not installer choices and are not on the roadmap for now. Neither is a tool to switch
+bootloaders on an already installed machine: one mistake there leaves the machine unbootable, so make the choice at
+install time.
+
+Watch it step by step (recorded on Kiro, the Btrfs and ATT part is the same):
+[KIRO 170 · Install Kiro with Btrfs, grub-btrfs snapshots, the Calamares Tweak Tool and ATT](https://youtu.be/YuQtGL5rHEs)
+and [KIRO 057 · Btrfs snapshots on Kiro: roll back any broken update in seconds](https://youtu.be/XVAou9TtYlg).
+
 ### Is there a firewall?
 
 Yes. **firewalld** is enabled on the installed system, with **firewall-config** to manage zones and rules.
