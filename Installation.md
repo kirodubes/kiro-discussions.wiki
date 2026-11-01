@@ -19,7 +19,11 @@ Use QEMU/KVM (virt-manager) with a `virtio` graphics card and 3D acceleration tu
    - File system: **ext4** by default; btrfs and xfs are also available.
    - Swap: none by default. You can choose a small swap file, or swap at least the size of your RAM if you
      want hibernation.
-5. **Bootloader**: **GRUB** (default, the safe choice) or **systemd-boot**.
+5. **Bootloader**: **GRUB** (default, the safe choice) or **systemd-boot**, shown as two cards. Not sure? Keep GRUB.
+   systemd-boot is UEFI only; a BIOS machine always gets GRUB.
+
+   ![The installer's Bootloader page: GRUB (recommended) next to systemd-boot](images/installer/bootloader.webp)
+
 6. **Users**: your name, user name, password and computer name.
 7. **Summary**: check everything, then install.
 

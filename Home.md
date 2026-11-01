@@ -8,9 +8,8 @@ Five editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell)
 DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia), **KiroTux Niri Noctalia** (Niri with
 Noctalia) and **KiroTux Wayfire** (Wayfire with its 3D effects and waybar).
 
-> **Current releases:** Hyprland DMS v26.10.08 (October 8, 2026), Niri DMS v26.10.11 (October 11, 2026),
-> Hyprland Noctalia v26.10.16 (October 16, 2026), Niri Noctalia v26.10.17 (October 17, 2026) and
-> Wayfire v26.10.23 (October 23, 2026). See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
+> **Current releases:** all five editions at v26.11.01 (November 1, 2026): Hyprland DMS, Niri DMS,
+> Hyprland Noctalia, Niri Noctalia and Wayfire. See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
 
 **Watch the launch video:** [KIROTUX 001: Meet KiroTux](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
 

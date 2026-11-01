@@ -16,7 +16,8 @@ The installer checks memory and disk space before it lets you continue.
 KiroTux is a Wayland system, so the graphics driver matters more than on X11.
 Pick the right driver in the boot menu: see the NVIDIA question in the [FAQ](FAQ).
 
-Every release is tested on real hardware before it ships: v26.10.08 on two desktops (Intel and NVIDIA Turing)
+Every release is tested on real hardware before it ships: v26.11.01 on two desktops (Intel and NVIDIA
+Turing), every edition installed on both, v26.10.08 on two desktops (Intel and NVIDIA Turing)
 and a laptop (Intel + NVIDIA Pascal), v26.10.07 on three desktops and two laptops.
 
 ## Secure Boot

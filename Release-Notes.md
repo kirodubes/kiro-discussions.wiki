@@ -2,6 +2,40 @@
 
 One entry per KiroTux ISO release, newest first. Each heading names its edition.
 
+## Hyprland DMS, Hyprland Noctalia, Niri DMS, Niri Noctalia and Wayfire v26.11.01 — November 1, 2026
+**Why a new ISO:** the November release of all five editions: everything now follows your language, and the
+installer gets a clearer boot-loader choice.
+
+**For every edition**
+- **Everything speaks your language:** the premium settings app, the Arch Linux Tweak Tool, KiroTux Drive, Kiro ISO
+  Builder and Kiro News come in 14 languages: English, Dutch, German, French, Spanish, Italian, Brazilian Portuguese, Polish, Romanian, Hungarian, Turkish, Russian, Japanese and simplified Chinese. They follow your system language from the first start; the
+  language menu at the top right of each app picks another. KiroTux News items are translated too.
+- **A clearer boot-loader choice in the installer:** GRUB (recommended) and systemd-boot as two cards side by side,
+  each with a short summary. See [Installation](Installation).
+- **The premium app opens one window:** Ctrl + Alt + H while it is open brings it to the front.
+- **Fresh software:** kernel 7.2.11 (`linux-lts` 6.18.60 as backup), Firefox 159 and the November Arch updates.
+- **Tested on:** an NVIDIA desktop (RTX 2060, both GRUB and systemd-boot, ext4, btrfs and xfs) and an Intel desktop;
+  every edition installed and checked in two system languages.
+
+**Per edition**
+- **Hyprland DMS:** colours follow the wallpaper from the first login; DankMaterialShell 2.0 (now Arch's `dux-shell`
+  package; an older install is asked once on its next update to replace `dms-shell`, answer yes) and Hyprland 0.57;
+  Light reaches Thunar; new shortcuts (Super + Shift + F / B / M, Super + Ctrl + A / L, Alt + volume keys); Hyprland
+  starts with its watchdog; KiroTux Drive preinstalled; left Ctrl + right Ctrl switches keyboard layouts.
+- **Hyprland Noctalia:** colours follow the wallpaper (Noctalia builds its palette from it); Noctalia 5.4 and
+  Hyprland 0.57; Hyprland starts with its watchdog; KiroTux Drive preinstalled; left Ctrl + right Ctrl.
+- **Niri DMS:** colours follow the wallpaper from the first login; DankMaterialShell 2.0; new shortcuts; two keyboard
+  layouts work again after you pick them in the premium app; X11 apps start again on an installed system; the
+  installer opens as a normal tiled window on real hardware; KiroTux Drive preinstalled; left Ctrl + right Ctrl.
+- **Niri Noctalia:** colours follow the wallpaper; Noctalia 5.4; new shortcuts; two keyboard layouts work again;
+  KiroTux Drive preinstalled; left Ctrl + right Ctrl.
+- **Wayfire:** the waybar clock follows your language; workspace numbers on the bar; the bar stays up when the
+  colours change; your wallpaper survives a re-login; new shortcuts (Super + K cheatsheet, Super + Shift + F / B / M,
+  Super + Ctrl + A / L, Alt + volume keys).
+- **Packages:** `kirotux-calamares-config` 26.11-1, `kiro-news` 26.11-02, `kirotux-news` 26.11-1, `kiro-gdrive`
+  26.10-10, `archlinux-tweak-tool` 26.11-06; premium apps `kirotux-hyprland-premium` 26.10-27,
+  `kirotux-niri-premium` 26.10-22, `kirotux-wayfire-premium` 26.10-13.
+
 ## Wayfire v26.10.23 — October 23, 2026
 **Why a new ISO:** the first KiroTux Wayfire release. Built on Kiro (the same packages, repositories and rolling
 Arch Linux base), put together and tested as one ISO for the Wayfire compositor with its 3D effects and waybar.
