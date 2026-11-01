@@ -16,7 +16,8 @@ Yes. Kiro and its desktop configs stay free. KiroTux is a separate ISO line that
 
 Since v26.11.01 the Kiro apps come in 14 languages: English, Dutch, German, French, Spanish, Italian, Brazilian Portuguese, Polish, Romanian, Hungarian, Turkish, Russian, Japanese and simplified Chinese. That covers the premium settings app, the Arch Linux
 Tweak Tool, KiroTux Drive, Kiro ISO Builder and Kiro News. They follow the system language you pick in the installer;
-the language menu at the top right of each app picks another (press **Restart now**). The desktop itself (bar,
+to use another one, pick it in the language menu at the top right of the app and restart the app when it asks;
+Kiro News switches with the globe button on its page. The desktop itself (bar,
 launcher, Firefox, ...) follows its own upstream translations.
 
 ### What does my donation get me?
