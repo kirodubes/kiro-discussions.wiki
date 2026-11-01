@@ -116,6 +116,14 @@ Arch Linux base), put together and tested as one ISO for the Niri scrolling comp
 - **Versions:** Niri 26.04, DankMaterialShell 1.6.3, kernels `linux` 7.2.9 and `linux-lts` 6.18.55.
 - **Tested on:** QEMU, an NVIDIA desktop (RTX 2060), an Intel desktop and a hybrid Intel + AMD laptop.
 
+## Hyprland DMS v26.10.10 — October 10, 2026
+**Why a new ISO:** KiroTux gets its own login screen and the installer is released under the KiroTux name.
+- **A KiroTux login screen:** the neutral KiroTux theme (display name "KiroTux").
+- **A newer installer:** Calamares 3.4.2 as `kirotux-calamares`, with its config as `kirotux-calamares-config`.
+- **Updated desktop setup and premium settings app.**
+- **Packages:** `kiro-hyprland-dms` 26.10-15, `kirotux-hyprland-premium` 26.10-13, `kirotux-calamares`
+  3.4.2.r20, `kirotux-calamares-config` 26.10-13, `kirotux-sddm-simplicity`, `kiro-news` 26.10-02.
+
 ## Hyprland DMS v26.10.08 — October 8, 2026
 **Why a new ISO:** dark theming everywhere, and the premium settings app now ships with its licence.
 - **Qt apps follow the dark theme:** they use the KvGnomeDark Kvantum theme, for your user and for root.
