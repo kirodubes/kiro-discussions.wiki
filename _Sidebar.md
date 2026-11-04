@@ -14,12 +14,14 @@
 - [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia)
 - [Edition: Niri Noctalia](Edition-Niri-Noctalia)
 - [Edition: Wayfire](Edition-Wayfire)
+- [Edition: Hyprland Impasto](Edition-Hyprland-Impasto)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
 - [Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia)
 - [Keybindings: Niri Noctalia](Keybindings-Niri-Noctalia)
 - [Keybindings: Wayfire](Keybindings-Wayfire)
+- [Keybindings: Hyprland Impasto](Keybindings-Hyprland-Impasto)
 - [Updating](Updating)
 
 **Help and news**
@@ -37,6 +39,7 @@
 - [DMS on GitHub](https://github.com/AvengeMedia/DankMaterialShell)
 - [Noctalia docs](https://docs.noctalia.dev)
 - [Wayfire wiki](https://github.com/WayfireWM/wayfire/wiki)
+- [impasto on GitHub](https://github.com/andreumassanet/impasto)
 
 **Kiro**
 - [Website](https://kiroproject.be)

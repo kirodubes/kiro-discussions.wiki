@@ -1,7 +1,8 @@
 # Gallery
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
-[Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia) and [Wayfire](#wayfire).
+[Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire) and
+[Hyprland Impasto](#hyprland-impasto).
 
 ## DMS colors follow your wallpaper
 
@@ -135,3 +136,21 @@ colours from the wallpaper. See [Edition: Wayfire](Edition-Wayfire).
 | Dark: File Roller, Passwords and Keys and the Kiro-Grid app grid | Light: Meld comparing pacman.conf, keybindings.txt in Sublime Text |
 | ![Kvantum Manager, Galculator and the volume control](images/gallery/57-wayfire-dark-kvantum-calculator-volume.jpg) | ![Pacman Log Viewer, logout settings and Fish Tweak Tool](images/gallery/62-wayfire-light-tweak-tools.jpg) |
 | Dark: Kvantum Manager, Galculator and the volume control | Light: Pacman Log Viewer, the ArchLinux Logout settings and Fish Tweak Tool |
+
+## Hyprland Impasto
+
+Hyprland with the impasto shell. impasto keeps its own dark look; the bar, the panels and the apps take their colours
+from each wallpaper, and some apps go light. See [Edition: Hyprland Impasto](Edition-Hyprland-Impasto).
+
+| | |
+|---|---|
+| ![The impasto desktop widgets on the painted Kiro valley](images/gallery/63-impasto-dark-widgets.jpg) | ![The impasto launcher over the desktop widgets](images/gallery/68-impasto-light-launcher-widgets.jpg) |
+| The desktop widgets on the painted Kiro valley, the default wallpaper | The launcher (Super + Space), in orange from a night-sky wallpaper |
+| ![Thunar and the package manager](images/gallery/64-impasto-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/69-impasto-light-volume-wiki.jpg) |
+| Thunar and the package manager, coloured by a rainbow wallpaper | Volume control and this wiki in Firefox |
+| ![The hyprland.lua config and Firefox](images/gallery/65-impasto-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/70-impasto-light-keybindings-app-packages.jpg) |
+| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![Calculator, volume control and Meld](images/gallery/66-impasto-dark-calculator-volume-meld.jpg) | ![The palette picker over Thunar](images/gallery/71-impasto-light-palette-thunar.jpg) |
+| Calculator, volume control and Meld comparing pacman.conf | The palette picker (Super + Alt + P) over Thunar |
+| ![impasto's list of every key](images/gallery/67-impasto-dark-every-key.jpg) | ![Fish Tweak Tool and Alacritty](images/gallery/72-impasto-light-fish-alacritty.jpg) |
+| impasto's list of every key (Super + Alt + H) over keybindings.txt | Fish Tweak Tool and Alacritty |

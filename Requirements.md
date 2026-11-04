@@ -6,7 +6,7 @@
 | Firmware | UEFI |
 | Memory | 2 GB RAM (more is better for a Wayland desktop) |
 | Disk | 25 GB free |
-| USB stick | big enough for an ISO of about 4.5 GB |
+| USB stick | big enough for an ISO of about 4.5 to 4.9 GB |
 | Internet | recommended during installation, not required |
 
 The installer checks memory and disk space before it lets you continue.

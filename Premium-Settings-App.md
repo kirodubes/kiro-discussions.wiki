@@ -1,7 +1,7 @@
 # Premium Settings App
 
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
-It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS and KiroTux Hyprland Noctalia,
+It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia and KiroTux Hyprland Impasto,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire. They
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
@@ -157,3 +157,23 @@ blur and the open/close animations; wobbly windows, the cube and expo stay on, t
 | App placement | Presets |
 |---|---|
 | ![App placement — Wayfire](images/premium/wayfire/placement.png) | ![Presets — Wayfire](images/premium/wayfire/presets.png) |
+
+## Kirotux Hyprland Premium on impasto
+
+On KiroTux Hyprland Impasto the app has one more page, **Discover**: every impasto feature with its key and a
+**Try it** button. Where impasto owns a setting (Windows, Displays, Keyboard, Power and Presets), the page hands you
+over to impasto's Settings, so the two never fight. **Night light** switches impasto's own night light; set its warmth
+in impasto's night light panel. Look, Wallpaper, Mouse & Touchpad, Default apps, Startup apps, App placement, Keys
+and Status work as above.
+
+| Discover | Look |
+|---|---|
+| ![Discover — impasto](images/premium/impasto/discover.png) | ![Look — impasto](images/premium/impasto/look.png) |
+
+| Wallpaper | Keys |
+|---|---|
+| ![Wallpaper — impasto](images/premium/impasto/wallpaper.png) | ![Keys — impasto](images/premium/impasto/keys.png) |
+
+| Night light | Status |
+|---|---|
+| ![Night light — impasto](images/premium/impasto/night.png) | ![Status — impasto](images/premium/impasto/status.png) |

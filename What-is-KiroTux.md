@@ -21,12 +21,13 @@ The difference is the ISO itself: an image put together and tested for one Wayla
 | KiroTux Hyprland Noctalia | Hyprland + Noctalia |
 | KiroTux Niri Noctalia | Niri + Noctalia |
 | KiroTux Wayfire | Wayfire + waybar |
+| KiroTux Hyprland Impasto | Hyprland + impasto |
 
-More editions follow. Each compositor has its own premium settings app: the two Hyprland editions share one, the two Niri editions share one, and Wayfire has its own.
+More editions follow. Each compositor has its own premium settings app: the three Hyprland editions share one, the two Niri editions share one, and Wayfire has its own.
 
 ## Requirements
 
 - 64-bit PC with UEFI
-- A USB stick that can hold an ISO of about 4.5 GB
+- A USB stick that can hold an ISO of about 4.5 to 4.9 GB
 
 Full details on [Requirements](Requirements).

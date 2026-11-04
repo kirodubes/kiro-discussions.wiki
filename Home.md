@@ -4,12 +4,13 @@ KiroTux is built on [Kiro](https://kiroproject.be): the Wayland line of Kiro, re
 Each KiroTux ISO boots straight into a tuned Wayland desktop, installs it with a Wayland installer, and comes with
 a premium settings app built for that desktop.
 
-Five editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
+Six editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
 DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia), **KiroTux Niri Noctalia** (Niri with
-Noctalia) and **KiroTux Wayfire** (Wayfire with its 3D effects and waybar).
+Noctalia), **KiroTux Wayfire** (Wayfire with its 3D effects and waybar) and **KiroTux Hyprland Impasto** (Hyprland
+with the impasto shell).
 
-> **Current releases:** all five editions at v26.11.01 (November 1, 2026): Hyprland DMS, Niri DMS,
-> Hyprland Noctalia, Niri Noctalia and Wayfire. See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
+> **Current releases:** five editions at v26.11.01 (November 1, 2026): Hyprland DMS, Niri DMS,
+> Hyprland Noctalia, Niri Noctalia and Wayfire; Hyprland Impasto at v26.11.04 (November 4, 2026). See [Release Notes](Release-Notes) for what is in them and [Donate and Download](Donate-and-Download) to get it.
 
 **Watch the launch video:** [KIROTUX 001: Meet KiroTux](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
 
@@ -29,12 +30,14 @@ Noctalia) and **KiroTux Wayfire** (Wayfire with its 3D effects and waybar).
 - [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia)
 - [Edition: Niri Noctalia](Edition-Niri-Noctalia)
 - [Edition: Wayfire](Edition-Wayfire)
+- [Edition: Hyprland Impasto](Edition-Hyprland-Impasto)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
 - [Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia)
 - [Keybindings: Niri Noctalia](Keybindings-Niri-Noctalia)
 - [Keybindings: Wayfire](Keybindings-Wayfire)
+- [Keybindings: Hyprland Impasto](Keybindings-Hyprland-Impasto)
 - [Updating](Updating)
 
 ## Help and news
