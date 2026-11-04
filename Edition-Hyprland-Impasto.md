@@ -15,6 +15,10 @@ More screenshots in the [Gallery](Gallery#hyprland-impasto).
 
 **[Get KiroTux Hyprland Impasto on Ko-fi](https://ko-fi.com/s/a50edacc98)**
 
+**Watch:** KIRO 206: KiroTux Hyprland Impasto is here: glassy desktop, widgets, wallpaper colours (2:47)
+
+[![KIRO 206: KiroTux Hyprland Impasto is here](https://i.ytimg.com/vi/Mqlz8QkReho/hqdefault.jpg)](https://www.youtube.com/watch?v=Mqlz8QkReho)
+
 ## What's on the desktop
 
 - **Island bar** at the top with workspaces, search, clock and status icons (Super + Ctrl + B hides it)

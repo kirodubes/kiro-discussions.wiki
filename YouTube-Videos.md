@@ -2,7 +2,19 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 2:32:04.
+Newest first. Total running time: 2:34:51.
+
+## KIRO 206: KiroTux Hyprland Impasto is here: glassy desktop, widgets, wallpaper colours (2:47)
+
+The sixth edition: Hyprland with impasto as the desktop shell. The island bar with the control centre and
+appearance settings, the painted Kiro wallpaper and how every wallpaper recolours the bar, the panels, the terminal
+and your apps, impasto's Settings (Super + Shift + S), the keybindings overview (Super + Ctrl + S) and the
+right-click menu on the desktop. impasto is made by Andreu Massanet (GPL-3.0). See
+[Edition: Hyprland Impasto](Edition-Hyprland-Impasto) and [get it on Ko-fi](https://ko-fi.com/s/a50edacc98).
+
+[![KIRO 206: KiroTux Hyprland Impasto is here](https://i.ytimg.com/vi/Mqlz8QkReho/hqdefault.jpg)](https://www.youtube.com/watch?v=Mqlz8QkReho)
+
+https://www.youtube.com/watch?v=Mqlz8QkReho
 
 ## KIROTUX 013: Install KiroTux Wayfire: Wayland desktop with 3D effects, step by step in a VM (10:16)
 
