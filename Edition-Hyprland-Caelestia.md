@@ -32,6 +32,8 @@ More screenshots, dark and light, in the [Gallery](Gallery#hyprland-caelestia).
   copied to the clipboard
 - **Premium settings app** (Ctrl + Alt + H), see [Premium Settings App](Premium-Settings-App)
 
+![The Caelestia lock screen: weather, clock, password field, system load and notifications](images/desktop/hyprland-caelestia-lock.webp)
+
 ## Working with windows
 
 Windows tile automatically. Super + arrow keys move focus; Super + Shift + arrow keys swap windows.
