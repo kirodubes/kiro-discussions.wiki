@@ -1,8 +1,8 @@
 # Gallery
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
-[Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire) and
-[Hyprland Impasto](#hyprland-impasto).
+[Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
+[Hyprland Impasto](#hyprland-impasto) and [Hyprland Caelestia](#hyprland-caelestia).
 
 ## DMS colors follow your wallpaper
 
@@ -154,3 +154,21 @@ from each wallpaper, and some apps go light. See [Edition: Hyprland Impasto](Edi
 | Calculator, volume control and Meld comparing pacman.conf | The palette picker (Super + Alt + P) over Thunar |
 | ![impasto's list of every key](images/gallery/67-impasto-dark-every-key.jpg) | ![Fish Tweak Tool and Alacritty](images/gallery/72-impasto-light-fish-alacritty.jpg) |
 | impasto's list of every key (Super + Alt + H) over keybindings.txt | Fish Tweak Tool and Alacritty |
+
+## Hyprland Caelestia
+
+Hyprland with the Caelestia shell. Each wallpaper gives Caelestia, your apps and the terminal their colours; dark
+and light mode stay as you set them. See [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia).
+
+| | |
+|---|---|
+| ![The Caelestia desktop on the Kiro valley](images/gallery/73-caelestia-dark-desktop-kiro-valley.jpg) | ![The Caelestia dashboard in light mode](images/gallery/78-caelestia-light-dashboard.jpg) |
+| The desktop on the Kiro valley: the bar on the left and the rounded frame | The dashboard (Super + S) in light mode: weather, calendar, system load and media |
+| ![Thunar and the package manager](images/gallery/74-caelestia-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/79-caelestia-light-volume-wiki.jpg) |
+| Thunar and the package manager | Volume control and this wiki in Firefox |
+| ![The hyprland.lua config and Firefox](images/gallery/75-caelestia-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/80-caelestia-light-keybindings-app-packages.jpg) |
+| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![Meld, calculator and volume control](images/gallery/76-caelestia-dark-meld-calculator-volume.jpg) | ![Caelestia's settings next to Thunar](images/gallery/81-caelestia-light-settings-thunar.jpg) |
+| Meld comparing pacman.conf, the calculator and the volume control | Caelestia's own settings, Wallpaper and style (Super + Shift + S), next to Thunar |
+| ![The Caelestia launcher next to the keybindings](images/gallery/77-caelestia-dark-launcher-keybindings.jpg) | ![Fish Tweak Tool and the notifications sidebar](images/gallery/82-caelestia-light-fish-sidebar.jpg) |
+| The launcher (Super + D) next to keybindings.txt | Fish Tweak Tool, Alacritty and the notifications sidebar (Super + N) |

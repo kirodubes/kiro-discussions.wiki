@@ -1,7 +1,7 @@
 # Premium Settings App
 
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
-It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia and KiroTux Hyprland Impasto,
+It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire. They
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
@@ -177,3 +177,23 @@ and Status work as above.
 | Night light | Status |
 |---|---|
 | ![Night light — impasto](images/premium/impasto/night.png) | ![Status — impasto](images/premium/impasto/status.png) |
+
+## Kirotux Hyprland Premium on Caelestia
+
+On KiroTux Hyprland Caelestia the app works together with Caelestia. A new wallpaper goes through Caelestia, so its
+colours follow it; Light or Dark on the Look page also switches Caelestia's colours. **Power** writes its screen-off,
+lock and sleep times into Caelestia's own settings, so there is one idle timer, not two. Two things are only on this
+edition:
+
+- **Windows → Match Caelestia's frame:** gaps and corners that follow the rounded frame around your screen, with a
+  **Corner shape** setting (2 is a smooth curve, higher is squarer). It previews at once; Apply keeps it.
+- **Displays → Bar on this screen:** with two or more screens, hide Caelestia's bar on a screen; it slides in when the
+  pointer reaches the left edge. The last screen with a bar keeps it.
+
+| Windows | Power |
+|---|---|
+| ![Windows — Caelestia](images/premium/caelestia/windows.png) | ![Power — Caelestia](images/premium/caelestia/power.png) |
+
+| Keys | Status |
+|---|---|
+| ![Keys — Caelestia](images/premium/caelestia/keys.png) | ![Status — Caelestia](images/premium/caelestia/status.png) |

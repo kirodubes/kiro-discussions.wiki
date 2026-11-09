@@ -15,6 +15,7 @@
 - [Edition: Niri Noctalia](Edition-Niri-Noctalia)
 - [Edition: Wayfire](Edition-Wayfire)
 - [Edition: Hyprland Impasto](Edition-Hyprland-Impasto)
+- [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -22,6 +23,7 @@
 - [Keybindings: Niri Noctalia](Keybindings-Niri-Noctalia)
 - [Keybindings: Wayfire](Keybindings-Wayfire)
 - [Keybindings: Hyprland Impasto](Keybindings-Hyprland-Impasto)
+- [Keybindings: Hyprland Caelestia](Keybindings-Hyprland-Caelestia)
 - [Updating](Updating)
 
 **Help and news**
@@ -40,6 +42,7 @@
 - [Noctalia docs](https://docs.noctalia.dev)
 - [Wayfire wiki](https://github.com/WayfireWM/wayfire/wiki)
 - [impasto on GitHub](https://github.com/andreumassanet/impasto)
+- [Caelestia on GitHub](https://github.com/caelestia-dots/shell)
 
 **Kiro**
 - [Website](https://kiroproject.be)

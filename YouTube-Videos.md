@@ -2,7 +2,19 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 2:34:51.
+Newest first. Total running time: 2:46:47.
+
+## KIRO 215: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop (11:56)
+
+The seventh edition: Hyprland with Caelestia as the desktop shell. The install from the live session, then a first
+look: the bar on the left, the rounded frame, the launcher, the dashboard, the notifications sidebar, Caelestia's own
+settings and how every wallpaper recolours the desktop. Caelestia is made by soramane and the caelestia-dots
+contributors (GPL-3.0). See [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia) and
+[get it on Ko-fi](https://ko-fi.com/s/90ab737444).
+
+[![KIRO 215: KiroTux Hyprland Caelestia: install and first look](https://i.ytimg.com/vi/G1-YtF359Nw/hqdefault.jpg)](https://www.youtube.com/watch?v=G1-YtF359Nw)
+
+https://www.youtube.com/watch?v=G1-YtF359Nw
 
 ## KIRO 206: KiroTux Hyprland Impasto is here: glassy desktop, widgets, wallpaper colours (2:47)
 

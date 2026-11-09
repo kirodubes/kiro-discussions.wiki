@@ -13,6 +13,7 @@ Each edition is its own donation:
 - **[Get KiroTux Niri Noctalia on Ko-fi](https://ko-fi.com/s/b537924811)**
 - **[Get KiroTux Wayfire on Ko-fi](https://ko-fi.com/s/3753d043e6)**
 - **[Get KiroTux Hyprland Impasto on Ko-fi](https://ko-fi.com/s/a50edacc98)**
+- **[Get KiroTux Hyprland Caelestia on Ko-fi](https://ko-fi.com/s/90ab737444)**
 
 ## Verify the download
 
