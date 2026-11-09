@@ -15,6 +15,10 @@ More screenshots, dark and light, in the [Gallery](Gallery#hyprland-caelestia).
 
 [![KIRO 215: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop](https://i.ytimg.com/vi/G1-YtF359Nw/hqdefault.jpg)](https://www.youtube.com/watch?v=G1-YtF359Nw)
 
+**Watch:** KIRO 216: KiroTux Hyprland Caelestia hands-on: dashboard, wallpapers, premium app on two screens (21:43)
+
+[![KIRO 216: KiroTux Hyprland Caelestia hands-on](https://i.ytimg.com/vi/63DIJX_kUAY/hqdefault.jpg)](https://www.youtube.com/watch?v=63DIJX_kUAY)
+
 ## What's on the desktop
 
 - **Bar** on the left side with workspaces, status icons and the clock

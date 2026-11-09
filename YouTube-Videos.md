@@ -2,7 +2,19 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 2:46:47.
+Newest first. Total running time: 3:08:30.
+
+## KIRO 216: KiroTux Hyprland Caelestia hands-on: dashboard, wallpapers, premium app on two screens (21:43)
+
+No install this time: a hands-on tour on real hardware, an RTX 2060 with two screens. The bar, the launcher and the
+dashboard, the keybindings cheat sheet (Super + Ctrl + S), wallpapers with Variety and Caelestia's own selector, the
+quick toggles and Caelestia's settings. Then the premium app (Ctrl + Alt + H): window corners, borders, gaps, cursors,
+fonts and the Displays page that puts your screens in the right order on Wayland. See
+[Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia) and [get it on Ko-fi](https://ko-fi.com/s/90ab737444).
+
+[![KIRO 216: KiroTux Hyprland Caelestia hands-on](https://i.ytimg.com/vi/63DIJX_kUAY/hqdefault.jpg)](https://www.youtube.com/watch?v=63DIJX_kUAY)
+
+https://www.youtube.com/watch?v=63DIJX_kUAY
 
 ## KIRO 215: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop (11:56)
 
