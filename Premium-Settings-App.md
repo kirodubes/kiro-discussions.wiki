@@ -20,7 +20,26 @@ panels too, so everything is light or dark together.
 
 | Hyprland | Niri |
 |---|---|
-| ![Look — Hyprland](images/premium/look.png) | ![Look — Niri](images/premium/niri/look.png) |
+| ![Look — Hyprland](images/premium/2026-11/hyprland-dms/look.png) | ![Look — Niri](images/premium/2026-11/niri-dms/look.png) |
+
+## Themes
+
+Whole looks painted with Kiro Atelier. One click changes the whole desktop: wallpaper, colours, light or dark,
+icons, cursor, windows, Qt apps and the login screen, not only the wallpaper. Your keyboard, screens and apps stay as
+they are, and **Back to my previous look** undoes it.
+
+| Hyprland | Niri |
+|---|---|
+| ![Themes — Hyprland](images/premium/2026-11/hyprland-dms/themes.png) | ![Themes — Niri](images/premium/2026-11/niri-dms/themes.png) |
+
+## Presets
+
+Ready-made window looks (Kiro default, Minimal, Glass, Calm), your own saved looks with import and export, and
+**Undo** for your last changes.
+
+| Hyprland | Niri |
+|---|---|
+| ![Presets — Hyprland](images/premium/2026-11/hyprland-dms/presets.png) | ![Presets — Niri](images/premium/2026-11/niri-dms/presets.png) |
 
 ## Windows
 
@@ -29,7 +48,7 @@ right away: **Apply** keeps them, **Revert** drops the preview.
 
 | Hyprland | Niri |
 |---|---|
-| ![Windows — Hyprland](images/premium/windows.png) | ![Windows — Niri](images/premium/niri/windows.png) |
+| ![Windows — Hyprland](images/premium/2026-11/hyprland-dms/windows.png) | ![Windows — Niri](images/premium/2026-11/niri-dms/windows.png) |
 
 ## Wallpaper
 
@@ -42,7 +61,7 @@ Browse the Kiro wallpapers or your Variety downloads and apply one, or step thro
 
 | Hyprland | Niri |
 |---|---|
-| ![Wallpaper — Hyprland](images/premium/wallpaper.png) | ![Wallpaper — Niri](images/premium/niri/wallpaper.png) |
+| ![Wallpaper — Hyprland](images/premium/2026-11/hyprland-dms/wallpaper.png) | ![Wallpaper — Niri](images/premium/2026-11/niri-dms/wallpaper.png) |
 
 ## Displays
 
@@ -51,7 +70,24 @@ confirm within 15 seconds the old settings come back, so a wrong setting never l
 
 | Hyprland | Niri |
 |---|---|
-| ![Displays — Hyprland](images/premium/displays.png) | ![Displays — Niri](images/premium/niri/displays.png) |
+| ![Displays — Hyprland](images/premium/2026-11/hyprland-dms/displays.png) | ![Displays — Niri](images/premium/2026-11/niri-dms/displays.png) |
+
+## Wi-Fi
+
+Choose your network and type its password right here. Connected by cable, the page says so.
+
+| Hyprland | Niri |
+|---|---|
+| ![Wi-Fi — Hyprland](images/premium/2026-11/hyprland-dms/wifi.png) | ![Wi-Fi — Niri](images/premium/2026-11/niri-dms/wifi.png) |
+
+## Bluetooth
+
+Put headphones, a speaker, a mouse or a game pad in pairing mode, search, then press **Connect**. A keyboard that
+asks for a PIN is paired from the Bluetooth panel in the bar.
+
+| Hyprland | Niri |
+|---|---|
+| ![Bluetooth — Hyprland](images/premium/2026-11/hyprland-dms/bluetooth.png) | ![Bluetooth — Niri](images/premium/2026-11/niri-dms/bluetooth.png) |
 
 ## Mouse & Touchpad
 
@@ -60,15 +96,15 @@ typing, and keyboard repeat with a field to test it.
 
 | Hyprland | Niri |
 |---|---|
-| ![Mouse & Touchpad — Hyprland](images/premium/mouse.png) | ![Mouse & Touchpad — Niri](images/premium/niri/mouse.png) |
+| ![Mouse & Touchpad — Hyprland](images/premium/2026-11/hyprland-dms/mouse.png) | ![Mouse & Touchpad — Niri](images/premium/2026-11/niri-dms/mouse.png) |
 
 ## Keyboard
 
-Your keyboard layout, plus an optional second one to switch to with Alt+Shift.
+Your keyboard layout, plus an optional second one: switch between them with Left Ctrl + Right Ctrl.
 
 | Hyprland | Niri |
 |---|---|
-| ![Keyboard — Hyprland](images/premium/keyboard.png) | ![Keyboard — Niri](images/premium/niri/keyboard.png) |
+| ![Keyboard — Hyprland](images/premium/2026-11/hyprland-dms/keyboard.png) | ![Keyboard — Niri](images/premium/2026-11/niri-dms/keyboard.png) |
 
 ## Default apps
 
@@ -76,7 +112,7 @@ Choose the terminal, file manager, web browser and text editor that your keys op
 
 | Hyprland | Niri |
 |---|---|
-| ![Default apps — Hyprland](images/premium/apps.png) | ![Default apps — Niri](images/premium/niri/apps.png) |
+| ![Default apps — Hyprland](images/premium/2026-11/hyprland-dms/apps.png) | ![Default apps — Niri](images/premium/2026-11/niri-dms/apps.png) |
 
 ## Startup apps
 
@@ -84,7 +120,16 @@ Apps that open by themselves when you log in.
 
 | Hyprland | Niri |
 |---|---|
-| ![Startup apps — Hyprland](images/premium/startup.png) | ![Startup apps — Niri](images/premium/niri/startup.png) |
+| ![Startup apps — Hyprland](images/premium/2026-11/hyprland-dms/startup.png) | ![Startup apps — Niri](images/premium/2026-11/niri-dms/startup.png) |
+
+## Remove apps
+
+Your apps, biggest first. **Remove** opens a terminal: pacman shows what else goes and asks before it removes
+anything.
+
+| Hyprland | Niri |
+|---|---|
+| ![Remove apps — Hyprland](images/premium/2026-11/hyprland-dms/remove.png) | ![Remove apps — Niri](images/premium/2026-11/niri-dms/remove.png) |
 
 ## App placement
 
@@ -92,7 +137,7 @@ Choose on which screen an app opens.
 
 | Hyprland | Niri |
 |---|---|
-| ![App placement — Hyprland](images/premium/placement.png) | ![App placement — Niri](images/premium/niri/placement.png) |
+| ![App placement — Hyprland](images/premium/2026-11/hyprland-dms/placement.png) | ![App placement — Niri](images/premium/2026-11/niri-dms/placement.png) |
 
 ## Power
 
@@ -102,7 +147,7 @@ page points you to Noctalia's own settings, which handle idle, lock and sleep.
 
 | Hyprland | Niri |
 |---|---|
-| ![Power — Hyprland](images/premium/power.png) | ![Power — Niri](images/premium/niri/power.png) |
+| ![Power — Hyprland](images/premium/2026-11/hyprland-dms/power.png) | ![Power — Niri](images/premium/2026-11/niri-dms/power.png) |
 
 ## Night light
 
@@ -112,7 +157,7 @@ Noctalia, use Noctalia's own night light (Noctalia settings, Super + Shift + S).
 
 | Hyprland | Niri |
 |---|---|
-| ![Night light — Hyprland](images/premium/night.png) | ![Night light — Niri](images/premium/niri/night.png) |
+| ![Night light — Hyprland](images/premium/2026-11/hyprland-dms/night.png) | ![Night light — Niri](images/premium/2026-11/niri-dms/night.png) |
 
 ## Keys
 
@@ -120,16 +165,15 @@ Every keyboard shortcut your desktop has right now, with a search box: type "ter
 
 | Hyprland | Niri |
 |---|---|
-| ![Keys — Hyprland](images/premium/keys.png) | ![Keys — Niri](images/premium/niri/keys.png) |
+| ![Keys — Hyprland](images/premium/2026-11/hyprland-dms/keys.png) | ![Keys — Niri](images/premium/2026-11/niri-dms/keys.png) |
 
-## Presets
+## Update & News
 
-Ready-made window looks (Kiro default, Minimal, Glass, Calm), your own saved looks with import and export, and
-**Undo** for your last changes.
+Update the system with one button, and read the KiroTux News: what each new version of the app brings.
 
 | Hyprland | Niri |
 |---|---|
-| ![Presets — Hyprland](images/premium/presets.png) | ![Presets — Niri](images/premium/niri/presets.png) |
+| ![Update & News — Hyprland](images/premium/2026-11/hyprland-dms/update.png) | ![Update & News — Niri](images/premium/2026-11/niri-dms/update.png) |
 
 ## Status
 
@@ -137,7 +181,7 @@ What the app detected: the edition, its config file and the shell.
 
 | Hyprland | Niri |
 |---|---|
-| ![Status — Hyprland](images/premium/status.png) | ![Status — Niri](images/premium/niri/status.png) |
+| ![Status — Hyprland](images/premium/2026-11/hyprland-dms/status.png) | ![Status — Niri](images/premium/2026-11/niri-dms/status.png) |
 
 ## Kirotux Wayfire Premium
 
@@ -148,15 +192,15 @@ blur and the open/close animations; wobbly windows, the cube and expo stay on, t
 
 | Look | Windows |
 |---|---|
-| ![Look — Wayfire](images/premium/wayfire/look.png) | ![Windows — Wayfire](images/premium/wayfire/windows.png) |
+| ![Look — Wayfire](images/premium/2026-11/wayfire/look.png) | ![Windows — Wayfire](images/premium/2026-11/wayfire/windows.png) |
 
 | Wallpaper | Keys |
 |---|---|
-| ![Wallpaper — Wayfire](images/premium/wayfire/wallpaper.png) | ![Keys — Wayfire](images/premium/wayfire/keys.png) |
+| ![Wallpaper — Wayfire](images/premium/2026-11/wayfire/wallpaper.png) | ![Keys — Wayfire](images/premium/2026-11/wayfire/keys.png) |
 
 | App placement | Presets |
 |---|---|
-| ![App placement — Wayfire](images/premium/wayfire/placement.png) | ![Presets — Wayfire](images/premium/wayfire/presets.png) |
+| ![App placement — Wayfire](images/premium/2026-11/wayfire/placement.png) | ![Presets — Wayfire](images/premium/2026-11/wayfire/presets.png) |
 
 ## Kirotux Hyprland Premium on impasto
 
@@ -168,15 +212,15 @@ and Status work as above.
 
 | Discover | Look |
 |---|---|
-| ![Discover — impasto](images/premium/impasto/discover.png) | ![Look — impasto](images/premium/impasto/look.png) |
+| ![Discover — impasto](images/premium/2026-11/hyprland-impasto/discover.png) | ![Look — impasto](images/premium/2026-11/hyprland-impasto/look.png) |
 
 | Wallpaper | Keys |
 |---|---|
-| ![Wallpaper — impasto](images/premium/impasto/wallpaper.png) | ![Keys — impasto](images/premium/impasto/keys.png) |
+| ![Wallpaper — impasto](images/premium/2026-11/hyprland-impasto/wallpaper.png) | ![Keys — impasto](images/premium/2026-11/hyprland-impasto/keys.png) |
 
 | Night light | Status |
 |---|---|
-| ![Night light — impasto](images/premium/impasto/night.png) | ![Status — impasto](images/premium/impasto/status.png) |
+| ![Night light — impasto](images/premium/2026-11/hyprland-impasto/night.png) | ![Status — impasto](images/premium/2026-11/hyprland-impasto/status.png) |
 
 ## Kirotux Hyprland Premium on Caelestia
 
@@ -192,8 +236,8 @@ edition:
 
 | Windows | Power |
 |---|---|
-| ![Windows — Caelestia](images/premium/caelestia/windows.png) | ![Power — Caelestia](images/premium/caelestia/power.png) |
+| ![Windows — Caelestia](images/premium/2026-11/hyprland-caelestia/windows.png) | ![Power — Caelestia](images/premium/2026-11/hyprland-caelestia/power.png) |
 
 | Keys | Status |
 |---|---|
-| ![Keys — Caelestia](images/premium/caelestia/keys.png) | ![Status — Caelestia](images/premium/caelestia/status.png) |
+| ![Keys — Caelestia](images/premium/2026-11/hyprland-caelestia/keys.png) | ![Status — Caelestia](images/premium/2026-11/hyprland-caelestia/status.png) |
