@@ -51,20 +51,8 @@ KiroTux packages and configures these projects; their own docs go deeper.
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
 ### v26.11.28 — November 28, 2026
-**Why a new ISO:** NVIDIA's new 620 driver gave a black screen after login on machines with two or more screens.
-This ISO fixes that, brings a better installer and a month of premium-app work.
-
-#### No black screen with NVIDIA and two or more screens
-- **What happened:** with NVIDIA's 620 driver (620.70.06 and 620.73.04), the screens stayed black after you logged
-  in, while the desktop was running behind them. It is a bug in NVIDIA's driver, tracked by NVIDIA as bug 7126445
-  ([open-gpu-kernel-modules #1553](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1553)). It hits Wayland
-  desktops with two or more screens.
-- **The fix:** KiroTux now sets one NVIDIA driver option, `opportunistic_flip_sync=0`, while the 620 driver is
-  installed, on every NVIDIA boot line and in the live session. When NVIDIA ships a fixed driver, KiroTux removes it
-  by itself on that update.
-- **Tested** on an RTX 2060 with two screens (boot line 2, btrfs, systemd-boot): a picture on both screens.
-- **Already installed?** Run `sudo pacman -Syu`, then `sudo pacman -S kiro-hwd`, and reboot. Screen black right now?
-  At the login screen press `Ctrl + Alt + F3` and do it from the text console. See [Known Issues](Known-Issues).
+**Why a new ISO:** a month of new features in the premium settings app, a better installer and fresh software,
+plus a fix for NVIDIA's new driver, which left the screens black after login with two or more screens.
 
 #### A better installer
 - **Dates, numbers and money follow your language,** not only the text. Formats you set by hand are kept.
@@ -86,6 +74,18 @@ This ISO fixes that, brings a better installer and a month of premium-app work.
 - **Displays:** an **Identify** button, resolutions listed from big to small, and correct placement with three or
   more screens.
 - **Many fixes** around light and dark themes, forced themes and app placement.
+
+#### NVIDIA with two or more screens
+- **What happened:** with NVIDIA's 620 driver (620.70.06 and 620.73.04), the screens stayed black after you logged
+  in, while the desktop was running behind them. It is a bug in NVIDIA's driver, tracked by NVIDIA as bug 7126445
+  ([open-gpu-kernel-modules #1553](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1553)). It hits Wayland
+  desktops with two or more screens.
+- **The fix:** KiroTux now sets one NVIDIA driver option, `opportunistic_flip_sync=0`, while the 620 driver is
+  installed, on every NVIDIA boot line and in the live session. When NVIDIA ships a fixed driver, KiroTux removes it
+  by itself on that update.
+- **Tested** on an RTX 2060 with two screens (boot line 2, btrfs, systemd-boot): a picture on both screens.
+- **Already installed?** Run `sudo pacman -Syu`, then `sudo pacman -S kiro-hwd`, and reboot. Screen black right now?
+  At the login screen press `Ctrl + Alt + F3` and do it from the text console. See [Known Issues](Known-Issues).
 
 #### Also new
 - **KiroTux wallpapers** and the **Surfn Kiro** icons come with the ISO; **AV1 video** plays smoothly.
