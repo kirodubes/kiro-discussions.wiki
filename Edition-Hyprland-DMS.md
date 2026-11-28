@@ -50,18 +50,6 @@ Newest first. The same list for every edition: [Release Notes](Release-Notes).
 **Why a new ISO:** a month of new features in the premium settings app, a better installer and fresh software,
 plus a fix for NVIDIA's new driver, which left the screens black after login with two or more screens.
 
-#### A better installer
-- **Dates, numbers and money follow your language.** Pick Français on the first page and the installed system uses
-  French formats too (for example `fr_BE`), not only French text. Before, a language picked after the installer had
-  found your location kept the US formats. Formats you set by hand on the Location page are kept.
-- **"Encrypt system" is easy to find:** the checkbox on the Erase disk page is bold and blue now. It sat small under
-  the swap choice and was easy to miss.
-- **Easier rescue:** on UEFI the root partition gets the systemd root partition type. systemd can then find your
-  system on its own, even when the boot entry or `/etc/fstab` is broken.
-- **A lighter installer:** it only carries the parts KiroTux uses. The GRUB / systemd-boot choice stays.
-- **Tested:** GRUB and systemd-boot, ext4 and xfs, LUKS2 encryption, a swap file, Dutch and French, on an NVIDIA
-  desktop and in a QEMU virtual machine.
-
 #### The premium settings app (Ctrl + Alt + H)
 - **Themes:** save your whole look and get it back later, or pick one of 12 built-in themes made on the KiroTux
   paintings. A theme also sets your Qt apps and the picture on the login screen. **Kiro default** puts everything
@@ -78,6 +66,18 @@ plus a fix for NVIDIA's new driver, which left the screens black after login wit
 - **Power:** on laptops that support it, stop charging at 80 % or 60 % so the battery lasts longer.
 - **Login screen:** optionally a different KiroTux painting every time.
 - **Many fixes** around light and dark themes, forced themes and app placement.
+
+#### A better installer
+- **Dates, numbers and money follow your language.** Pick Français on the first page and the installed system uses
+  French formats too (for example `fr_BE`), not only French text. Before, a language picked after the installer had
+  found your location kept the US formats. Formats you set by hand on the Location page are kept.
+- **"Encrypt system" is easy to find:** the checkbox on the Erase disk page is bold and blue now. It sat small under
+  the swap choice and was easy to miss.
+- **Easier rescue:** on UEFI the root partition gets the systemd root partition type. systemd can then find your
+  system on its own, even when the boot entry or `/etc/fstab` is broken.
+- **A lighter installer:** it only carries the parts KiroTux uses. The GRUB / systemd-boot choice stays.
+- **Tested:** GRUB and systemd-boot, ext4 and xfs, LUKS2 encryption, a swap file, Dutch and French, on an NVIDIA
+  desktop and in a QEMU virtual machine.
 
 #### NVIDIA with two or more screens
 - **What happened:** with NVIDIA's 620 driver (620.70.06 and 620.73.04), the screens stayed black after you logged

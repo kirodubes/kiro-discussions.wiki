@@ -54,13 +54,6 @@ Newest first. The same list for every edition: [Release Notes](Release-Notes).
 **Why a new ISO:** a month of new features in the premium settings app, a better installer and fresh software,
 plus a fix for NVIDIA's new driver, which left the screens black after login with two or more screens.
 
-#### A better installer
-- **Dates, numbers and money follow your language,** not only the text. Formats you set by hand are kept.
-- **"Encrypt system" is easy to find:** bold and blue on the Erase disk page.
-- **Easier rescue:** on UEFI the root partition gets the systemd root partition type, so systemd finds your system
-  even when the boot entry or `/etc/fstab` is broken.
-- **A lighter installer;** the GRUB / systemd-boot choice stays.
-
 #### The premium settings app (Ctrl + Alt + H)
 - **Themes:** save your whole look, or pick one of 12 built-in themes made on the KiroTux paintings. **Kiro default**
   puts everything back the way it was installed.
@@ -74,6 +67,13 @@ plus a fix for NVIDIA's new driver, which left the screens black after login wit
 - **Displays:** an **Identify** button, resolutions listed from big to small, and correct placement with three or
   more screens.
 - **Many fixes** around light and dark themes, forced themes and app placement.
+
+#### A better installer
+- **Dates, numbers and money follow your language,** not only the text. Formats you set by hand are kept.
+- **"Encrypt system" is easy to find:** bold and blue on the Erase disk page.
+- **Easier rescue:** on UEFI the root partition gets the systemd root partition type, so systemd finds your system
+  even when the boot entry or `/etc/fstab` is broken.
+- **A lighter installer;** the GRUB / systemd-boot choice stays.
 
 #### NVIDIA with two or more screens
 - **What happened:** with NVIDIA's 620 driver (620.70.06 and 620.73.04), the screens stayed black after you logged
