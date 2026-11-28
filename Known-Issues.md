@@ -8,7 +8,7 @@
 **Why:** a bug in NVIDIA's 620 driver, NVIDIA bug 7126445
 ([open-gpu-kernel-modules #1553](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1553)). No fixed driver yet.
 
-**Fixed in the ISO:** KiroTux Hyprland DMS v26.11.28 and later set the fix by themselves. Other editions get it with
+**Fixed in the ISO:** KiroTux Hyprland DMS and Niri DMS v26.11.28 and later set the fix by themselves. Other editions get it with
 their next ISO.
 
 **Fix it on an installed system:**

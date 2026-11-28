@@ -4,6 +4,7 @@ Every KiroTux ISO release, newest first. The full notes are on each edition's pa
 
 | Date | Version | Edition | Why a new ISO |
 |---|---|---|---|
+| November 28, 2026 | v26.11.28 | [Niri DMS](Edition-Niri-DMS#v261128--november-28-2026) | NVIDIA's new 620 driver gave a black screen after login on machines with two or more screens. This ISO fixes that, brings a better installer and a month of premium-app work. |
 | November 28, 2026 | v26.11.28 | [Hyprland DMS](Edition-Hyprland-DMS#v261128--november-28-2026) | NVIDIA's new 620 driver gave a black screen after login on machines with two or more screens. This ISO fixes that, brings a better installer and a month of premium-app work. |
 | November 9, 2026 | v26.11.09 | [Hyprland Caelestia](Edition-Hyprland-Caelestia#v261109--november-9-2026) | The first KiroTux Hyprland Caelestia release: Hyprland with the Caelestia desktop shell, built on Kiro and tested as one ISO. |
 | November 4, 2026 | v26.11.04 | [Hyprland Impasto](Edition-Hyprland-Impasto#v261104--november-4-2026) | The first KiroTux Hyprland Impasto release: Hyprland with the impasto desktop shell, built on Kiro and tested as one ISO. |

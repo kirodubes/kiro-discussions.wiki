@@ -50,6 +50,55 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.11.28 — November 28, 2026
+**Why a new ISO:** NVIDIA's new 620 driver gave a black screen after login on machines with two or more screens.
+This ISO fixes that, brings a better installer and a month of premium-app work.
+
+#### No black screen with NVIDIA and two or more screens
+- **What happened:** with NVIDIA's 620 driver (620.70.06 and 620.73.04), the screens stayed black after you logged
+  in, while the desktop was running behind them. It is a bug in NVIDIA's driver, tracked by NVIDIA as bug 7126445
+  ([open-gpu-kernel-modules #1553](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1553)). It hits Wayland
+  desktops with two or more screens.
+- **The fix:** KiroTux now sets one NVIDIA driver option, `opportunistic_flip_sync=0`, while the 620 driver is
+  installed, on every NVIDIA boot line and in the live session. When NVIDIA ships a fixed driver, KiroTux removes it
+  by itself on that update.
+- **Tested** on an RTX 2060 with two screens (boot line 2, btrfs, systemd-boot): a picture on both screens.
+- **Already installed?** Run `sudo pacman -Syu`, then `sudo pacman -S kiro-hwd`, and reboot. Screen black right now?
+  At the login screen press `Ctrl + Alt + F3` and do it from the text console. See [Known Issues](Known-Issues).
+
+#### A better installer
+- **Dates, numbers and money follow your language,** not only the text. Formats you set by hand are kept.
+- **"Encrypt system" is easy to find:** bold and blue on the Erase disk page.
+- **Easier rescue:** on UEFI the root partition gets the systemd root partition type, so systemd finds your system
+  even when the boot entry or `/etc/fstab` is broken.
+- **A lighter installer;** the GRUB / systemd-boot choice stays.
+
+#### The premium settings app (Ctrl + Alt + H)
+- **Themes:** save your whole look, or pick one of 12 built-in themes made on the KiroTux paintings. **Kiro default**
+  puts everything back the way it was installed.
+- **Welcome:** a Welcome page with your wallpaper, colours, display and Wi-Fi, and **Try it**: a short tour with the
+  keys of your own desktop. The **Welcome tour** button brings it back any time.
+- **Desktop colours** (Look page): the bar, the panels, your apps and the window borders take the colours of your
+  wallpaper, in ten styles.
+- **New pages:** Wi-Fi, Bluetooth, Remove apps and Update & News. A **search field** (Ctrl + F) finds any setting.
+- **Power:** choose when the screen locks, turns off and the computer sleeps.
+- **Day and night** at sunrise and sunset for your city, worked out on your computer.
+- **Displays:** an **Identify** button, resolutions listed from big to small, and correct placement with three or
+  more screens.
+- **Many fixes** around light and dark themes, forced themes and app placement.
+
+#### Also new
+- **KiroTux wallpapers** and the **Surfn Kiro** icons come with the ISO; **AV1 video** plays smoothly.
+- **Fresh software:** kernel 7.3.6 (LTS 6.18.65 as backup), DankMaterialShell 2.1.2, Firefox 161, Mesa 26.3 and the
+  November Arch updates.
+- **Known, not new:** the very first login can show niri's "failed to load config" banner while DMS restarts once;
+  the bar comes back and everything works.
+- **Packages:** `kiro-hwd` 26.11-05, `kirotux-calamares` 3.4.2.r20-4, `kirotux-calamares-config` 26.11-24,
+  `kirotux-niri-premium` 26.11-21, `kiro-niri-dms` 26.11-08, `dux-shell` 2.1.2, `niri` 26.04, `nvidia-utils`
+  620.73.04, `kirotux-wallpapers` 26.11-01, `kirotux-sddm-simplicity` 26.11-05, `kiro-system-files` 26.11-22,
+  `archlinux-tweak-tool` 26.11-48.
+- **Get it:** [KiroTux Niri DMS on Ko-fi](https://ko-fi.com/s/b8f11814a2).
+
 ### v26.11.01 — November 1, 2026
 **Why a new ISO:** the November release of all five editions: everything now follows your language, and the
 installer gets a clearer boot-loader choice.
