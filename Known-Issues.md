@@ -1,5 +1,39 @@
 # Known Issues
 
+## NVIDIA 620 driver: black screen after login with two or more screens
+
+**Who:** an NVIDIA card with **two or more screens**, on a Wayland desktop, with NVIDIA driver 620
+(`pacman -Q nvidia-utils` shows 620.x). After login the screens stay black, while the desktop runs behind them.
+
+**Why:** a bug in NVIDIA's 620 driver, NVIDIA bug 7126445
+([open-gpu-kernel-modules #1553](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1553)). No fixed driver yet.
+
+**Fixed in the ISO:** KiroTux Hyprland DMS v26.11.28 and later set the fix by themselves. Other editions get it with
+their next ISO.
+
+**Fix it on an installed system:**
+1. Screen black? Reboot, and **at the login screen** (before you log in) press `Ctrl + Alt + F3` and log in on the
+   text console. On a working desktop, just open a terminal.
+2. Run:
+   ```
+   sudo pacman -Syu
+   sudo pacman -S kiro-hwd
+   ```
+   `kiro-hwd` writes `/etc/modprobe.d/11-kiro-hwd-flip.conf` with `options nvidia_modeset opportunistic_flip_sync=0`
+   and keeps it in step with your driver: it goes away by itself once NVIDIA ships a fixed driver.
+3. `sudo reboot`. Check it with `cat /sys/module/nvidia_modeset/parameters/opportunistic_flip_sync`: it should show `N`.
+
+**Plan B, if it is still black:** go back to driver 615.78.08, which doesn't have the bug:
+```
+sudo pacman -U https://archive.archlinux.org/packages/n/nvidia-utils/nvidia-utils-615.78.08-2-x86_64.pkg.tar.zst \
+  https://archive.archlinux.org/packages/n/nvidia-open-dkms/nvidia-open-dkms-615.78.08-2-x86_64.pkg.tar.zst \
+  https://archive.archlinux.org/packages/n/nvidia-settings/nvidia-settings-615.78.08-1-x86_64.pkg.tar.zst \
+  https://archive.archlinux.org/packages/o/opencl-nvidia/opencl-nvidia-615.78.08-2-x86_64.pkg.tar.zst
+```
+Then add `IgnorePkg = nvidia-utils nvidia-open-dkms nvidia-settings opencl-nvidia` under `[options]` in
+`/etc/pacman.conf` (on a line of its own, no comment behind it) and reboot. Remove that line again once NVIDIA ships
+a fixed driver. Questions: [Discussions #137](https://github.com/kirodubes/kiro-discussions/discussions/137).
+
 ## VirtualBox: the desktop shell doesn't show properly (DMS editions)
 
 DankMaterialShell needs proper 3D acceleration. In VirtualBox the bar can be missing, or the graphics can break,

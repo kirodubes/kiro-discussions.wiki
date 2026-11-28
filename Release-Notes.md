@@ -2,6 +2,66 @@
 
 One entry per KiroTux ISO release, newest first. Each heading names its edition.
 
+## Hyprland DMS v26.11.28 — November 28, 2026
+**Why a new ISO:** NVIDIA's new 620 driver gave a black screen after login on machines with two or more screens.
+This ISO fixes that, brings a better installer and a month of premium-app work.
+
+### No black screen with NVIDIA and two or more screens
+- **What happened:** with NVIDIA's 620 driver (620.70.06 and 620.73.04), the screens stayed black after you logged
+  in, while the desktop was running behind them. It is a bug in NVIDIA's driver, tracked by NVIDIA as bug 7126445
+  ([open-gpu-kernel-modules #1553](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1553)). It hits Wayland
+  desktops (Hyprland, KDE Plasma and others) with two or more screens, on RTX 20, 30, 40 and 50 cards.
+- **The fix:** KiroTux now sets one NVIDIA driver option, `opportunistic_flip_sync=0`, while the 620 driver is
+  installed. It is applied on every install path: the default NVIDIA boot line (line 2) as well as auto-detect
+  (line 3), and on the live session. When NVIDIA ships a fixed driver, KiroTux removes the option by itself on that
+  update; you don't have to do anything.
+- **Tested** on an RTX 2060 with two screens: picture at every one of four logins, three suspends, and ten times
+  screen off and on. Without the fix, the very first login was black.
+- **Already installed?** Run `sudo pacman -Syu`, then `sudo pacman -S kiro-hwd`, and reboot. Screen black right now?
+  At the login screen press `Ctrl + Alt + F3` and do it from the text console. See
+  [Known Issues](Known-Issues) for the details and for plan B.
+
+### A better installer
+- **Dates, numbers and money follow your language.** Pick Français on the first page and the installed system uses
+  French formats too (for example `fr_BE`), not only French text. Before, a language picked after the installer had
+  found your location kept the US formats. Formats you set by hand on the Location page are kept.
+- **"Encrypt system" is easy to find:** the checkbox on the Erase disk page is bold and blue now. It sat small under
+  the swap choice and was easy to miss.
+- **Easier rescue:** on UEFI the root partition gets the systemd root partition type. systemd can then find your
+  system on its own, even when the boot entry or `/etc/fstab` is broken.
+- **A lighter installer:** it only carries the parts KiroTux uses. The GRUB / systemd-boot choice stays.
+- **Tested:** GRUB and systemd-boot, ext4 and xfs, LUKS2 encryption, a swap file, Dutch and French, on an NVIDIA
+  desktop and in a QEMU virtual machine.
+
+### The premium settings app (Ctrl + Alt + H)
+- **Themes:** save your whole look and get it back later, or pick one of 12 built-in themes made on the KiroTux
+  paintings. A theme also sets your Qt apps and the picture on the login screen. **Kiro default** puts everything
+  back the way it was installed.
+- **Welcome:** a Welcome page with your wallpaper, colours, display and Wi-Fi, and **Try it**: a short tour with the
+  keys of your own desktop. The **Welcome tour** button brings it back any time.
+- **Desktop colours** (Look page): one click gives the bar, the panels, your apps and the window borders the
+  colours of your wallpaper, in ten styles.
+- **Day and night** can switch at sunrise and sunset for your city, worked out on your computer (nothing goes
+  online).
+- **Displays:** an **Identify** button shows each screen's name in big letters on that screen; resolutions are
+  listed from big to small; with three or more screens, two screens on the same side no longer land on top of each
+  other.
+- **Power:** on laptops that support it, stop charging at 80 % or 60 % so the battery lasts longer.
+- **Login screen:** optionally a different KiroTux painting every time.
+- **Many fixes** around light and dark themes, forced themes and app placement.
+
+### Also new
+- **KiroTux wallpapers** and the **Surfn Kiro** icons come with the ISO.
+- **AV1 video plays smoothly** in every video player, also without AV1 hardware decoding.
+- **Fresh software:** kernel 7.3.6 (LTS 6.18.65 as backup), Hyprland 0.57.2, DankMaterialShell 2.1.2, Firefox 161,
+  Mesa 26.3 and the November Arch updates.
+- **Packages:** `kiro-hwd` 26.11-05, `kirotux-calamares` 3.4.2.r20-4, `kirotux-calamares-config` 26.11-24,
+  `kirotux-hyprland-premium` 26.11-32, `kiro-hyprland-dms` 26.11-06, `dux-shell` 2.1.2, `hyprland` 0.57.2,
+  `nvidia-utils` 620.73.04, `kirotux-wallpapers` 26.11-01, `kirotux-sddm-simplicity` 26.11-05,
+  `kiro-system-files` 26.11-22, `archlinux-tweak-tool` 26.11-46.
+- **Get it:** [KiroTux Hyprland DMS on Ko-fi](https://ko-fi.com/s/1246f80350). See
+  [Hyprland DMS](Edition-Hyprland-DMS).
+
 ## Hyprland Caelestia v26.11.09 — November 9, 2026
 **Why a new ISO:** the first KiroTux Hyprland Caelestia release: Hyprland with the Caelestia desktop shell, built on
 Kiro and tested as one ISO.
