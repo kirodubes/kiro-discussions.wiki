@@ -43,3 +43,48 @@ KiroTux packages and configures these projects; their own docs go deeper.
 - Hyprland: [GitHub](https://github.com/hyprwm/Hyprland) · [Hyprland wiki](https://wiki.hypr.land)
 - Noctalia: [GitHub](https://github.com/noctalia-dev/noctalia) · [Noctalia docs](https://docs.noctalia.dev)
 - Arch Wiki: [Hyprland](https://wiki.archlinux.org/title/Hyprland)
+
+## Releases
+
+Newest first. The same list for every edition: [Release Notes](Release-Notes).
+
+### v26.11.01 — November 1, 2026
+**Why a new ISO:** the November release of all five editions: everything now follows your language, and the
+installer gets a clearer boot-loader choice.
+
+**For every edition**
+- **Everything speaks your language:** the premium settings app, the Arch Linux Tweak Tool, KiroTux Drive, Kiro ISO
+  Builder and Kiro News come in 14 languages: English, Dutch, German, French, Spanish, Italian, Brazilian Portuguese, Polish, Romanian, Hungarian, Turkish, Russian, Japanese and simplified Chinese. They follow your system language from the first start; the
+  language menu at the top right of each app picks another. KiroTux News items are translated too.
+- **A clearer boot-loader choice in the installer:** GRUB (recommended) and systemd-boot as two cards side by side,
+  each with a short summary. See [Installation](Installation).
+- **The premium app opens one window:** Ctrl + Alt + H while it is open brings it to the front.
+- **Fresh software:** kernel 7.2.11 (`linux-lts` 6.18.60 as backup), Firefox 159 and the November Arch updates.
+- **Tested on:** an NVIDIA desktop (RTX 2060, both GRUB and systemd-boot, ext4, btrfs and xfs) and an Intel desktop;
+  every edition installed and checked in two system languages.
+
+**This edition**
+- Colours follow the wallpaper (Noctalia builds its palette from it); Noctalia 5.4 and
+  Hyprland 0.57; Hyprland starts with its watchdog; KiroTux Drive preinstalled; left Ctrl + right Ctrl.
+- **Packages:** `kirotux-calamares-config` 26.11-1, `kiro-news` 26.11-02, `kirotux-news` 26.11-1, `kiro-gdrive`
+  26.10-10, `archlinux-tweak-tool` 26.11-06; premium apps `kirotux-hyprland-premium` 26.10-27,
+  `kirotux-niri-premium` 26.10-22, `kirotux-wayfire-premium` 26.10-13.
+
+### v26.10.16 — October 16, 2026
+**Why a new ISO:** the first KiroTux Hyprland Noctalia release. Built on Kiro (the same packages, repositories and
+rolling Arch Linux base), put together and tested as one ISO for Hyprland with the Noctalia shell.
+- **Hyprland + Noctalia:** the Hyprland tiling compositor with Noctalia as the desktop shell: bar, app launcher,
+  control center, dock, notifications, wallpaper and lock screen, in light or dark.
+- **A live session that boots straight into the desktop:** try it on your hardware before you install anything.
+- **A Wayland installer:** Calamares, with ext4 (default), btrfs or xfs. The keyboard layout you pick is the one
+  you get after the install.
+- **Wayland only,** with X11 apps running through XWayland.
+- **Its own login screen, file-manager setup and KiroTux News**, which tells you when a new premium app or ISO is ready.
+- **The premium settings app** (Ctrl + Alt + H): Light or Dark switches your apps and Noctalia together, and the
+  lock is Noctalia's own lock screen. See [Premium Settings App](Premium-Settings-App).
+- **Packages:** `kiro-hyprland-noctalia` 26.10-04 and `kiro-noctalia` 26.10-03 (the desktop config, also free on
+  Kiro), `kirotux-hyprland-premium` 26.10-18 (the settings app), `kirotux-sddm-simplicity`, `kirotux-thunar`,
+  `kirotux-news`.
+- **Versions:** Hyprland 0.56.2, Noctalia 5.3.0, kernels `linux` 7.2.9 and `linux-lts` 6.18.57.
+- **Tested on:** QEMU, VirtualBox, an NVIDIA desktop (RTX 2060) with two screens, an Intel desktop and a hybrid
+  Intel + AMD laptop.

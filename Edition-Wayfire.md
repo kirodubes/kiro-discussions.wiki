@@ -57,3 +57,54 @@ KiroTux packages and configures these projects; their own docs go deeper.
   [Configuration](https://github.com/WayfireWM/wayfire/wiki/Configuration)
 - waybar: [GitHub](https://github.com/Alexays/Waybar)
 - Arch Wiki: [Wayfire](https://wiki.archlinux.org/title/Wayfire)
+
+## Releases
+
+Newest first. The same list for every edition: [Release Notes](Release-Notes).
+
+### v26.11.01 — November 1, 2026
+**Why a new ISO:** the November release of all five editions: everything now follows your language, and the
+installer gets a clearer boot-loader choice.
+
+**For every edition**
+- **Everything speaks your language:** the premium settings app, the Arch Linux Tweak Tool, KiroTux Drive, Kiro ISO
+  Builder and Kiro News come in 14 languages: English, Dutch, German, French, Spanish, Italian, Brazilian Portuguese, Polish, Romanian, Hungarian, Turkish, Russian, Japanese and simplified Chinese. They follow your system language from the first start; the
+  language menu at the top right of each app picks another. KiroTux News items are translated too.
+- **A clearer boot-loader choice in the installer:** GRUB (recommended) and systemd-boot as two cards side by side,
+  each with a short summary. See [Installation](Installation).
+- **The premium app opens one window:** Ctrl + Alt + H while it is open brings it to the front.
+- **Fresh software:** kernel 7.2.11 (`linux-lts` 6.18.60 as backup), Firefox 159 and the November Arch updates.
+- **Tested on:** an NVIDIA desktop (RTX 2060, both GRUB and systemd-boot, ext4, btrfs and xfs) and an Intel desktop;
+  every edition installed and checked in two system languages.
+
+**This edition**
+- The waybar clock follows your language; workspace numbers on the bar; the bar stays up when the
+  colours change; your wallpaper survives a re-login; new shortcuts (Super + K cheatsheet, Super + Shift + F / B / M,
+  Super + Ctrl + A / L, Alt + volume keys).
+- **Packages:** `kirotux-calamares-config` 26.11-1, `kiro-news` 26.11-02, `kirotux-news` 26.11-1, `kiro-gdrive`
+  26.10-10, `archlinux-tweak-tool` 26.11-06; premium apps `kirotux-hyprland-premium` 26.10-27,
+  `kirotux-niri-premium` 26.10-22, `kirotux-wayfire-premium` 26.10-13.
+
+### v26.10.23 — October 23, 2026
+**Why a new ISO:** the first KiroTux Wayfire release. Built on Kiro (the same packages, repositories and rolling
+Arch Linux base), put together and tested as one ISO for the Wayfire compositor with its 3D effects and waybar.
+- **Wayfire with the effects on:** desktop cube, expo overview of all workspaces, wobbly windows, blur, window
+  rotation and zoom. Windows tile by themselves.
+- **A desktop that follows the wallpaper:** waybar, mako notifications and Alacritty take their colours from the
+  wallpaper. Variety changes it with Alt + N / P (next, previous), Alt + T (trash) and Alt + F (favorite), and
+  every change recolours the desktop. The same keys with Shift do it too.
+- **Two keyboard layouts:** press both Ctrl keys to switch between them. The layout you pick in the installer is
+  the one you get on first login.
+- **A live session that boots straight into the desktop:** try it on your hardware before you install anything.
+  It even comes up in a virtual machine without 3D.
+- **A Wayland installer:** Calamares, with ext4 as the default and a choice of boot loader.
+- **Wayland only,** with X11 apps running through XWayland.
+- **Its own login screen, file-manager setup and KiroTux News**, which tells you when a new premium app or ISO is ready.
+- **The premium settings app** (Ctrl + Alt + H): look, windows, placement, wallpaper, displays, keyboard, mouse and
+  touchpad, keys, power, default apps, startup apps and presets. Light or Dark recolours your apps, waybar, mako
+  and Alacritty together. See [Premium Settings App](Premium-Settings-App).
+- **Packages:** `kiro-wayfire` 26.10-15 (the desktop config, also free on Kiro), `kirotux-wayfire-premium` 26.10-7
+  (the settings app), `kirotux-sddm-simplicity`, `kirotux-thunar`, `kirotux-news`, `python-pywal16` 3.8.15.
+- **Versions:** Wayfire 0.11.0, waybar 0.15.0, kernels `linux` 7.2.11 and `linux-lts` 6.18.57.
+- **Tested on:** an NVIDIA desktop (RTX 2060, both screens on the NVIDIA card), an Intel desktop, an Intel + AMD
+  laptop, QEMU and VirtualBox, on ext4.

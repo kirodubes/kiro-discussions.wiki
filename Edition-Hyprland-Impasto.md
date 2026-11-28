@@ -58,3 +58,35 @@ KiroTux packages and configures these projects; their own docs go deeper.
 - Hyprland: [GitHub](https://github.com/hyprwm/Hyprland) · [Hyprland wiki](https://wiki.hypr.land)
 - impasto: [GitHub](https://github.com/andreumassanet/impasto)
 - Arch Wiki: [Hyprland](https://wiki.archlinux.org/title/Hyprland)
+
+## Releases
+
+Newest first. The same list for every edition: [Release Notes](Release-Notes).
+
+### v26.11.04 — November 4, 2026
+**Why a new ISO:** the first KiroTux Hyprland Impasto release: Hyprland with the impasto desktop shell, built on Kiro
+and tested as one ISO.
+- **Hyprland + impasto:** the Hyprland tiling compositor with impasto as the desktop shell: an island bar, control
+  center, app launcher, overview, notifications, lock screen and desktop widgets, with its own notes, tasks and games
+  panels and a liquid-glass look. impasto is made by Andreu Massanet (GPL-3.0); Kiro ships it as a package.
+- **Colours follow the wallpaper:** impasto builds its palette from the wallpaper, and the bar, panels, Alacritty and
+  your GTK and Qt apps recolour with it. Variety changes the wallpaper (Alt + N), and the colours follow every change.
+- **A painted Kiro wallpaper:** the Kiro valley, painted in impasto's style.
+- **Every key can be changed:** impasto's Settings lists the key bindings and lets you remap them. The defaults are
+  the Kiro keys, with impasto's panels on Super + Alt.
+- **Num Lock is on when you log in.**
+- **A live session that boots straight into the desktop:** try it on your hardware before you install anything.
+- **A Wayland installer:** Calamares (Qt6), with ext4 as the default file system and GRUB or systemd-boot.
+- **The premium settings app** (Ctrl + Alt + H): look, windows, wallpaper, displays, keyboard, power and more. Where
+  impasto already has a setting (idle, lock, night light, window look, keyboard layout, screens), the app hands you
+  over to impasto, so the two never fight.
+- **NVIDIA:** boot line 3 installs the right NVIDIA driver during the install, including PRIME on hybrid laptops.
+- **Tested on real hardware:** an Intel desktop, an NVIDIA RTX desktop with two screens, an Intel + NVIDIA
+  (Optimus) laptop and an Intel + AMD laptop, plus a QEMU virtual machine.
+- **Fresh software:** kernel 7.2.14 (LTS 6.18.60 as backup), Hyprland 0.57.1, Firefox 159 and the November Arch
+  updates, with the October AMD microcode.
+- **Packages:** `kiro-hyprland-impasto` 26.11-10 (impasto v0.6.0), `kirotux-hyprland-premium` 26.11-07,
+  `hyprland` 0.57.1, `quickshell` 0.3.2, `awww` 0.12.1, `hyprglass` 1.1.1, `hypr-dynamic-cursors`,
+  `kirotux-calamares` 3.4.2.r20-3, `kirotux-calamares-config` 26.11-21, `kiro-news` 26.11-06,
+  `kirotux-news` 26.11-04, `kiro-gdrive` 26.10-10, `archlinux-tweak-tool` 26.11-15.
+- **Get it:** [KiroTux Hyprland Impasto on Ko-fi](https://ko-fi.com/s/a50edacc98).
