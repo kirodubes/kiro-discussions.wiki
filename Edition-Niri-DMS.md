@@ -55,7 +55,7 @@ Newest first. The same list for every edition: [Release Notes](Release-Notes).
 plus a fix for NVIDIA's new driver, which left the screens black after login with two or more screens.
 
 #### The premium settings app (Ctrl + Alt + H)
-- **Themes:** save your whole look, or pick one of 12 built-in themes made on the KiroTux paintings. **Kiro default**
+- **Themes:** save your whole look, or pick one of 13 built-in themes (Kiro default and 12 made on the KiroTux paintings). **Kiro default**
   puts everything back the way it was installed.
 - **Welcome:** a Welcome page with your wallpaper, colours, display and Wi-Fi, and **Try it**: a short tour with the
   keys of your own desktop. The **Welcome tour** button brings it back any time.

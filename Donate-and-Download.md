@@ -25,6 +25,8 @@ sha256sum -c --ignore-missing kirotux-*.iso.sha256
 
 Run it in the folder with the ISO and its `.sha256` file; it prints `OK` when the download is good.
 The Drive folder keeps the last few versions; `--ignore-missing` skips the ones you didn't download.
+Since the v26.11.28 ISOs the `.sha256` file is the only checksum; older ISOs in the folder also have `.md5` and
+`.sha1` files, which you can ignore.
 
 ## Write it to a USB stick
 
