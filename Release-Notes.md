@@ -4,6 +4,7 @@ Every KiroTux ISO release, newest first. The full notes are on each edition's pa
 
 | Date | Version | Edition | Why a new ISO |
 |---|---|---|---|
+| November 28, 2026 | v26.11.28 | [Niri Noctalia](Edition-Niri-Noctalia#v261128--november-28-2026) | A month of new features in the premium settings app, a better installer and fresh software, plus a fix for NVIDIA's new driver, which in certain cases left the screens black after login with two or more screens. |
 | November 28, 2026 | v26.11.28 | [Hyprland Noctalia](Edition-Hyprland-Noctalia#v261128--november-28-2026) | A month of new features in the premium settings app, a better installer and fresh software, plus a fix for NVIDIA's new driver, which in certain cases left the screens black after login with two or more screens. |
 | November 28, 2026 | v26.11.28 | [Niri DMS](Edition-Niri-DMS#v261128--november-28-2026) | A month of new features in the premium settings app, a better installer and fresh software, plus a fix for NVIDIA's new driver, which left the screens black after login with two or more screens. |
 | November 28, 2026 | v26.11.28 | [Hyprland DMS](Edition-Hyprland-DMS#v261128--november-28-2026) | A month of new features in the premium settings app, a better installer and fresh software, plus a fix for NVIDIA's new driver, which left the screens black after login with two or more screens. |
