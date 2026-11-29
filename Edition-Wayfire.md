@@ -62,6 +62,60 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.11.28 — November 28, 2026
+**Why a new ISO:** a month of new features in the premium settings app, a better installer and fresh software,
+plus a fix for NVIDIA's new driver, which in certain cases left the screens black after login with two or more
+screens.
+
+#### The premium settings app (Ctrl + Alt + H)
+- **Themes:** save your whole look, or pick one of 13 built-in themes (Kiro default and 12 made on the KiroTux
+  paintings). A theme also sets your Qt apps and the picture on the login screen. **Day and night** switches between
+  two themes at the times you choose, or at sunrise and sunset for your city.
+- **Welcome:** a Welcome page with your wallpaper, light or dark, display and Wi-Fi, and **Try it**: a short tour
+  with the keys of your own desktop. The **Welcome tour** button brings it back any time.
+- **New pages:** Wi-Fi, Bluetooth, Remove apps and Update & News. A **search field** (Ctrl + F) finds any setting.
+- **Windows:** more for the window animations: **Fire** with your own flame colour, number and size of the flames;
+  **Spin** with its own speed; and how to reach the wobbly windows, the cube and expo.
+- **Wallpaper and login screen:** a wallpaper slideshow, and the login screen follows your wallpaper (or shows its
+  own picture, or a different KiroTux painting every time).
+- **Mouse & Touchpad:** a **hot corner** opens the overview of all your workspaces.
+- **App placement:** per app, a workspace, a screen, floating in the middle, always tiled, or a little see-through.
+- **Power:** on laptops that support it, stop charging at 80 % or 60 % so the battery lasts longer.
+- **Displays:** an **Identify** button, resolutions listed from big to small, and correct placement with three or
+  more screens.
+- **Many fixes** around light and dark themes, forced themes and the app's own look.
+
+#### A better installer
+- **Dates, numbers and money follow your language,** not only the text. Formats you set by hand on the Location
+  page are kept.
+- **"Encrypt system" is easy to find:** the checkbox on the Erase disk page is bold and blue now.
+- **Easier rescue:** on UEFI the root partition gets the systemd root partition type. systemd can then find your
+  system on its own, even when the boot entry or `/etc/fstab` is broken.
+- **A lighter installer:** it only carries the parts KiroTux uses. The GRUB / systemd-boot choice stays.
+- **Tested** on a desktop with two screens: Spanish, encryption (LUKS2), systemd-boot, open drivers.
+
+#### NVIDIA with two or more screens
+- **What happened:** in certain cases, with NVIDIA's 620 driver (620.70.06 and 620.73.04), the screens stayed black
+  after you logged in, while the desktop was running behind them. It is a bug in NVIDIA's driver, tracked by NVIDIA
+  as bug 7126445 ([open-gpu-kernel-modules #1553](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1553)).
+- **The fix:** KiroTux now sets one NVIDIA driver option, `opportunistic_flip_sync=0`, while the 620 driver is
+  installed, on every NVIDIA boot line and in the live session. When NVIDIA ships a fixed driver, KiroTux removes it
+  by itself on that update.
+- **Already installed?** Run `sudo pacman -Syu`, then `sudo pacman -S kiro-hwd`, and reboot. Screen black right now?
+  At the login screen press `Ctrl + Alt + F3` and do it from the text console. See [Known Issues](Known-Issues).
+
+#### Also new
+- **KiroTux wallpapers** and the **Surfn Kiro** icons come with the ISO; **AV1 video** plays smoothly.
+- **One checksum file:** each ISO now comes with a single `.sha256` file (no more `.md5` and `.sha1`). See
+  [Donate and Download](Donate-and-Download) for how to check it.
+- **Fresh software:** kernel 7.3.6 (LTS 6.18.65 as backup), Wayfire 0.11, waybar 0.16, Firefox 161, Mesa 26.3 and
+  the November Arch updates.
+- **Packages:** `kiro-hwd` 26.11-05, `kirotux-calamares` 3.4.2.r20-4, `kirotux-calamares-config` 26.11-24,
+  `kirotux-wayfire-premium` 26.11-19, `kiro-wayfire` 26.11-11, `kiro-wayland-dotfiles` 26.11-05, `wayfire` 0.11.0,
+  `waybar` 0.16.0, `nvidia-utils` 620.73.04, `kirotux-wallpapers` 26.11-01, `kirotux-sddm-simplicity` 26.11-05,
+  `kiro-system-files` 26.11-22, `archlinux-tweak-tool` 26.11-48.
+- **Get it:** [KiroTux Wayfire on Ko-fi](https://ko-fi.com/s/3753d043e6).
+
 ### v26.11.01 — November 1, 2026
 **Why a new ISO:** the November release of all five editions: everything now follows your language, and the
 installer gets a clearer boot-loader choice.
