@@ -9,7 +9,7 @@ DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia), **Ki
 Noctalia), **KiroTux Wayfire** (Wayfire with its 3D effects and waybar) and **KiroTux Hyprland Impasto** (Hyprland
 with the impasto shell) and **KiroTux Hyprland Caelestia** (Hyprland with the Caelestia shell).
 
-> **Current releases:** all seven editions at v26.11.28 (November 28, 2026): Hyprland DMS, Niri DMS, Hyprland
+> **Current releases:** all seven editions at v26.12.01 (December 1, 2026): Hyprland DMS, Niri DMS, Hyprland
 > Noctalia, Niri Noctalia, Wayfire, Hyprland Impasto and Hyprland Caelestia. See [Release Notes](Release-Notes) for
 > what is in them and [Donate and Download](Donate-and-Download) to get it.
 

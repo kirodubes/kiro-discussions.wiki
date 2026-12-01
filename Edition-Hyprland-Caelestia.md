@@ -64,6 +64,26 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.01 — December 1, 2026
+**Why a new ISO:** a fix for NVIDIA cards at startup: the login screen now waits until the graphics driver is ready.
+Plus new screen features in the premium settings app.
+
+#### NVIDIA: the login screen waits for the driver
+- **What happened:** on some starts the login screen came up before NVIDIA's driver was ready and stayed black, on
+  the live ISO or after install.
+- **Now:** the login screen waits until the driver is ready, on the live ISO and after install. The wait is a
+  fraction of a second. Existing installs get the same fix with the next update (`sudo pacman -Syu`).
+
+#### The premium settings app (Ctrl + Alt + H)
+- **Arrange your screens** by dragging numbered boxes into the order they have on your desk. Screens can also go
+  above or below each other. The number on each box is the number **Identify** shows on that screen.
+- **Welcome** now starts with your screen (resolution and size), then Wi-Fi, and with two or more screens you can
+  place each extra screen and identify it there.
+
+#### Fresh software
+- The latest Arch updates and a newer backup kernel (LTS 6.18.66).
+- **Tested** on an NVIDIA desktop with three screens.
+
 ### v26.11.28 — November 28, 2026
 **Why a new ISO:** the first update since the launch: a month of new features in the premium settings app, a better
 installer and fresh software, plus a fix for NVIDIA's new driver, which in certain cases left the screens black after
