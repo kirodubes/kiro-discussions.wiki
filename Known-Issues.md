@@ -34,6 +34,22 @@ Then add `IgnorePkg = nvidia-utils nvidia-open-dkms nvidia-settings opencl-nvidi
 `/etc/pacman.conf` (on a line of its own, no comment behind it) and reboot. Remove that line again once NVIDIA ships
 a fixed driver. Questions: [Discussions #137](https://github.com/kirodubes/kiro-discussions/discussions/137).
 
+## NVIDIA: black login screen at startup
+
+**Who:** an NVIDIA card, one screen or more. Sometimes, right after a start (often after a kernel update), the login
+screen stays black or the login loops, and `journalctl -b -u sddm` shows `Failed to read display number from pipe`.
+
+**Why:** the login screen started before NVIDIA's driver was ready.
+
+**Fixed in the ISO:** all seven KiroTux editions from v26.12.01 on: the login screen waits until the driver is
+ready, on the live ISO and after install. The wait is a fraction of a second.
+
+**Fix it on an installed system:**
+1. Screen black? Press `Ctrl + Alt + F3` and log in on the text console.
+2. Run `sudo pacman -Syu`. The `kiro-hwd` update sets the wait by itself, once. If you never had `kiro-hwd`,
+   run `sudo pacman -S kiro-hwd`, then `sudo kiro-hwd drm-wait`.
+3. `sudo reboot`. Check it with `ls /etc/udev/rules.d/71-kiro-hwd-nvidia-drm.rules`: the file should be there.
+
 ## VirtualBox: the desktop shell doesn't show properly (DMS editions)
 
 DankMaterialShell needs proper 3D acceleration. In VirtualBox the bar can be missing, or the graphics can break,
