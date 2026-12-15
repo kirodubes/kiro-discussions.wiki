@@ -62,11 +62,11 @@ The boot menu has a choice for the graphics driver, and that choice carries over
 |---|---|
 | open drivers: AMD / Intel | AMD and Intel graphics. Removes the NVIDIA driver. |
 | NVIDIA proprietary, modern | NVIDIA RTX 20-series (Turing) and newer. Keeps `nvidia-open-dkms`. |
-| NVIDIA proprietary, auto-detect | Other NVIDIA cards. Detects the right driver with `chwd`; needs internet. |
+| NVIDIA proprietary, auto-detect | Other NVIDIA cards. Kiro's own driver picker `kiro-hwd` chooses: the open driver for Turing and newer, the 580xx driver for Maxwell, Pascal and Volta; Kepler and older stay on nouveau. Needs internet. |
 | safe graphics, nomodeset | When the other entries give a black screen. |
 
-Installed with open drivers and added an NVIDIA card later? Run `chwd --list`, then `sudo chwd -a`. No reinstall
-needed.
+Installed with open drivers and added an NVIDIA card later? Run `kiro-hwd detect` to see what it would choose, then
+`sudo kiro-hwd install`. No reinstall needed. The login screen waits for the NVIDIA driver, so it doesn't come up black.
 
 ### What are the hardware requirements?
 

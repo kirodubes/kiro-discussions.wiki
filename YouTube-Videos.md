@@ -2,9 +2,9 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 3:10:04.
+Newest first. Total running time: 5:32:59.
 
-## KIROTUX 027: KiroTux XFCE released: new ISO, Limine, make Kiro lean in Calamares (1:34)
+## KIROTUX 027: KiroTux XFCE released: new ISO, Limine, make Kiro lean in Calamares, 230 themes (1:34)
 
 The eighth edition, our Christmas present to you: XFCE with KiroTux XFCE Premium and its 230 themes, each a whole
 look in one click, with 180 seasonal ones for nine occasions through the year. The installer gets the Limine boot
@@ -15,7 +15,99 @@ loader and an Extras page where you untick the apps you don't want. See [Edition
 
 https://www.youtube.com/watch?v=Gth11488m1s
 
-## KIRO 216: KiroTux Hyprland Caelestia hands-on: dashboard, wallpapers, premium app on two screens (21:43)
+## KIROTUX 026: New KiroTux ISOs: welcome screen fixes your virtual machine resolution in one click (11:16)
+
+The Hyprland, Niri and Wayfire editions booted in a QEMU virtual machine, with the new welcome screen on the live ISO:
+a compact copy of the premium app's Displays page, so you set your resolution (Apply, Keep) and the desktop fills the
+window. On a laptop it also lists your Wi-Fi networks. On real metal the resolution is already right.
+
+[![KIROTUX 026: New KiroTux ISOs: welcome screen](https://i.ytimg.com/vi/Ep9tEAEJWL0/hqdefault.jpg)](https://www.youtube.com/watch?v=Ep9tEAEJWL0)
+
+https://www.youtube.com/watch?v=Ep9tEAEJWL0
+
+## KIROTUX 025: KiroTux Wayfire premium app tour: one-click themes and Kiro Atelier wallpapers (19:08)
+
+The Wayfire premium app (Ctrl + Alt + H) on a live desktop: one click themes the GTK theme, icons, cursor, bar, login
+screen and wallpaper, light and dark with one button, your own saved looks, then the fun side of Wayfire: fire
+animations, wobbly windows, the desktop cube and Expo. See [Edition: Wayfire](Edition-Wayfire) and
+[get it on Ko-fi](https://ko-fi.com/s/3753d043e6).
+
+[![KIROTUX 025: KiroTux Wayfire premium app tour](https://i.ytimg.com/vi/3S6Bi7prr5g/hqdefault.jpg)](https://www.youtube.com/watch?v=3S6Bi7prr5g)
+
+https://www.youtube.com/watch?v=3S6Bi7prr5g
+
+## KIROTUX 024: KiroTux Niri Noctalia premium app tour: one-click themes and Kiro Atelier wallpapers (16:03)
+
+The Niri Noctalia premium app: one theme changes the wallpaper, GTK theme, icons, cursor, window look and the login
+screen together, your own themes, day and night switching at fixed times or at sunrise and sunset, and Kiro Atelier
+wallpapers. See [Edition: Niri Noctalia](Edition-Niri-Noctalia) and
+[get it on Ko-fi](https://ko-fi.com/s/b537924811).
+
+[![KIROTUX 024: KiroTux Niri Noctalia premium app tour](https://i.ytimg.com/vi/u0WSuAz-AuI/hqdefault.jpg)](https://www.youtube.com/watch?v=u0WSuAz-AuI)
+
+https://www.youtube.com/watch?v=u0WSuAz-AuI
+
+## KIROTUX 023: KiroTux Niri DMS premium app tour: one-click themes and colors from your wallpaper (17:45)
+
+The Niri DMS premium app: theme, colours, bar, icons, cursor, window look and wallpaper in one click, without editing
+a config file, and colours that follow your Kiro Atelier wallpaper. See [Edition: Niri DMS](Edition-Niri-DMS) and
+[get it on Ko-fi](https://ko-fi.com/s/b8f11814a2).
+
+[![KIROTUX 023: KiroTux Niri DMS premium app tour](https://i.ytimg.com/vi/ADUPkqfppQo/hqdefault.jpg)](https://www.youtube.com/watch?v=ADUPkqfppQo)
+
+https://www.youtube.com/watch?v=ADUPkqfppQo
+
+## KIROTUX 022: KiroTux Hyprland Caelestia premium app tour: themes and Kiro Atelier wallpapers (12:24)
+
+The Hyprland premium app on the Caelestia edition: one settings window for themes, colours, wallpapers, displays,
+keyboard and apps, starting with the welcome tour (wallpaper, Wi-Fi, look). See
+[Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia) and [get it on Ko-fi](https://ko-fi.com/s/90ab737444).
+
+[![KIROTUX 022: KiroTux Hyprland Caelestia premium app tour](https://i.ytimg.com/vi/JxBG03orTOk/hqdefault.jpg)](https://www.youtube.com/watch?v=JxBG03orTOk)
+
+https://www.youtube.com/watch?v=JxBG03orTOk
+
+## KIROTUX 021: KiroTux Hyprland Impasto premium app: one-click themes and Kiro Atelier wallpapers (13:04)
+
+The Hyprland premium app on the Impasto edition: the welcome tour, then themes that change the wallpaper, colours,
+bar, apps, terminal, window borders, the logout screen and the login screen together, the bar styles and the dock.
+See [Edition: Hyprland Impasto](Edition-Hyprland-Impasto) and [get it on Ko-fi](https://ko-fi.com/s/a50edacc98).
+
+[![KIROTUX 021: KiroTux Hyprland Impasto premium app](https://i.ytimg.com/vi/zswmInt0SSs/hqdefault.jpg)](https://www.youtube.com/watch?v=zswmInt0SSs)
+
+https://www.youtube.com/watch?v=zswmInt0SSs
+
+## KIROTUX 020: KiroTux Hyprland Noctalia premium app: one-click themes and Kiro Atelier wallpapers (15:09)
+
+The Hyprland Noctalia premium app: themes, wallpapers, window looks, app placement, displays and keys in one window,
+and the welcome tour at first login (wallpaper, light or dark, resolution, Wi-Fi, first keys). See
+[Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia) and [get it on Ko-fi](https://ko-fi.com/s/affc718633).
+
+[![KIROTUX 020: KiroTux Hyprland Noctalia premium app](https://i.ytimg.com/vi/V9fpz3RXqJU/hqdefault.jpg)](https://www.youtube.com/watch?v=V9fpz3RXqJU)
+
+https://www.youtube.com/watch?v=V9fpz3RXqJU
+
+## KIROTUX 019: KiroTux Hyprland DMS premium app tour: one-click themes and colors from your wallpaper (13:43)
+
+The Hyprland DMS premium app: the welcome tour (a wallpaper recolours the desktop in the style you pick, the bar,
+light or dark, Wi-Fi on a laptop, the first keys), then the full app with Ctrl + Alt + H, in 13 languages. See
+[Edition: Hyprland DMS](Edition-Hyprland-DMS) and [get it on Ko-fi](https://ko-fi.com/s/1246f80350).
+
+[![KIROTUX 019: KiroTux Hyprland DMS premium app tour](https://i.ytimg.com/vi/VxHGk_v9OMQ/hqdefault.jpg)](https://www.youtube.com/watch?v=VxHGk_v9OMQ)
+
+https://www.youtube.com/watch?v=VxHGk_v9OMQ
+
+## KIROTUX 018: Teaser: KiroTux Hyprland Premium: one-page Welcome, 12 themes, island and dock (6:05)
+
+A silent tour with captions of the next Hyprland premium app update on Hyprland DMS: a one-page Welcome, 12
+built-in themes painted with Kiro Atelier, the bar, island and dock, a wallpaper slideshow, and the Wi-Fi, Bluetooth,
+Updates and Remove apps pages.
+
+[![KIROTUX 018: Teaser: KiroTux Hyprland Premium](https://i.ytimg.com/vi/ncVzix3_Kow/hqdefault.jpg)](https://www.youtube.com/watch?v=ncVzix3_Kow)
+
+https://www.youtube.com/watch?v=ncVzix3_Kow
+
+## KIROTUX 017: KiroTux Hyprland Caelestia hands-on: dashboard, wallpapers, premium app on two screens (21:44)
 
 No install this time: a hands-on tour on real hardware, an RTX 2060 with two screens. The bar, the launcher and the
 dashboard, the keybindings cheat sheet (Super + Ctrl + S), wallpapers with Variety and Caelestia's own selector, the
@@ -23,11 +115,11 @@ quick toggles and Caelestia's settings. Then the premium app (Ctrl + Alt + H): w
 fonts and the Displays page that puts your screens in the right order on Wayland. See
 [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia) and [get it on Ko-fi](https://ko-fi.com/s/90ab737444).
 
-[![KIRO 216: KiroTux Hyprland Caelestia hands-on](https://i.ytimg.com/vi/63DIJX_kUAY/hqdefault.jpg)](https://www.youtube.com/watch?v=63DIJX_kUAY)
+[![KIROTUX 017: KiroTux Hyprland Caelestia hands-on](https://i.ytimg.com/vi/63DIJX_kUAY/hqdefault.jpg)](https://www.youtube.com/watch?v=63DIJX_kUAY)
 
 https://www.youtube.com/watch?v=63DIJX_kUAY
 
-## KIRO 215: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop (11:56)
+## KIROTUX 016: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop (11:56)
 
 The seventh edition: Hyprland with Caelestia as the desktop shell. The install from the live session, then a first
 look: the bar on the left, the rounded frame, the launcher, the dashboard, the notifications sidebar, Caelestia's own
@@ -35,11 +127,11 @@ settings and how every wallpaper recolours the desktop. Caelestia is made by sor
 contributors (GPL-3.0). See [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia) and
 [get it on Ko-fi](https://ko-fi.com/s/90ab737444).
 
-[![KIRO 215: KiroTux Hyprland Caelestia: install and first look](https://i.ytimg.com/vi/G1-YtF359Nw/hqdefault.jpg)](https://www.youtube.com/watch?v=G1-YtF359Nw)
+[![KIROTUX 016: KiroTux Hyprland Caelestia: install and first look](https://i.ytimg.com/vi/G1-YtF359Nw/hqdefault.jpg)](https://www.youtube.com/watch?v=G1-YtF359Nw)
 
 https://www.youtube.com/watch?v=G1-YtF359Nw
 
-## KIRO 206: KiroTux Hyprland Impasto is here: glassy desktop, widgets, wallpaper colours (2:47)
+## KIROTUX 015: KiroTux Hyprland Impasto is here: glassy desktop, widgets, wallpaper colours (2:47)
 
 The sixth edition: Hyprland with impasto as the desktop shell. The island bar with the control centre and
 appearance settings, the painted Kiro wallpaper and how every wallpaper recolours the bar, the panels, the terminal
@@ -47,9 +139,19 @@ and your apps, impasto's Settings (Super + Shift + S), the keybindings overview 
 right-click menu on the desktop. impasto is made by Andreu Massanet (GPL-3.0). See
 [Edition: Hyprland Impasto](Edition-Hyprland-Impasto) and [get it on Ko-fi](https://ko-fi.com/s/a50edacc98).
 
-[![KIRO 206: KiroTux Hyprland Impasto is here](https://i.ytimg.com/vi/Mqlz8QkReho/hqdefault.jpg)](https://www.youtube.com/watch?v=Mqlz8QkReho)
+[![KIROTUX 015: KiroTux Hyprland Impasto is here](https://i.ytimg.com/vi/Mqlz8QkReho/hqdefault.jpg)](https://www.youtube.com/watch?v=Mqlz8QkReho)
 
 https://www.youtube.com/watch?v=Mqlz8QkReho
+
+## KIROTUX 014: KiroTux Wayfire on real metal: ricing, wobbly windows, 3D cube, premium settings app (18:12)
+
+KiroTux Wayfire on real hardware instead of a virtual machine: ricing the desktop with the premium settings app
+(Ctrl + Alt + H), and Wayfire's effects: wobbly windows and the 3D desktop cube. See [Edition: Wayfire](Edition-Wayfire)
+and [get it on Ko-fi](https://ko-fi.com/s/3753d043e6).
+
+[![KIROTUX 014: KiroTux Wayfire on real metal](https://i.ytimg.com/vi/L4SBlyYGA3E/hqdefault.jpg)](https://www.youtube.com/watch?v=L4SBlyYGA3E)
+
+https://www.youtube.com/watch?v=L4SBlyYGA3E
 
 ## KIROTUX 013: Install KiroTux Wayfire: Wayland desktop with 3D effects, step by step in a VM (10:16)
 
