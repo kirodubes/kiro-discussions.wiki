@@ -22,7 +22,7 @@ launcher, Firefox, ...) follows its own upstream translations.
 
 ### What does my donation get me?
 
-The ready-made, tested Wayland ISO and the premium settings app. See [Free Kiro vs KiroTux](Free-Kiro-vs-KiroTux).
+The ready-made, tested ISO and the premium settings app. See [Free Kiro vs KiroTux](Free-Kiro-vs-KiroTux).
 
 ### I'm a YouTube or Patreon member. Do I get the ISO?
 
@@ -33,11 +33,12 @@ app and its updates. See [Donate and Download](Donate-and-Download).
 ### Can I get the same desktop for free?
 
 Yes. On Kiro, install the `kiro-hyprland-dms` package. You get the same desktop without the Wayland live session,
-the Wayland installer and the premium settings app.
+the Wayland installer and the premium settings app. Kiro itself comes with XFCE; KiroTux XFCE adds the premium
+settings app with its 230 themes, the Extras page in the installer and the Limine boot loader.
 
 ### Where do I get it?
 
-On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350), [KiroTux Niri DMS](https://ko-fi.com/s/b8f11814a2), [KiroTux Hyprland Noctalia](https://ko-fi.com/s/affc718633), [KiroTux Niri Noctalia](https://ko-fi.com/s/b537924811) or [KiroTux Wayfire](https://ko-fi.com/s/3753d043e6). See [Donate and Download](Donate-and-Download).
+On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350), [KiroTux Niri DMS](https://ko-fi.com/s/b8f11814a2), [KiroTux Hyprland Noctalia](https://ko-fi.com/s/affc718633), [KiroTux Niri Noctalia](https://ko-fi.com/s/b537924811), [KiroTux Wayfire](https://ko-fi.com/s/3753d043e6), [KiroTux Hyprland Impasto](https://ko-fi.com/s/a50edacc98), [KiroTux Hyprland Caelestia](https://ko-fi.com/s/90ab737444) or [KiroTux XFCE](https://ko-fi.com/s/fa65c1dbc5). See [Donate and Download](Donate-and-Download).
 
 ### Is there any telemetry or tracking?
 
@@ -112,9 +113,10 @@ partitioning step, then open the **Btrfs** tab in ATT: one click installs and co
 snapshot pair on every pacman action, old pairs pruned automatically) and Btrfs Assistant to browse and restore.
 Want to pick a snapshot from the boot menu? Stay on GRUB and add `grub-btrfs`.
 
-**Limine** and **rEFInd** are not installer choices and are not on the roadmap for now. Neither is a tool to switch
-bootloaders on an already installed machine: one mistake there leaves the machine unbootable, so make the choice at
-install time.
+**Limine** is the third choice in the KiroTux XFCE installer (v26.12.15, UEFI only); see
+[Installation](Installation). **rEFInd** is not an installer choice and is not on the roadmap for now. Neither is a
+tool to switch bootloaders on an already installed machine: one mistake there leaves the machine unbootable, so make
+the choice at install time.
 
 Watch it step by step (recorded on Kiro, the Btrfs and ATT part is the same):
 [KIRO 170 · Install Kiro with Btrfs, grub-btrfs snapshots, the Calamares Tweak Tool and ATT](https://youtu.be/YuQtGL5rHEs)
@@ -143,7 +145,7 @@ environment.
 
 ### Can I install other desktops?
 
-The Arch Linux Tweak Tool (ATT) is included and can install other desktops. KiroTux is set up for its own Wayland
+The Arch Linux Tweak Tool (ATT) is included and can install other desktops. KiroTux is set up for its own
 desktop, though, and the premium settings app only covers that desktop.
 
 ### I don't see any wallpapers. What do I do?

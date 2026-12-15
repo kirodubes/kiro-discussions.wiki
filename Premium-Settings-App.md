@@ -2,7 +2,8 @@
 
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
-Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire. They
+Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -241,3 +242,40 @@ edition:
 | Keys | Status |
 |---|---|
 | ![Keys — Caelestia](images/premium/2026-11/hyprland-caelestia/keys.png) | ![Status — Caelestia](images/premium/2026-11/hyprland-caelestia/status.png) |
+
+## KiroTux XFCE Premium
+
+KiroTux XFCE has its own app, built for XFCE on X11: **230 themes**, each a whole look in one click. It opens on a
+Welcome page the first time you open it. Its pages:
+
+- **Themes:** 50 ready-made looks for every day: theme, window borders, icons, cursor, font, wallpaper, panel, dock,
+  terminal colours and the login screen in one click. **Preview** shows the whole desktop first, **Surprise me** picks
+  one for you, and **Look from a picture** builds a matching look around any picture. Save your own looks, export and
+  import them, and **Back to my previous look** undoes a change. **Install look parts** downloads every theme, icon
+  set, cursor and font at once, so every look also switches without internet later.
+- **Seasons:** 180 more looks for nine occasions through the year, from winter and Valentine to Halloween and
+  Christmas, each on its own painting.
+- **Look:** theme, icons, cursor, font, light or dark and window borders, kept in step in every settings file.
+- **Panel & dock:** eight panel layouts, a dock with 200 themes on any screen edge, and **Focus mode**: a small bar,
+  no dock and no notifications for an hour, and everything comes back as it was.
+- **Windows:** title bar buttons left or right, see-through windows, shadows and snapping.
+- **Wallpaper:** Kiro Atelier, KiroTux and Kiro wallpapers or Variety, on every screen.
+- **Mouse & touchpad, Keyboard, Keys** (every XFCE shortcut, searchable), **XFCE settings** and **Update & News**.
+
+| Welcome | Look |
+|---|---|
+| ![Welcome — XFCE](images/premium/2026-12/xfce/welcome.png) | ![Look — XFCE](images/premium/2026-12/xfce/look.png) |
+
+| Panel & dock | Windows |
+|---|---|
+| ![Panel and dock — XFCE](images/premium/2026-12/xfce/panel-dock.png) | ![Windows — XFCE](images/premium/2026-12/xfce/windows.png) |
+
+| Wallpaper | Keys |
+|---|---|
+| ![Wallpaper — XFCE](images/premium/2026-12/xfce/wallpaper.png) | ![Keys — XFCE](images/premium/2026-12/xfce/keys.png) |
+
+| Update & News |
+|---|
+| ![Update and News — XFCE](images/premium/2026-12/xfce/update-news.png) |
+
+The Themes and Seasons pages are in the [Gallery](Gallery#xfce).

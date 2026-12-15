@@ -3,20 +3,21 @@
 | | Minimum |
 |---|---|
 | CPU | 64-bit (x86_64) |
-| Firmware | UEFI |
+| Firmware | UEFI (KiroTux XFCE: UEFI or BIOS) |
 | Memory | 2 GB RAM (more is better for a Wayland desktop) |
 | Disk | 25 GB free |
-| USB stick | big enough for an ISO of about 4.5 to 4.9 GB |
+| USB stick | big enough for an ISO of about 4.5 to 4.9 GB (6.6 GB for KiroTux XFCE) |
 | Internet | recommended during installation, not required |
 
 The installer checks memory and disk space before it lets you continue.
 
 ## Graphics
 
-KiroTux is a Wayland system, so the graphics driver matters more than on X11.
+The Wayland editions depend on the graphics driver more than an X11 desktop does; KiroTux XFCE runs on X11.
 Pick the right driver in the boot menu: see the NVIDIA question in the [FAQ](FAQ).
 
-Every release is tested on real hardware before it ships: v26.11.01 on two desktops (Intel and NVIDIA
+Every release is tested on real hardware before it ships: v26.12.15 (XFCE) on an Intel desktop, an NVIDIA desktop
+with three screens, a laptop and UEFI and BIOS virtual machines, v26.11.01 on two desktops (Intel and NVIDIA
 Turing), every edition installed on both, v26.10.08 on two desktops (Intel and NVIDIA Turing)
 and a laptop (Intel + NVIDIA Pascal), v26.10.07 on three desktops and two laptops.
 

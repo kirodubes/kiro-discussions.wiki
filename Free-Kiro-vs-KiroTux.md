@@ -18,6 +18,18 @@ So what does your donation get you? The ready-made, tested ISO and the premium s
 
 Yes. You get the same desktop. You miss the Wayland live session, the Wayland installer and the premium settings app.
 
+## Kiro's XFCE vs KiroTux XFCE
+
+Kiro itself comes with XFCE, next to ohmychadwm. KiroTux XFCE is the same XFCE desktop on one ISO, made spectacular:
+
+| | Kiro (XFCE + ohmychadwm) | KiroTux XFCE |
+|---|---|---|
+| XFCE desktop | yes | yes |
+| Premium settings app with 230 themes (Ctrl + Alt + H) | no | yes |
+| Installer Extras page: untick the apps you don't want | no | yes |
+| Limine boot loader as an installer choice | no | yes |
+| KiroTux login screen | no | yes |
+
 ## Why ask a donation for an ISO of free software?
 
 The code is free software and stays that way. Your donation supports the work of putting it together, testing it,

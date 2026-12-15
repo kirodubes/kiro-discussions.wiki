@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 3:08:30.
+Newest first. Total running time: 3:10:04.
+
+## KIROTUX 027: KiroTux XFCE released: new ISO, Limine, make Kiro lean in Calamares (1:34)
+
+The eighth edition, our Christmas present to you: XFCE with KiroTux XFCE Premium and its 230 themes, each a whole
+look in one click, with 180 seasonal ones for nine occasions through the year. The installer gets the Limine boot
+loader and an Extras page where you untick the apps you don't want. See [Edition: XFCE](Edition-XFCE) and
+[get it on Ko-fi](https://ko-fi.com/s/fa65c1dbc5).
+
+[![KIROTUX 027: KiroTux XFCE released](https://i.ytimg.com/vi/Gth11488m1s/hqdefault.jpg)](https://www.youtube.com/watch?v=Gth11488m1s)
+
+https://www.youtube.com/watch?v=Gth11488m1s
 
 ## KIRO 216: KiroTux Hyprland Caelestia hands-on: dashboard, wallpapers, premium app on two screens (21:43)
 

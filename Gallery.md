@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto) and [Hyprland Caelestia](#hyprland-caelestia).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia) and [XFCE](#xfce).
 
 ## DMS colors follow your wallpaper
 
@@ -172,3 +172,17 @@ and light mode stay as you set them. See [Edition: Hyprland Caelestia](Edition-H
 | Meld comparing pacman.conf, the calculator and the volume control | Caelestia's own settings, Wallpaper and style (Super + Shift + S), next to Thunar |
 | ![The Caelestia launcher next to the keybindings](images/gallery/77-caelestia-dark-launcher-keybindings.jpg) | ![Fish Tweak Tool and the notifications sidebar](images/gallery/82-caelestia-light-fish-sidebar.jpg) |
 | The launcher (Super + D) next to keybindings.txt | Fish Tweak Tool, Alacritty and the notifications sidebar (Super + N) |
+
+## XFCE
+
+XFCE with KiroTux XFCE Premium: 230 themes, each a whole look in one click, on Kiro Atelier paintings. See
+[Edition: XFCE](Edition-XFCE).
+
+| | |
+|---|---|
+| ![The desktop in the Christmas look Starry Palace](images/gallery/83-xfce-christmas-desktop.jpg) | ![The Themes page of KiroTux XFCE Premium](images/gallery/84-xfce-premium-themes.jpg) |
+| The desktop in a Christmas look, on a Kiro Atelier painting | Themes: 50 ready-made looks for every day, with Preview and Surprise me |
+| ![The Seasons page with the Christmas looks](images/gallery/85-xfce-seasons-christmas.jpg) | ![The Seasons page with the winter looks](images/gallery/86-xfce-seasons-winter.jpg) |
+| Seasons: the Christmas looks | Seasons: 180 looks for nine occasions, here winter |
+| ![The Mouse and touchpad page](images/gallery/87-xfce-mouse-touchpad.jpg) | ![The Keyboard page](images/gallery/88-xfce-keyboard.jpg) |
+| Mouse & touchpad: pointer speed, natural scrolling and left-handed | Keyboard: your layout and a second one |

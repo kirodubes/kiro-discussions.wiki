@@ -1,13 +1,14 @@
 # What is KiroTux
 
 KiroTux is built on Kiro. It uses the same packages, the same repositories and the same rolling Arch Linux base.
-The difference is the ISO itself: an image put together and tested for one Wayland desktop.
+The difference is the ISO itself: an image put together and tested for one desktop.
 
 ## What you get
 
 - **A live session that boots straight into the desktop.** Try it on your hardware before you install anything.
-- **A Wayland installer.** Calamares (Qt6), set up for Wayland, with ext4 as the default file system.
-- **A Wayland-only package set.** No X11 desktops on the image, configured for Wayland from the first boot.
+- **Its own installer.** Calamares (Qt6), with ext4 as the default file system and a choice of boot loader.
+- **One desktop, set up from the first boot.** The Wayland editions carry no X11 desktops; KiroTux XFCE is the X11
+  edition, and its installer lets you untick the apps you don't want.
 - **Its own login screen and file-manager setup.**
 - **The premium settings app** for that desktop. See [Premium Settings App](Premium-Settings-App).
 - **Updates for donors** of the premium components.
@@ -23,12 +24,13 @@ The difference is the ISO itself: an image put together and tested for one Wayla
 | KiroTux Wayfire | Wayfire + waybar |
 | KiroTux Hyprland Impasto | Hyprland + impasto |
 | KiroTux Hyprland Caelestia | Hyprland + Caelestia |
+| KiroTux XFCE | XFCE (X11) |
 
-More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, and Wayfire has its own.
+More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, and Wayfire and XFCE each have their own.
 
 ## Requirements
 
-- 64-bit PC with UEFI
-- A USB stick that can hold an ISO of about 4.5 to 4.9 GB
+- 64-bit PC with UEFI (KiroTux XFCE also starts on BIOS computers)
+- A USB stick that can hold an ISO of about 4.5 to 4.9 GB (6.6 GB for KiroTux XFCE)
 
 Full details on [Requirements](Requirements).

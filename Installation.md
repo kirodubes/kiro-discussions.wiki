@@ -1,9 +1,9 @@
 # Installation
 
-Boot the USB stick. The live session starts straight into the desktop of your edition (Hyprland or Niri with DankMaterialShell or Noctalia, or Wayfire with waybar), so you can check your
+Boot the USB stick. The live session starts straight into the desktop of your edition (Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, or XFCE), so you can check your
 hardware (screen, Wi-Fi, sound) before you install.
 
-Start the installer from the desktop. It's Calamares, set up for Wayland, with its steps as tabs along the top.
+Start the installer from the desktop. It's Calamares, with its steps as tabs along the top.
 
 ## Installing in a virtual machine
 
@@ -19,12 +19,28 @@ Use QEMU/KVM (virt-manager) with a `virtio` graphics card and 3D acceleration tu
    - File system: **ext4** by default; btrfs and xfs are also available.
    - Swap: none by default. You can choose a small swap file, or swap at least the size of your RAM if you
      want hibernation.
-5. **Bootloader**: **GRUB** (default, the safe choice) or **systemd-boot**, shown as two cards. Not sure? Keep GRUB.
+5. **Bootloader**: **GRUB** (default, the safe choice) or **systemd-boot**, shown as cards. Not sure? Keep GRUB.
    systemd-boot is UEFI only; a BIOS machine always gets GRUB.
 
    ![The installer's Bootloader page: GRUB (recommended) next to systemd-boot](images/installer/bootloader.webp)
 
-6. **Users**: your name, user name, password and computer name.
-7. **Summary**: check everything, then install.
+   **KiroTux XFCE** (v26.12.15) adds a third card, **Limine**: a fast, modern boot loader with a graphical menu.
+   It checks every file it boots against its checksum, keeps your kernels on the EFI partition, and kernel updates
+   keep its menu current on their own. UEFI only.
+
+   ![The KiroTux XFCE Bootloader page: GRUB, systemd-boot and Limine](images/installer/bootloader-limine.webp)
+
+6. **Extras** (KiroTux XFCE): every app on the ISO, in groups (browsers, media, editors, graphics, recording,
+   printing, system tools, Kiro tools and more), all ticked. Untick a group and the installer leaves it out, or
+   press **Customize…** and untick single apps. Apps that depend on each other are ticked and unticked together,
+   so the install never breaks on a missing piece. Everything is already on the ISO, so nothing is downloaded.
+   Untick every browser and the page warns you.
+
+   | The groups | Customize: single apps |
+   |---|---|
+   | ![The Extras page with two groups unticked](images/installer/extras.webp) | ![Customize with single apps unticked](images/installer/extras-customize.webp) |
+
+7. **Users**: your name, user name, password and computer name.
+8. **Summary**: check everything, then install.
 
 When it's done, reboot and remove the USB stick. Continue with [First Boot](First-Boot).

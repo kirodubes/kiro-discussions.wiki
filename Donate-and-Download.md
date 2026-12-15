@@ -14,6 +14,7 @@ Each edition is its own donation:
 - **[Get KiroTux Wayfire on Ko-fi](https://ko-fi.com/s/3753d043e6)**
 - **[Get KiroTux Hyprland Impasto on Ko-fi](https://ko-fi.com/s/a50edacc98)**
 - **[Get KiroTux Hyprland Caelestia on Ko-fi](https://ko-fi.com/s/90ab737444)**
+- **[Get KiroTux XFCE on Ko-fi](https://ko-fi.com/s/fa65c1dbc5)**: our Christmas present to you
 
 ## Verify the download
 

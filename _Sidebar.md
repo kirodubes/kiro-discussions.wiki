@@ -16,6 +16,7 @@
 - [Edition: Wayfire](Edition-Wayfire)
 - [Edition: Hyprland Impasto](Edition-Hyprland-Impasto)
 - [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia)
+- [Edition: XFCE](Edition-XFCE)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -24,6 +25,7 @@
 - [Keybindings: Wayfire](Keybindings-Wayfire)
 - [Keybindings: Hyprland Impasto](Keybindings-Hyprland-Impasto)
 - [Keybindings: Hyprland Caelestia](Keybindings-Hyprland-Caelestia)
+- [Keybindings: XFCE](Keybindings-XFCE)
 - [Updating](Updating)
 
 **Help and news**
@@ -43,6 +45,8 @@
 - [Wayfire wiki](https://github.com/WayfireWM/wayfire/wiki)
 - [impasto on GitHub](https://github.com/andreumassanet/impasto)
 - [Caelestia on GitHub](https://github.com/caelestia-dots/shell)
+- [XFCE docs](https://docs.xfce.org/)
+- [Arch Wiki: Xfce](https://wiki.archlinux.org/title/Xfce)
 
 **Kiro**
 - [Website](https://kiroproject.be)
