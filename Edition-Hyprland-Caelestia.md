@@ -11,13 +11,13 @@ More screenshots, dark and light, in the [Gallery](Gallery#hyprland-caelestia).
 
 **[Get KiroTux Hyprland Caelestia on Ko-fi](https://ko-fi.com/s/90ab737444)**
 
-**Watch:** KIRO 215: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop (11:56)
+**Watch:** KIROTUX 016: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop (11:56)
 
-[![KIRO 215: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop](https://i.ytimg.com/vi/G1-YtF359Nw/hqdefault.jpg)](https://www.youtube.com/watch?v=G1-YtF359Nw)
+[![KIROTUX 016: KiroTux Hyprland Caelestia: install and first look at the new Quickshell desktop](https://i.ytimg.com/vi/G1-YtF359Nw/hqdefault.jpg)](https://www.youtube.com/watch?v=G1-YtF359Nw)
 
-**Watch:** KIRO 216: KiroTux Hyprland Caelestia hands-on: dashboard, wallpapers, premium app on two screens (21:43)
+**Watch:** KIROTUX 017: KiroTux Hyprland Caelestia hands-on: dashboard, wallpapers, premium app on two screens (21:43)
 
-[![KIRO 216: KiroTux Hyprland Caelestia hands-on](https://i.ytimg.com/vi/63DIJX_kUAY/hqdefault.jpg)](https://www.youtube.com/watch?v=63DIJX_kUAY)
+[![KIROTUX 017: KiroTux Hyprland Caelestia hands-on](https://i.ytimg.com/vi/63DIJX_kUAY/hqdefault.jpg)](https://www.youtube.com/watch?v=63DIJX_kUAY)
 
 ## What's on the desktop
 
