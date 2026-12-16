@@ -73,6 +73,7 @@ updating as usual. This ISO is for new installs.
   whether your disk is encrypted and which kind of swap you get.
 - **Small fixes:** the user names liveuser and builduser can't be chosen anymore, no more warnings about services
   that aren't installed, and your boot menu says KiroTux, with its own icon.
+- **Keys that work out of the box:** the media keys (play, pause, next), Super+D and Alt+R now have their apps.
 - **Tested** on five computers (laptops and desktops, NVIDIA too) and virtual machines, with real hibernate and
   wake-up.
 - **Get it:** [KiroTux XFCE on Ko-fi](https://ko-fi.com/s/fa65c1dbc5).
