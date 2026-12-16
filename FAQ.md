@@ -148,6 +148,16 @@ environment.
 The Arch Linux Tweak Tool (ATT) is included and can install other desktops. KiroTux is set up for its own
 desktop, though, and the premium settings app only covers that desktop.
 
+**Switching to another desktop? Do it in this order:**
+
+1. Install the new desktop with ATT.
+2. Reboot, and pick the new desktop on the login screen.
+3. Only then remove the old desktop with ATT.
+
+Never remove the desktop you are logged into. The login screen keeps starting a desktop that is gone, and you are
+left without a working desktop after the reboot. ATT refuses to do it and asks you to log out of that desktop first.
+Your settings in `~/.config` stay where they are; remove them yourself if you no longer need them.
+
 ### I don't see any wallpapers. What do I do?
 
 Press **Alt + N**. Variety starts, downloads wallpapers from [Wallhaven](https://wallhaven.cc) and sets the next
