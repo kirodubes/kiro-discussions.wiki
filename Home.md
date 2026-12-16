@@ -4,14 +4,15 @@ KiroTux is built on [Kiro](https://kiroproject.be): ready-made ISOs you get with
 straight into a tuned desktop, installs it with its own installer, and comes with a premium settings app built for
 that desktop.
 
-Eight editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
+Nine editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
 DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia), **KiroTux Niri Noctalia** (Niri with
 Noctalia), **KiroTux Wayfire** (Wayfire with its 3D effects and waybar), **KiroTux Hyprland Impasto** (Hyprland
-with the impasto shell), **KiroTux Hyprland Caelestia** (Hyprland with the Caelestia shell) and **KiroTux XFCE**
-(XFCE with 230 themes, our Christmas present to you).
+with the impasto shell), **KiroTux Hyprland Caelestia** (Hyprland with the Caelestia shell), **KiroTux XFCE**
+(XFCE with 230 themes, our Christmas present to you) and **KiroTux awesome** (the awesome tiling window manager with
+230 looks, another Christmas present).
 
-> **Current releases:** **KiroTux XFCE v26.12.16** (December 16, 2026), the newest edition, and the seven Wayland
-> editions at v26.12.01 (December 1, 2026): Hyprland DMS, Niri DMS, Hyprland Noctalia, Niri Noctalia, Wayfire,
+> **Current releases:** **KiroTux awesome v26.12.16** (December 16, 2026), the newest edition, **KiroTux XFCE
+> v26.12.16** (December 16, 2026), and the seven Wayland editions at v26.12.01 (December 1, 2026): Hyprland DMS, Niri DMS, Hyprland Noctalia, Niri Noctalia, Wayfire,
 > Hyprland Impasto and Hyprland Caelestia. See [Release Notes](Release-Notes) for
 > what is in them and [Donate and Download](Donate-and-Download) to get it.
 
@@ -36,6 +37,7 @@ with the impasto shell), **KiroTux Hyprland Caelestia** (Hyprland with the Caele
 - [Edition: Hyprland Impasto](Edition-Hyprland-Impasto)
 - [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia)
 - [Edition: XFCE](Edition-XFCE)
+- [Edition: awesome](Edition-Awesome)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -45,6 +47,7 @@ with the impasto shell), **KiroTux Hyprland Caelestia** (Hyprland with the Caele
 - [Keybindings: Hyprland Impasto](Keybindings-Hyprland-Impasto)
 - [Keybindings: Hyprland Caelestia](Keybindings-Hyprland-Caelestia)
 - [Keybindings: XFCE](Keybindings-XFCE)
+- [Keybindings: awesome](Keybindings-Awesome)
 - [Updating](Updating)
 
 ## Help and news

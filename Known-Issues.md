@@ -70,9 +70,9 @@ wobbly windows are slow there. On real hardware they run smoothly.
 More issues will be listed here as they are found. Report a problem on the
 [Discussions board](https://github.com/kirodubes/kiro-discussions/discussions).
 
-## KiroTux XFCE: "fsck.xfs: execute failed" at boot (xfs only)
+## KiroTux XFCE and awesome: "fsck.xfs: execute failed" at boot (xfs only)
 
-**Who:** KiroTux XFCE installed on the **xfs** file system. The boot log shows
+**Who:** KiroTux XFCE or KiroTux awesome installed on the **xfs** file system. The boot log shows
 `fsck: /usr/bin/fsck.xfs: execute failed` and "fsck failed with exit status 8", then "Ignoring error".
 
 **Is it a problem?** No. xfs checks itself when it mounts and doesn't use fsck at boot; the system starts normally.
@@ -87,3 +87,5 @@ the Summary page and the "Continue with Installation?" question. The installed s
 
 **Why:** the tabs are fixed for the next ISO. The other lines come from the Calamares installer itself, whose
 translations aren't complete yet for every language.
+
+**Fixed** in KiroTux awesome v26.12.16: every install step and the tabs follow your language.

@@ -1,0 +1,182 @@
+# Keybindings: awesome
+
+These are the default keybindings of KiroTux awesome. Super is the Windows key. For the other editions, see
+[Keybindings: Hyprland DMS](Keybindings), [Keybindings: XFCE](Keybindings-XFCE) and the other Keybindings pages in
+the sidebar.
+On the desktop, press **Super + Ctrl + S** to show this list, or **Super + S** for awesome's own overview.
+The Keys page of the [Premium Settings App](Premium-Settings-App#kiro-twm-tweak-tool-premium) lists every key, with a
+search box. **Ctrl + Alt + H** opens Kiro TWM Tweak Tool Premium.
+
+Some keys start apps that are not on the KiroTux awesome ISO (Vivaldi, VS Code, GIMP, Spotify and others; for screenshots
+only Ctrl + Shift + Print works out of the box). Install the app and its key works.
+
+```
+── 1. Applications & Launchers ───────────────────────────────────────────────
+  super + Return            alacritty (terminal)
+  super + t                 alacritty (terminal)
+  ctrl + alt + Return       alacritty (terminal)
+  ctrl + alt + t            alacritty (terminal)
+  F12                       alacritty (terminal)
+  super + d                 rofi drun (launcher2 theme)
+  super + shift + d         dmenu_run
+  super + F1                vivaldi-stable (browser)
+  super + F2                code (gui editor)
+  super + F3                inkscape
+  super + F4                gimp
+  super + F5                meld
+  super + F6                vlc
+  super + F7                virtualbox
+  super + F8                thunar (file manager)
+  super + F9                virt-manager (virtual machine manager)
+  super + F10               spotify
+  super + F11               rofi drun (fullscreen)
+  super + F12               rofi drun
+  super + r                 rofi-theme-selector
+  super + ctrl + s          kiro-keybindings (cheatsheet)
+  ctrl + alt + a            alacritty-tweak-tool
+  alt + F2                  xfce4-appfinder (collapsed)
+  alt + F3                  xfce4-appfinder
+  ctrl + alt + c            chromium (browser)
+  super + w                 vivaldi-stable (browser)
+  ctrl + alt + v            vivaldi-stable (browser)
+  ctrl + alt + f            firefox (browser)
+  ctrl + alt + g            chromium (browser)
+  ctrl + alt + h            kiro-twm-tweak-tool (resolution, wallpaper, theme, gaps)
+  ctrl + alt + i            kiro-iso-builder (ISO builder)
+  super + shift + Return    thunar (file manager)
+  ctrl + alt + b            brave (browser)
+  super + e                 code (gui editor)
+  ctrl + alt + s            fish-tweak-tool
+  super + v                 pavucontrol
+  ctrl + alt + u            pavucontrol
+  ctrl + alt + e            archlinux-tweak-tool
+  ctrl + alt + d            obs
+  ctrl + alt + m            mintstick (USB image writer)
+  ctrl + alt + p            pamac-manager
+  ctrl + shift + Escape     xfce4-taskmanager
+  super + KP_Enter          alacritty (terminal)
+  super + shift + KP_Enter  thunar (file manager)
+  ctrl + alt + q            alacritty-tweak-tool
+  ctrl + alt + ,            mintstick (USB image writer)
+  alt + r                   rofi-theme-selector
+  ctrl + alt + z            fastfetch-tweak-tool
+  ctrl + alt + w            fastfetch-tweak-tool
+  ctrl + alt + End          btop (in alacritty)
+  ctrl + alt + o            opera
+  super + ctrl + a          pavucontrol
+  super + ctrl + shift + a  alacritty -e claude (AI agent)
+  super + shift + f         thunar (file manager)
+  super + shift + b         vivaldi-stable (browser)
+  super + shift + m         spotify
+
+── 2. Window Management ───────────────────────────────────────────────────────
+  super + h                 focus left
+  super + j                 focus down
+  super + k                 focus up
+  super + l                 focus right
+  super + ctrl + Left       focus left
+  super + ctrl + Down       focus down
+  super + ctrl + Up         focus up
+  super + ctrl + Right      focus right
+  alt + j                   focus next window
+  alt + k                   focus previous window
+  super + shift + j         swap with next window
+  super + shift + k         swap with previous window
+  super + u                 jump to urgent window
+  ctrl + Tab                focus previously focused window
+  super + ctrl + n          restore minimized window
+  super + f                 toggle fullscreen
+  super + q                 close focused window
+  super + shift + q         close focused window
+  super + n                 minimize window
+  super + m                 maximize window
+  super + shift + space     toggle floating
+  super + ctrl + Return     move window to master
+  alt + shift + m           magnify client
+  super + Escape            xkill (kill a window)
+  super + shift + Escape    xkill (kill a window)
+
+── 3. Workspaces / Tags / Groups ──────────────────────────────────────────────
+  super + 1..9              view tag 1..9
+  super + ctrl + 1..9       toggle tag 1..9 visibility
+  super + shift + 1..9      move window to tag 1..9
+  super + ctrl + shift + 1..9   toggle window on tag 1..9
+  super + Left              view previous tag
+  super + Right             view next tag
+  super + Tab               view next tag
+  super + shift + Tab       view previous tag
+  alt + Tab                 view next tag
+  alt + shift + Tab         view previous tag
+  alt + Escape              restore tag history (go back)
+  super + shift + n         add new tag
+  super + ctrl + r          rename tag
+  super + shift + y         delete tag
+
+── 4. Layout & Tiling ─────────────────────────────────────────────────────────
+  super + space             select next layout
+  alt + shift + l           increase master width factor
+  alt + shift + h           decrease master width factor
+  super + shift + h         increase number of master clients
+  super + shift + l         decrease number of master clients
+  super + ctrl + h          increase number of columns
+  super + ctrl + l          decrease number of columns
+  alt + ctrl + j            increment useless gaps
+
+── 5. Multi-monitor ───────────────────────────────────────────────────────────
+  super + ctrl + j          focus next screen
+  super + ctrl + k          focus previous screen
+  super + shift + Left      move window to other screen
+  super + shift + Right     move window to other screen
+
+── 6. Multimedia & Hardware ───────────────────────────────────────────────────
+  XF86MonBrightnessUp       brightness +10% (brightnessctl)
+  XF86MonBrightnessDown     brightness -10% (brightnessctl)
+  XF86AudioRaiseVolume      volume up 1% (amixer)
+  XF86AudioLowerVolume      volume down 1% (amixer)
+  XF86AudioMute             mute toggle
+  ctrl + shift + m          volume 100%
+  ctrl + shift + 0          volume 0%
+  XF86AudioPlay             playerctl play-pause
+  XF86AudioNext             playerctl next
+  XF86AudioPrev             playerctl previous
+  XF86AudioStop             playerctl stop
+  ctrl + shift + Up         mpc toggle (play/pause)
+  ctrl + shift + Down       mpc stop
+  ctrl + shift + Left       mpc previous
+  ctrl + shift + Right      mpc next
+  ctrl + shift + s          MPD widget on/off
+  alt + t                   variety: trash wallpaper
+  alt + n                   variety: next wallpaper
+  alt + p                   variety: previous wallpaper
+  alt + f                   variety: favorite wallpaper
+  alt + Left                variety: previous wallpaper
+  alt + Right               variety: next wallpaper
+  alt + Up                  variety: pause rotation
+  alt + Down                variety: resume rotation
+  super + ctrl + space      variety: wallpaper selector
+  alt + shift + t           variety trash + pywal recolor
+  alt + shift + n           variety next + pywal recolor
+  alt + shift + p           variety previous + pywal recolor
+  alt + shift + u           pywal recolor from current wallpaper
+  XF86AudioMicMute          toggle microphone mute
+
+── 7. Screenshots ─────────────────────────────────────────────────────────────
+  Print                     scrot (full screen to Pictures)
+  ctrl + Print              xfce4-screenshooter
+  ctrl + shift + Print      gnome-screenshot (interactive)
+  super + ctrl + Print      flameshot gui (region)
+
+── 8. System & Session ────────────────────────────────────────────────────────
+  super + s                 show help (hotkeys popup)
+  super + b                 toggle wibox (bar)
+  super + -                 toggle systray
+  super + KP_Subtract       toggle systray
+  super + shift + r         reload awesome
+  super + x                 archlinux-logout
+  ctrl + alt + k            archlinux-logout
+  ctrl + alt + l            archlinux-logout (settings)
+  ctrl + alt + r            archlinux-betterlockscreen (lock screen)
+  super + shift + x         kiro-powermenu
+  super + g                 compositor toggle (fastcompmgr)
+  alt + x                   Lua execute prompt
+```

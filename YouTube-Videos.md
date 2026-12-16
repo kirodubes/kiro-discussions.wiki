@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 5:32:59.
+Newest first. Total running time: 5:34:41.
+
+## KIROTUX 029: KIRO 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away (1:42)
+
+The ninth edition and the first tiling one, another Christmas present: awesome set up the Kiro way, with Kiro TWM
+Tweak Tool Premium and its 230 looks, each colouring the whole desktop in one click. The installer hibernates from a
+swap file on UEFI and BIOS and speaks your language. See [Edition: awesome](Edition-Awesome) and
+[get it on Ko-fi](https://ko-fi.com/s/55d455f9ea).
+
+[![KIROTUX 029: KIRO 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/5nJesHx9jRE/hqdefault.jpg)](https://www.youtube.com/watch?v=5nJesHx9jRE)
+
+https://www.youtube.com/watch?v=5nJesHx9jRE
 
 ## KIROTUX 027: KiroTux XFCE released: new ISO, Limine, make Kiro lean in Calamares, 230 themes (1:34)
 

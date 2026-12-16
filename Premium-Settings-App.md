@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below). The Wayland apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and Kiro TWM Tweak Tool Premium in KiroTux awesome and the next X11 tiling editions (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -279,3 +279,39 @@ Welcome page the first time you open it. Its pages:
 | ![Update and News — XFCE](images/premium/2026-12/xfce/update-news.png) |
 
 The Themes and Seasons pages are in the [Gallery](Gallery#xfce).
+
+## Kiro TWM Tweak Tool Premium
+
+The X11 tiling editions share one app, built for awesome, bspwm, chadwm, dusk, herbstluftwm, i3, leftwm and qtile; it
+shows the pages of the window manager you run. It is the free Kiro TWM Tweak Tool plus the premium pages, and opens on
+a Welcome page the first time. Its pages:
+
+- **Looks:** 50 ready-made looks for every day: the theme of your apps, window colours, icons, cursor, wallpaper,
+  terminal colours and, if you like, a dock, in one click. On awesome a look colours both bars, the workspace numbers,
+  the window list, the menus and the window borders. **Preview** shows it full-size first.
+- **Seasons:** 180 more looks for nine occasions through the year, 20 for each, with a reminder before a season ends.
+- **Your own looks:** save, name, export and import them, mix the colours of one look with the wallpaper of another,
+  and **Back to my previous look**. **Look from a picture** finds a matching look for any picture; **Day and night**
+  switches between a day look and an evening look by itself.
+- **Look:** theme, icons, cursor, font, light or dark for every app, with live previews.
+- **Theme and Border colours:** your window manager's own themes with a picture of each, and the border colour of the
+  focused window and the others; "Theme colours" gives the theme's own colours back.
+- **Display:** resolution, refresh rate, screens on or off, the primary screen, and dragging your screens into the
+  order they stand on your desk.
+- **Wallpaper, Mouse & touchpad, Keyboard** (one or two layouts, Alt + Shift switches), **Windows** (focus follows the
+  mouse or a click, no gaps or border for a single window), **Startup apps, Default apps, App placement** (an app
+  always opens on the workspace you pick), **Keys** (every key, searchable), **Dock** and **Update & News**.
+
+| Looks | Look |
+|---|---|
+| ![Looks — awesome](images/premium/2026-12/awesome/themes.jpg) | ![Look — awesome](images/premium/2026-12/awesome/look.jpg) |
+
+| Theme | Border colours |
+|---|---|
+| ![Theme — awesome](images/premium/2026-12/awesome/theme.jpg) | ![Border colours — awesome](images/premium/2026-12/awesome/border-colours.jpg) |
+
+| Seasons | App placement |
+|---|---|
+| ![Seasons — awesome](images/premium/2026-12/awesome/seasons.jpg) | ![App placement — awesome](images/premium/2026-12/awesome/placement.jpg) |
+
+The Looks and Seasons pages are in the [Gallery](Gallery#awesome).

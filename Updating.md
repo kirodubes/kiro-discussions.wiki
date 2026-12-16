@@ -15,7 +15,7 @@ System updates through `pacman` come from the same repositories as Kiro, and the
 Your donation covers every update to the premium settings app of your edition. Updates come as the app grows;
 there is no fixed schedule, and KiroTux News on your desktop tells you when one is ready. Open the download link you
 got with your donation (on Ko-fi under **Payment History**): the newest package is in the app's folder there
-(`kirotux-hyprland-premium`, `kirotux-niri-premium`, `kirotux-wayfire-premium` or `kirotux-xfce-premium`), with a
+(`kirotux-hyprland-premium`, `kirotux-niri-premium`, `kirotux-wayfire-premium`, `kirotux-xfce-premium` or `kiro-twm-tweak-tool-premium`), with a
 README. The last 3 versions stay there, so you can
 go back if an update doesn't suit you.
 
@@ -26,7 +26,7 @@ sudo pacman -U kirotux-hyprland-premium-26.10-16-any.pkg.tar.zst
 ```
 
 Use the real file name; for Niri it starts with `kirotux-niri-premium-`, for Wayfire with `kirotux-wayfire-premium-`,
-for XFCE with `kirotux-xfce-premium-`.
+for XFCE with `kirotux-xfce-premium-`, for awesome with `kiro-twm-tweak-tool-premium-`.
 
 Your own settings stay as they are; restart the app (Ctrl + Alt + H) to use the new version.
 

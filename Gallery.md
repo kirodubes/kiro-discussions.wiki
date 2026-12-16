@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia) and [XFCE](#xfce).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce) and [awesome](#awesome).
 
 ## DMS colors follow your wallpaper
 
@@ -186,3 +186,21 @@ XFCE with KiroTux XFCE Premium: 230 themes, each a whole look in one click, on K
 | Seasons: the Christmas looks | Seasons: 180 looks for nine occasions, here winter |
 | ![The Mouse and touchpad page](images/gallery/87-xfce-mouse-touchpad.jpg) | ![The Keyboard page](images/gallery/88-xfce-keyboard.jpg) |
 | Mouse & touchpad: pointer speed, natural scrolling and left-handed | Keyboard: your layout and a second one |
+
+## awesome
+
+awesome with Kiro TWM Tweak Tool Premium: 230 looks, each colouring the whole tiling desktop in one click. See
+[Edition: awesome](Edition-Awesome).
+
+| | |
+|---|---|
+| ![Thunar with the Christmas pictures and the key list in a terminal](images/gallery/89-awesome-dark-christmas-thunar-keys.jpg) | ![The keybindings list in a terminal](images/gallery/90-awesome-dark-keybindings.jpg) |
+| A dark look: the file manager and the key list tiled side by side | The key list, one keypress away |
+| ![An editor and Firefox on the Kiro website](images/gallery/91-awesome-dark-website-config.jpg) | ![The USB writer and the printer settings](images/gallery/92-awesome-dark-usb-writer-printers.jpg) |
+| An editor and Firefox tiled side by side | The USB writer and the printer settings |
+| ![The full-screen app launcher](images/gallery/93-awesome-dark-app-launcher.jpg) | ![A calculator and Thunar in a light look](images/gallery/94-awesome-light-christmas-pictures-calculator.jpg) |
+| The full-screen app launcher: type to search | A light look: a calculator and the Christmas pictures |
+| ![The Looks page next to the volume mixer](images/gallery/95-awesome-light-premium-looks-volume.jpg) | ![Appearance settings next to the Kiro wiki](images/gallery/96-awesome-light-wiki-appearance.jpg) |
+| The Looks page and the volume mixer tiled together | Appearance settings and Firefox on the Kiro wiki |
+| ![The Fish Tweak Tool and tuned](images/gallery/97-awesome-light-tuned-fish-tweak-tool.jpg) | ![Meld and the keybindings list](images/gallery/98-awesome-light-meld-keybindings.jpg) |
+| Two tweak tools side by side in a light look | Meld and the key list tiled together |

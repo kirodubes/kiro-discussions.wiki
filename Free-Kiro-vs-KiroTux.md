@@ -30,6 +30,20 @@ Kiro itself comes with XFCE, next to ohmychadwm. KiroTux XFCE is the same XFCE d
 | Limine boot loader as an installer choice | no | yes |
 | KiroTux login screen | no | yes |
 
+## Kiro's awesome vs KiroTux awesome
+
+Kiro offers awesome as one of its tiling window managers (`kiro-awesome`). KiroTux awesome is the same awesome setup
+on one ISO, with more:
+
+| | Kiro + kiro-awesome | KiroTux awesome |
+|---|---|---|
+| awesome with Kiro's keys and bars | yes | yes |
+| Kiro TWM Tweak Tool (resolution, wallpaper, theme, gaps) | yes | yes |
+| Premium settings app with 230 looks (Ctrl + Alt + H) | no | yes |
+| Installer Extras page: untick the apps you don't want | no | yes |
+| Limine boot loader as an installer choice | no | yes |
+| KiroTux login screen | no | yes |
+
 ## Why ask a donation for an ISO of free software?
 
 The code is free software and stays that way. Your donation supports the work of putting it together, testing it,
