@@ -10,7 +10,7 @@ Noctalia), **KiroTux Wayfire** (Wayfire with its 3D effects and waybar), **KiroT
 with the impasto shell), **KiroTux Hyprland Caelestia** (Hyprland with the Caelestia shell) and **KiroTux XFCE**
 (XFCE with 230 themes, our Christmas present to you).
 
-> **Current releases:** **KiroTux XFCE v26.12.15** (December 15, 2026), the newest edition, and the seven Wayland
+> **Current releases:** **KiroTux XFCE v26.12.16** (December 16, 2026), the newest edition, and the seven Wayland
 > editions at v26.12.01 (December 1, 2026): Hyprland DMS, Niri DMS, Hyprland Noctalia, Niri Noctalia, Wayfire,
 > Hyprland Impasto and Hyprland Caelestia. See [Release Notes](Release-Notes) for
 > what is in them and [Donate and Download](Donate-and-Download) to get it.

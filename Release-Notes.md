@@ -4,6 +4,7 @@ Every KiroTux ISO release, newest first. The full notes are on each edition's pa
 
 | Date | Version | Edition | Why a new ISO |
 |---|---|---|---|
+| December 16, 2026 | v26.12.16 | [XFCE](Edition-XFCE#v261216--december-16-2026) | A better installer: swap to a file now hibernates and wakes up (BIOS and UEFI, encrypted or not), fast GRUB unlock, reinstalls that work the second time, and every install step in your own language. No need to reinstall: installed systems keep updating as usual. |
 | December 15, 2026 | v26.12.15 | [XFCE](Edition-XFCE#v261215--december-15-2026) | The first KiroTux XFCE release: the XFCE desktop made spectacular with its own premium settings app (230 themes), built on Kiro and tested as one ISO. New in the installer: the Limine boot loader and an Extras page where you untick the apps you don't want. Our Christmas present to you. |
 | December 1, 2026 | v26.12.01 | [Hyprland Caelestia](Edition-Hyprland-Caelestia#v261201--december-1-2026) | A fix for NVIDIA cards at startup: the login screen now waits until the graphics driver is ready. Plus new screen features in the premium settings app. |
 | December 1, 2026 | v26.12.01 | [Hyprland Impasto](Edition-Hyprland-Impasto#v261201--december-1-2026) | A fix for NVIDIA cards at startup: the login screen now waits until the graphics driver is ready. Plus new screen features in the premium settings app. |

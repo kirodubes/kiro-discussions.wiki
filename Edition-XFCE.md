@@ -61,6 +61,22 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.16 — December 16, 2026
+**Why a new ISO:** a better installer. Already installed? No need to reinstall: your apps and the premium app keep
+updating as usual. This ISO is for new installs.
+
+- **Hibernation that just works:** swap to a file now hibernates and wakes up again, on older BIOS computers and on
+  UEFI, encrypted or not. "Swap (no Hibernate)" really means no hibernation now.
+- **Encryption:** unlocking with GRUB is fast, and encrypted partitions are lined up for modern 4K disks.
+- **Reinstalling:** a second install on a disk that already had btrfs works, and Limine keeps one clean boot entry.
+- **In your language:** every install step is shown in your own language (14 languages), and the summary page says
+  whether your disk is encrypted and which kind of swap you get.
+- **Small fixes:** the user names liveuser and builduser can't be chosen anymore, no more warnings about services
+  that aren't installed, and your boot menu says KiroTux, with its own icon.
+- **Tested** on five computers (laptops and desktops, NVIDIA too) and virtual machines, with real hibernate and
+  wake-up.
+- **Get it:** [KiroTux XFCE on Ko-fi](https://ko-fi.com/s/fa65c1dbc5).
+
 ### v26.12.15 — December 15, 2026
 **Why a new ISO:** the first KiroTux XFCE: the XFCE desktop made spectacular with its own premium settings app,
 built on Kiro and tested as one ISO. It is our Christmas present to you.
