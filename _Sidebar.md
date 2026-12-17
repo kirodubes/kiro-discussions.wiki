@@ -18,6 +18,7 @@
 - [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia)
 - [Edition: XFCE](Edition-XFCE)
 - [Edition: awesome](Edition-Awesome)
+- [Edition: Bspwm](Edition-Bspwm)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -28,6 +29,7 @@
 - [Keybindings: Hyprland Caelestia](Keybindings-Hyprland-Caelestia)
 - [Keybindings: XFCE](Keybindings-XFCE)
 - [Keybindings: awesome](Keybindings-Awesome)
+- [Keybindings: Bspwm](Keybindings-Bspwm)
 - [Updating](Updating)
 
 **Help and news**
@@ -51,6 +53,8 @@
 - [Arch Wiki: Xfce](https://wiki.archlinux.org/title/Xfce)
 - [awesome docs](https://awesomewm.org/doc/api/)
 - [Arch Wiki: awesome](https://wiki.archlinux.org/title/Awesome)
+- [Bspwm on GitHub](https://github.com/baskerville/bspwm)
+- [Arch Wiki: Bspwm](https://wiki.archlinux.org/title/Bspwm)
 
 **Kiro**
 - [Website](https://kiroproject.be)

@@ -1,0 +1,162 @@
+# Keybindings: Bspwm
+
+These are the default keybindings of KiroTux Bspwm. Super is the Windows key. For the other editions, see
+[Keybindings: Hyprland DMS](Keybindings), [Keybindings: Awesome](Keybindings-Awesome) and the other Keybindings pages
+in the sidebar.
+On the desktop, press **Super + Ctrl + S** to show this list, with a search box.
+The Keys page of the [Premium Settings App](Premium-Settings-App#kiro-twm-tweak-tool-premium) lists every key, with a
+search box. **Ctrl + Alt + H** opens Kiro TWM Tweak Tool Premium.
+
+All keys live in one plain file, `~/.config/bspwm/sxhkd/sxhkdrc`. Change a line there, then press
+**Super + Shift + S** to reload the keys.
+
+Some keys start apps that are not on the KiroTux Bspwm ISO (Vivaldi, VS Code, Inkscape, GIMP, VirtualBox,
+virt-manager, Spotify, Brave, Chromium, Opera, OBS and Claude).
+Install the app and its key works. All four screenshot keys (Print, Ctrl + Print, Ctrl + Shift + Print and
+Super + Ctrl + Print) have their apps on the ISO.
+
+```
+── 1. Applications & Launchers ───────────────────────────────────────────────
+  super + Return            alacritty (terminal)
+  super + KP_Enter          alacritty (terminal)
+  ctrl + alt + Return       alacritty (terminal)
+  ctrl + alt + t            alacritty (terminal)
+  super + t                 alacritty (terminal)
+  ctrl + alt + End          alacritty -e btop
+  F12                       alacritty (drop-down)
+  super + shift + Return    thunar (file manager)
+  super + shift + KP_Enter  thunar (file manager)
+  super + F8                thunar (file manager)
+  ctrl + alt + b            brave
+  ctrl + alt + c            chromium
+  super + d                 rofi launcher (launcher.sh)
+  super + F11               rofi drun (fullscreen)
+  super + F12               rofi drun
+  super + shift + d         dmenu_run
+  ctrl + alt + a            alacritty-tweak-tool
+  ctrl + alt + q            alacritty-tweak-tool
+  ctrl + alt + z            fastfetch-tweak-tool
+  ctrl + alt + w            fastfetch-tweak-tool
+  alt + F2                  xfce4-appfinder (collapsed)
+  alt + F3                  xfce4-appfinder
+  super + ctrl + s          kiro-keybindings (this cheatsheet)
+  super + F1                vivaldi (browser)
+  super + w                 vivaldi (browser)
+  ctrl + alt + v            vivaldi (browser)
+  ctrl + alt + f            firefox
+  ctrl + alt + g            chromium
+  ctrl + alt + o            opera
+  ctrl + alt + h            kiro-twm-tweak-tool (resolution, wallpaper, gaps, borders)
+  ctrl + alt + i            kiro-iso-builder
+  ctrl + alt + d            obs
+  super + e                 code (editor)
+  super + F2                code (editor)
+  super + F3                inkscape
+  super + F4                gimp
+  super + F5                meld
+  super + F6                vlc
+  super + F7                virtualbox
+  super + F9                virt-manager (virtual machine manager)
+  super + F10               spotify
+  ctrl + alt + s            fish-tweak-tool
+  super + v                 pavucontrol (audio mixer)
+  ctrl + alt + u            pavucontrol (audio mixer)
+  ctrl + alt + p            pamac-manager (package manager)
+  ctrl + alt + e            archlinux-tweak-tool
+  ctrl + alt + m            mintstick -m iso
+  ctrl + alt + ,            mintstick -m iso
+  super + r                 rofi-theme-selector
+  alt + r                   rofi-theme-selector
+  super + ctrl + space      variety --selector
+  alt + n                   variety: next wallpaper
+  alt + p                   variety: previous wallpaper
+  alt + t                   variety: trash wallpaper
+  alt + f                   variety: favorite wallpaper
+  alt + Right               variety: next wallpaper
+  alt + Left                variety: previous wallpaper
+  alt + Up                  variety: pause cycling
+  alt + Down                variety: resume cycling
+  alt + shift + n           variety next + pywal recolor
+  alt + shift + p           variety previous + pywal recolor
+  alt + shift + t           variety trash + pywal recolor
+  alt + shift + f           variety favorite + pywal recolor
+  alt + shift + u           pywal: recolor from current wallpaper
+  super + ctrl + a          pavucontrol
+  super + ctrl + shift + a  alacritty -e claude (AI agent)
+  super + shift + f         thunar (file manager)
+  super + shift + b         vivaldi-stable (browser)
+  super + shift + n         code (editor)
+  super + shift + m         spotify
+
+── 2. Window Management ───────────────────────────────────────────────────────
+  super + q                 close focused window
+  super + shift + q         close focused window
+  super + Escape            xkill (click to kill window)
+  super + shift + Escape    xkill (click to kill window)
+  super + f                 toggle fullscreen
+  super + p                 toggle pseudo-tiled
+  super + space             cycle state: tiled / pseudo / floating / fullscreen
+  super + h / j / k / l     focus window  west / south / north / east
+  super + shift + h/j/k/l   swap window   west / south / north / east
+  super + ctrl + Left/Down/Up/Right    focus window by direction
+  ctrl + alt + Left/Right/Up/Down      focus window by direction
+  super + alt + {Left,Down,Up,Right}            move floating window
+  super + alt + shift + {Left,Down,Up,Right}    move floating window to edge
+
+── 3. Workspaces / Tags / Groups ─────────────────────────────────────────────
+  super + 1..0              switch to desktop 1..0      (AZERTY: same physical keys, unshifted)
+  super + shift + 1..0      send window to desktop 1..0  (AZERTY: same physical keys, unshifted)
+  super + Tab               focus selected desktop
+  alt + Tab                 focus selected desktop
+  alt + shift + Tab         focus selected desktop
+
+── 4. Layout & Tiling ─────────────────────────────────────────────────────────
+  super + a                 flip layout vertically
+  super + shift + a         flip layout horizontally
+  alt + space               rotate tree 90 / -90
+  super + bracketleft       decrease window gap
+  super + bracketright      increase window gap
+  super + button4 / 5       window gap - / + (scroll)
+  super + ctrl + h/j/k/l    contract / resize tiled window
+  alt + shift + h/j/k/l     expand / resize tiled window
+  super + ctrl + e/r/t/y    focus parent / brother / first / second node
+  super + ctrl + u/i/o/p    preselect split  west / south / north / east
+  super + ctrl + 1..9       preselect split ratio 0.1..0.9
+  super + ctrl + shift + 1..9   preselect split ratio on parent
+
+── 5. Multi-monitor ───────────────────────────────────────────────────────────
+  super + BackSpace         focus next monitor
+  super + shift + Left/Right/Up/Down    move window to next monitor & follow
+
+── 6. Multimedia & Hardware ───────────────────────────────────────────────────
+  XF86AudioRaiseVolume      volume +10%
+  XF86AudioLowerVolume      volume -10%
+  XF86AudioMute             toggle mute
+  XF86AudioPlay             playerctl play-pause
+  XF86AudioNext             playerctl next
+  XF86AudioPrev             playerctl previous
+  XF86AudioStop             playerctl stop
+  XF86MonBrightnessUp       brightness +10
+  XF86MonBrightnessDown     brightness -10
+  XF86AudioMicMute          toggle microphone mute
+  alt + XF86AudioRaiseVolume  raise volume by 1%
+  alt + XF86AudioLowerVolume  lower volume by 1%
+
+── 7. Screenshots ─────────────────────────────────────────────────────────────
+  Print                     scrot (full screen to Pictures)
+  ctrl + Print              xfce4-screenshooter
+  ctrl + shift + Print      gnome-screenshot (interactive)
+  super + ctrl + Print      flameshot gui
+
+── 8. System & Session ────────────────────────────────────────────────────────
+  super + x                 archlinux-logout
+  ctrl + alt + k            archlinux-logout
+  ctrl + alt + l            archlinux-logout
+  ctrl + alt + r            archlinux-betterlockscreen (lock screen)
+  super + shift + x         kiro-powermenu
+  super + shift + r         reload Bspwm (bspwmrc)
+  super + shift + s         reload sxhkd
+  super + g                 toggle compositor (fastcompmgr)
+  super + y                 toggle polybar
+  ctrl + shift + Escape     xfce4-taskmanager
+```

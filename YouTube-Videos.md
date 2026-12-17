@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 5:34:41.
+Newest first. Total running time: 5:36:15.
+
+## KIROTUX 032 : KiroTux Bspwm: the tiling desktop with 230 looks, each one click away
+
+The tenth edition and the second X11 tiling one, another Christmas present: Bspwm set up the Kiro way, with Kiro TWM
+Tweak Tool Premium and its 230 looks in one click. Every new window splits the screen, the bar sits on every screen,
+and the installer hibernates from a swap file on UEFI and BIOS. See [Edition: Bspwm](Edition-Bspwm) and
+[get it on Ko-fi](https://ko-fi.com/s/495fed0637).
+
+[![KIROTUX 032 : KiroTux Bspwm: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/5FintfQCnHs/hqdefault.jpg)](https://youtu.be/5FintfQCnHs)
+
+https://youtu.be/5FintfQCnHs
 
 ## KIROTUX 029: KIRO 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away (1:42)
 

@@ -16,6 +16,7 @@ Each edition is its own donation:
 - **[Get KiroTux Hyprland Caelestia on Ko-fi](https://ko-fi.com/s/90ab737444)**
 - **[Get KiroTux XFCE on Ko-fi](https://ko-fi.com/s/fa65c1dbc5)**: our Christmas present to you
 - **[Get KiroTux awesome on Ko-fi](https://ko-fi.com/s/55d455f9ea)**: another Christmas present
+- **[Get KiroTux Bspwm on Ko-fi](https://ko-fi.com/s/495fed0637)**: another Christmas present
 
 ## Verify the download
 

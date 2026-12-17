@@ -34,11 +34,11 @@ app and its updates. See [Donate and Download](Donate-and-Download).
 
 Yes. On Kiro, install the `kiro-hyprland-dms` package. You get the same desktop without the Wayland live session,
 the Wayland installer and the premium settings app. Kiro itself comes with XFCE; KiroTux XFCE adds the premium
-settings app with its 230 themes, the Extras page in the installer and the Limine boot loader. Kiro also offers awesome through ATT; KiroTux awesome adds Kiro TWM Tweak Tool Premium with its 230 looks, the Extras page and the Limine boot loader.
+settings app with its 230 themes, the Extras page in the installer and the Limine boot loader. Kiro also offers awesome through ATT; KiroTux awesome adds Kiro TWM Tweak Tool Premium with its 230 looks, the Extras page and the Limine boot loader. The same holds for Bspwm: KiroTux Bspwm adds Kiro TWM Tweak Tool Premium, the Extras page and the Limine boot loader to Kiro's Bspwm.
 
 ### Where do I get it?
 
-On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350), [KiroTux Niri DMS](https://ko-fi.com/s/b8f11814a2), [KiroTux Hyprland Noctalia](https://ko-fi.com/s/affc718633), [KiroTux Niri Noctalia](https://ko-fi.com/s/b537924811), [KiroTux Wayfire](https://ko-fi.com/s/3753d043e6), [KiroTux Hyprland Impasto](https://ko-fi.com/s/a50edacc98), [KiroTux Hyprland Caelestia](https://ko-fi.com/s/90ab737444), [KiroTux XFCE](https://ko-fi.com/s/fa65c1dbc5) or [KiroTux awesome](https://ko-fi.com/s/55d455f9ea). See [Donate and Download](Donate-and-Download).
+On Ko-fi: [KiroTux Hyprland DMS](https://ko-fi.com/s/1246f80350), [KiroTux Niri DMS](https://ko-fi.com/s/b8f11814a2), [KiroTux Hyprland Noctalia](https://ko-fi.com/s/affc718633), [KiroTux Niri Noctalia](https://ko-fi.com/s/b537924811), [KiroTux Wayfire](https://ko-fi.com/s/3753d043e6), [KiroTux Hyprland Impasto](https://ko-fi.com/s/a50edacc98), [KiroTux Hyprland Caelestia](https://ko-fi.com/s/90ab737444), [KiroTux XFCE](https://ko-fi.com/s/fa65c1dbc5), [KiroTux awesome](https://ko-fi.com/s/55d455f9ea) or [KiroTux Bspwm](https://ko-fi.com/s/495fed0637). See [Donate and Download](Donate-and-Download).
 
 ### Is there any telemetry or tracking?
 
@@ -113,7 +113,7 @@ partitioning step, then open the **Btrfs** tab in ATT: one click installs and co
 snapshot pair on every pacman action, old pairs pruned automatically) and Btrfs Assistant to browse and restore.
 Want to pick a snapshot from the boot menu? Stay on GRUB and add `grub-btrfs`.
 
-**Limine** is the third choice in the KiroTux XFCE and awesome installers (UEFI only); see
+**Limine** is the third choice in the KiroTux XFCE, awesome and Bspwm installers (UEFI only); see
 [Installation](Installation). **rEFInd** is not an installer choice and is not on the roadmap for now. Neither is a
 tool to switch bootloaders on an already installed machine: one mistake there leaves the machine unbootable, so make
 the choice at install time.

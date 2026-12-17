@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce) and [awesome](#awesome).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome) and [Bspwm](#bspwm).
 
 ## DMS colors follow your wallpaper
 
@@ -204,3 +204,19 @@ awesome with Kiro TWM Tweak Tool Premium: 230 looks, each colouring the whole ti
 | The Looks page and the volume mixer tiled together | Appearance settings and Firefox on the Kiro wiki |
 | ![The Fish Tweak Tool and tuned](images/gallery/97-awesome-light-tuned-fish-tweak-tool.jpg) | ![Meld and the keybindings list](images/gallery/98-awesome-light-meld-keybindings.jpg) |
 | Two tweak tools side by side in a light look | Meld and the key list tiled together |
+
+## Bspwm
+
+Bspwm with Kiro TWM Tweak Tool Premium: every new window splits the screen, and 230 looks colour the bar and the
+window borders in one click. See [Edition: Bspwm](Edition-Bspwm).
+
+| | |
+|---|---|
+| ![Thunar with the Christmas paintings and the key list in a terminal](images/gallery/99-bspwm-dark-christmas-thunar-keys.jpg) | ![The searchable keybindings list](images/gallery/100-bspwm-dark-keybindings.jpg) |
+| A dark Christmas look: the file manager and the key list | Every key in one searchable list (Super + Ctrl + S) |
+| ![Firefox, a terminal and the task manager tiled](images/gallery/101-bspwm-dark-website-terminal-taskmanager.jpg) | ![The Seasons page with the winter looks](images/gallery/102-bspwm-dark-premium-seasons.jpg) |
+| Three windows tiled by Bspwm: Firefox, a terminal and the task manager | Seasons: 180 looks for nine occasions, here winter |
+| ![A calculator and Thunar in a light look](images/gallery/103-bspwm-light-christmas-calculator-thunar.jpg) | ![The Desktop looks page next to the volume mixer](images/gallery/104-bspwm-light-premium-looks-volume.jpg) |
+| A light look: a calculator and the Christmas paintings | The Desktop looks page and the volume mixer tiled together |
+| ![Firefox on the KiroTux wiki next to the app finder](images/gallery/105-bspwm-light-wiki-appfinder.jpg) | ![Meld and Sublime Text with the Bspwm files](images/gallery/106-bspwm-light-meld-sublime-keys.jpg) |
+| Firefox on the KiroTux wiki and the app finder | Meld and Sublime Text: the keys live in one plain file |
