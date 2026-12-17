@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 5:36:15.
+Newest first. Total running time: 5:37:53.
+
+## KIROTUX 033 : KiroTux Qtile: the tiling desktop with 230 looks, each one click away
+
+The eleventh edition and the third X11 tiling one, another Christmas present: Qtile set up the Kiro way, with Kiro
+TWM Tweak Tool Premium and its 230 looks in one click. Seven layouts, a bar on every screen, Qtile's colour themes as
+pictures, and the installer hibernates from a swap file on UEFI and BIOS. See [Edition: Qtile](Edition-Qtile) and
+[get it on Ko-fi](https://ko-fi.com/s/be5994c992).
+
+[![KIROTUX 033 : KiroTux Qtile: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/gKHidNpQLcY/hqdefault.jpg)](https://youtu.be/gKHidNpQLcY)
+
+https://youtu.be/gKHidNpQLcY
 
 ## KIROTUX 032 : KiroTux Bspwm: the tiling desktop with 230 looks, each one click away
 

@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome) and [Bspwm](#bspwm).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm) and [Qtile](#qtile).
 
 ## DMS colors follow your wallpaper
 
@@ -220,3 +220,19 @@ window borders in one click. See [Edition: Bspwm](Edition-Bspwm).
 | A light look: a calculator and the Christmas paintings | The Desktop looks page and the volume mixer tiled together |
 | ![Firefox on the KiroTux wiki next to the app finder](images/gallery/105-bspwm-light-wiki-appfinder.jpg) | ![Meld and Sublime Text with the Bspwm files](images/gallery/106-bspwm-light-meld-sublime-keys.jpg) |
 | Firefox on the KiroTux wiki and the app finder | Meld and Sublime Text: the keys live in one plain file |
+
+## Qtile
+
+Qtile with Kiro TWM Tweak Tool Premium: every new window gets its own part of the screen, seven layouts, and 230
+looks colour the bar and the window borders in one click. See [Edition: Qtile](Edition-Qtile).
+
+| | |
+|---|---|
+| ![Thunar with the Christmas paintings and the key list in a terminal](images/gallery/107-qtile-dark-christmas-thunar-keys.jpg) | ![The searchable keybindings list](images/gallery/108-qtile-dark-keybindings.jpg) |
+| A dark look: the Christmas paintings in the file manager and the key list | Every key in one searchable list (Super + Ctrl + S) |
+| ![Firefox on the Kiro website, the Qtile config in a terminal and Thunar](images/gallery/109-qtile-dark-website-terminal-thunar.jpg) | ![The Seasons page with the winter looks](images/gallery/110-qtile-dark-premium-seasons.jpg) |
+| Three windows tiled by Qtile: Firefox, a terminal and the file manager | Seasons: 180 looks for nine occasions, here winter |
+| ![A calculator and Thunar in a light look](images/gallery/111-qtile-light-christmas-calculator-thunar.jpg) | ![The Desktop looks page next to the volume mixer](images/gallery/112-qtile-light-premium-looks-volume.jpg) |
+| A light look: a calculator and the Christmas paintings | The Desktop looks page and the volume mixer tiled together |
+| ![Firefox on the KiroTux wiki next to the app finder](images/gallery/113-qtile-light-wiki-appfinder.jpg) | ![Meld and Sublime Text with the Qtile files](images/gallery/114-qtile-light-meld-sublime-keys.jpg) |
+| Firefox on the KiroTux wiki and the app finder | Meld with the Qtile config and Sublime Text with the key list |

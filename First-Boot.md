@@ -1,6 +1,6 @@
 # First Boot
 
-Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome or Bspwm.
+Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome, Bspwm or Qtile.
 
 ## The first five keys to know
 
@@ -17,6 +17,7 @@ center key; see [Keybindings: XFCE](Keybindings-XFCE).
 On KiroTux awesome, Super + D opens rofi, Super + S shows awesome's own key overview and there is no control center
 key; see [Keybindings: awesome](Keybindings-Awesome).
 On KiroTux Bspwm, Super + D opens rofi and there is no control center key; see [Keybindings: Bspwm](Keybindings-Bspwm).
+On KiroTux Qtile, Super + D opens rofi and there is no control center key; see [Keybindings: Qtile](Keybindings-Qtile).
 
 ## Things to do first
 

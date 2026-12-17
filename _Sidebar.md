@@ -19,6 +19,7 @@
 - [Edition: XFCE](Edition-XFCE)
 - [Edition: awesome](Edition-Awesome)
 - [Edition: Bspwm](Edition-Bspwm)
+- [Edition: Qtile](Edition-Qtile)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -30,6 +31,7 @@
 - [Keybindings: XFCE](Keybindings-XFCE)
 - [Keybindings: awesome](Keybindings-Awesome)
 - [Keybindings: Bspwm](Keybindings-Bspwm)
+- [Keybindings: Qtile](Keybindings-Qtile)
 - [Updating](Updating)
 
 **Help and news**
@@ -55,6 +57,8 @@
 - [Arch Wiki: awesome](https://wiki.archlinux.org/title/Awesome)
 - [Bspwm on GitHub](https://github.com/baskerville/bspwm)
 - [Arch Wiki: Bspwm](https://wiki.archlinux.org/title/Bspwm)
+- [Qtile docs](https://docs.qtile.org)
+- [Arch Wiki: Qtile](https://wiki.archlinux.org/title/Qtile)
 
 **Kiro**
 - [Website](https://kiroproject.be)

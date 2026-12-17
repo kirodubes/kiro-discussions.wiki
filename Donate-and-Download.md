@@ -17,6 +17,7 @@ Each edition is its own donation:
 - **[Get KiroTux XFCE on Ko-fi](https://ko-fi.com/s/fa65c1dbc5)**: our Christmas present to you
 - **[Get KiroTux awesome on Ko-fi](https://ko-fi.com/s/55d455f9ea)**: another Christmas present
 - **[Get KiroTux Bspwm on Ko-fi](https://ko-fi.com/s/495fed0637)**: another Christmas present
+- **[Get KiroTux Qtile on Ko-fi](https://ko-fi.com/s/be5994c992)**: another Christmas present
 
 ## Verify the download
 

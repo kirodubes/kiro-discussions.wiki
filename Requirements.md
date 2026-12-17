@@ -3,20 +3,21 @@
 | | Minimum |
 |---|---|
 | CPU | 64-bit (x86_64) |
-| Firmware | UEFI (KiroTux XFCE, awesome and Bspwm: UEFI or BIOS) |
+| Firmware | UEFI (KiroTux XFCE, awesome, Bspwm and Qtile: UEFI or BIOS) |
 | Memory | 2 GB RAM (more is better for a Wayland desktop) |
 | Disk | 25 GB free |
-| USB stick | big enough for an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome and KiroTux Bspwm, 6.6 GB for KiroTux XFCE) |
+| USB stick | big enough for an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome, KiroTux Bspwm and KiroTux Qtile, 6.6 GB for KiroTux XFCE) |
 | Internet | recommended during installation, not required |
 
 The installer checks memory and disk space before it lets you continue.
 
 ## Graphics
 
-The Wayland editions depend on the graphics driver more than an X11 desktop does; KiroTux XFCE, KiroTux awesome and KiroTux Bspwm run on X11.
+The Wayland editions depend on the graphics driver more than an X11 desktop does; KiroTux XFCE, KiroTux awesome, KiroTux Bspwm and KiroTux Qtile run on X11.
 Pick the right driver in the boot menu: see the NVIDIA question in the [FAQ](FAQ).
 
-Every release is tested on real hardware before it ships: v26.12.17 (Bspwm) on two desktops (Intel, and NVIDIA
+Every release is tested on real hardware before it ships: v26.12.17 (Qtile) on two desktops (Intel, and NVIDIA
+with three screens) and UEFI and BIOS virtual machines, v26.12.17 (Bspwm) on two desktops (Intel, and NVIDIA
 with three screens) and UEFI and BIOS virtual machines, v26.12.16 (awesome) on two desktops (Intel, and NVIDIA
 with three screens), three laptops (Intel + AMD, NVIDIA with PRIME, and an old BIOS laptop with an NVIDIA Fermi card
 on nouveau) and UEFI and BIOS virtual machines, v26.12.16 (XFCE) installer on five computers (laptops and desktops, NVIDIA too) and UEFI and BIOS virtual machines, v26.12.15 (XFCE) on an Intel desktop, an NVIDIA desktop
