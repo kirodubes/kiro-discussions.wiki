@@ -102,9 +102,9 @@ Kiro way, with its own premium settings app, built on Kiro and tested as one ISO
 - **An installer in your language:** every install step is shown in your own language (14 languages), and the
   summary page says whether your disk is encrypted and which kind of swap you get.
 - **NVIDIA:** the right driver is picked during the install.
-- **Tested on UEFI virtual machines:** a clean install with GRUB, xfs and a swap file, every extra unticked, that logs
-  straight into i3 with notifications working and Kiro's system check passing; an earlier build also with
-  systemd-boot.
+- **Tested on two desktops (Intel, and NVIDIA with three screens) plus UEFI and BIOS virtual machines:** GRUB,
+  systemd-boot and Limine; ext4, btrfs and xfs; swap file and partition, with hibernation and wake-up; LUKS2; an install
+  in Dutch. Every install logs straight into Kiro's i3, with notifications working and Kiro's system check passing.
 - **Fresh software:** kernel 7.3.9 (LTS 6.18.68 as backup), i3 4.25.1, rofi 2.1.2, Firefox 162, Mesa 26.3 and the
   December Arch updates.
 - **Get it:** [KiroTux i3 on Ko-fi](https://ko-fi.com/s/68b8a55411).

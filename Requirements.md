@@ -16,7 +16,7 @@ The installer checks memory and disk space before it lets you continue.
 The Wayland editions depend on the graphics driver more than an X11 desktop does; KiroTux XFCE, KiroTux awesome, KiroTux Bspwm, KiroTux Qtile and KiroTux i3 run on X11.
 Pick the right driver in the boot menu: see the NVIDIA question in the [FAQ](FAQ).
 
-Every release is tested before it ships: v26.12.17 (i3) on UEFI virtual machines, v26.12.17 (Qtile) on two desktops (Intel, and NVIDIA
+Every release is tested before it ships: v26.12.17 (i3) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.17 (Qtile) on two desktops (Intel, and NVIDIA
 with three screens) and UEFI and BIOS virtual machines, v26.12.17 (Bspwm) on two desktops (Intel, and NVIDIA
 with three screens) and UEFI and BIOS virtual machines, v26.12.16 (awesome) on two desktops (Intel, and NVIDIA
 with three screens), three laptops (Intel + AMD, NVIDIA with PRIME, and an old BIOS laptop with an NVIDIA Fermi card
