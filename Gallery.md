@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm) and [Qtile](#qtile).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile) and [i3](#i3).
 
 ## DMS colors follow your wallpaper
 
@@ -236,3 +236,19 @@ looks colour the bar and the window borders in one click. See [Edition: Qtile](E
 | A light look: a calculator and the Christmas paintings | The Desktop looks page and the volume mixer tiled together |
 | ![Firefox on the KiroTux wiki next to the app finder](images/gallery/113-qtile-light-wiki-appfinder.jpg) | ![Meld and Sublime Text with the Qtile files](images/gallery/114-qtile-light-meld-sublime-keys.jpg) |
 | Firefox on the KiroTux wiki and the app finder | Meld with the Qtile config and Sublime Text with the key list |
+
+## i3
+
+i3 with Kiro TWM Tweak Tool Premium: every new window gets its own place, splits, tabs and stacks, and 230 looks
+colour the bar and the window borders in one click. See [Edition: i3](Edition-i3).
+
+| | |
+|---|---|
+| ![A Christmas look on i3: a December calendar and Thunar over a snowy painting](images/gallery/115-i3-dark-christmas-calendar-thunar.jpg) | ![The key sheet on i3, searched for workspace keys](images/gallery/116-i3-dark-keybindings.jpg) |
+| A Christmas look: a calendar and Thunar floating over the painting | Super + Ctrl + S: every key, searchable |
+| ![i3 tiling a browser, a terminal with i3's layout keys and Thunar](images/gallery/117-i3-dark-website-terminal-thunar.jpg) | ![Premium's i3 Theme page with i3's colour themes as pictures](images/gallery/118-i3-dark-premium-i3-theme.jpg) |
+| Tiled: a browser, a terminal and Thunar | i3's 21 colour themes, one click each |
+| ![A light Christmas look with Premium's Seasons page](images/gallery/119-i3-light-christmas-premium-seasons.jpg) | ![Premium's Desktop looks tiled next to Thunar and the calculator](images/gallery/120-i3-light-premium-looks-thunar-calculator.jpg) |
+| 180 seasonal looks, Christmas right now | 230 looks, each a whole desktop in one click |
+| ![i3's tabbed layout with the wiki and Thunar as tabs, next to Meld](images/gallery/121-i3-light-tabbed-wiki-meld.jpg) | ![The i3 config in Sublime Text next to the calculator](images/gallery/122-i3-light-sublime-config-calculator.jpg) |
+| Busy workspace? Tabs (Super + Z) | All of i3 in one plain text file |

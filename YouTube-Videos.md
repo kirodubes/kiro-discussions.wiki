@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 5:37:53.
+Newest first. Total running time: 5:39:34.
+
+## KIROTUX 034 : KiroTux i3: the tiling desktop with 230 looks, each one click away
+
+The twelfth edition and the fourth X11 tiling one, another Christmas present: i3 set up the Kiro way, with Kiro
+TWM Tweak Tool Premium and its 230 looks in one click. Splits, tabs and stacks, a bar at the bottom, i3's 21 colour
+themes as pictures, and an installer that speaks your language. See [Edition: i3](Edition-i3) and
+[get it on Ko-fi](https://ko-fi.com/s/68b8a55411).
+
+[![KIROTUX 034 : KiroTux i3: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/AWYml3wWs94/hqdefault.jpg)](https://youtu.be/AWYml3wWs94)
+
+https://youtu.be/AWYml3wWs94
 
 ## KIROTUX 033 : KiroTux Qtile: the tiling desktop with 230 looks, each one click away
 

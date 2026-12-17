@@ -4,17 +4,17 @@ KiroTux is built on [Kiro](https://kiroproject.be): ready-made ISOs you get with
 straight into a tuned desktop, installs it with its own installer, and comes with a premium settings app built for
 that desktop.
 
-Eleven editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
+Twelve editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
 DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia), **KiroTux Niri Noctalia** (Niri with
 Noctalia), **KiroTux Wayfire** (Wayfire with its 3D effects and waybar), **KiroTux Hyprland Impasto** (Hyprland
 with the impasto shell), **KiroTux Hyprland Caelestia** (Hyprland with the Caelestia shell), **KiroTux XFCE**
 (XFCE with 230 themes, our Christmas present to you), **KiroTux awesome** (the awesome tiling window manager with
 230 looks, another Christmas present), **KiroTux Bspwm** (the Bspwm tiling window manager with 230 looks,
-another Christmas present) and **KiroTux Qtile** (the Qtile tiling window manager with 230 looks, another Christmas
-present).
+another Christmas present), **KiroTux Qtile** (the Qtile tiling window manager with 230 looks, another Christmas
+present) and **KiroTux i3** (the i3 tiling window manager with 230 looks, another Christmas present).
 
-> **Current releases:** **KiroTux Qtile v26.12.17** (December 17, 2026), the newest edition, **KiroTux Bspwm
-> v26.12.17** (December 17, 2026), **KiroTux awesome
+> **Current releases:** **KiroTux i3 v26.12.17** (December 17, 2026), the newest edition, **KiroTux Qtile
+> v26.12.17** and **KiroTux Bspwm v26.12.17** (December 17, 2026), **KiroTux awesome
 > v26.12.16** and **KiroTux XFCE v26.12.16** (December 16, 2026), and the seven Wayland editions at v26.12.01 (December 1, 2026): Hyprland DMS, Niri DMS, Hyprland Noctalia, Niri Noctalia, Wayfire,
 > Hyprland Impasto and Hyprland Caelestia. See [Release Notes](Release-Notes) for
 > what is in them and [Donate and Download](Donate-and-Download) to get it.
@@ -43,6 +43,7 @@ present).
 - [Edition: awesome](Edition-Awesome)
 - [Edition: Bspwm](Edition-Bspwm)
 - [Edition: Qtile](Edition-Qtile)
+- [Edition: i3](Edition-i3)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -55,6 +56,7 @@ present).
 - [Keybindings: awesome](Keybindings-Awesome)
 - [Keybindings: Bspwm](Keybindings-Bspwm)
 - [Keybindings: Qtile](Keybindings-Qtile)
+- [Keybindings: i3](Keybindings-i3)
 - [Updating](Updating)
 
 ## Help and news

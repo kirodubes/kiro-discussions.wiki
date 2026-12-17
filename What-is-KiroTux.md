@@ -8,7 +8,7 @@ The difference is the ISO itself: an image put together and tested for one deskt
 - **A live session that boots straight into the desktop.** Try it on your hardware before you install anything.
 - **Its own installer.** Calamares (Qt6), with ext4 as the default file system and a choice of boot loader.
 - **One desktop, set up from the first boot.** The Wayland editions carry no X11 desktops; KiroTux XFCE, KiroTux
-  awesome, KiroTux Bspwm and KiroTux Qtile are X11 editions, and their installer lets you untick the apps you don't want.
+  awesome, KiroTux Bspwm, KiroTux Qtile and KiroTux i3 are X11 editions, and their installer lets you untick the apps you don't want.
 - **Its own login screen and file-manager setup.**
 - **The premium settings app** for that desktop. See [Premium Settings App](Premium-Settings-App).
 - **Updates for donors** of the premium components.
@@ -28,12 +28,13 @@ The difference is the ISO itself: an image put together and tested for one deskt
 | KiroTux awesome | awesome (X11 tiling) |
 | KiroTux Bspwm | Bspwm (X11 tiling) |
 | KiroTux Qtile | Qtile (X11 tiling) |
+| KiroTux i3 | i3 (X11 tiling) |
 
-More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, Wayfire and XFCE each have their own, and the X11 tiling editions (awesome, Bspwm and Qtile so far) share Kiro TWM Tweak Tool Premium.
+More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, Wayfire and XFCE each have their own, and the X11 tiling editions (awesome, Bspwm, Qtile and i3 so far) share Kiro TWM Tweak Tool Premium.
 
 ## Requirements
 
-- 64-bit PC with UEFI (KiroTux XFCE, KiroTux awesome, KiroTux Bspwm and KiroTux Qtile also start on BIOS computers)
-- A USB stick that can hold an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome, KiroTux Bspwm and KiroTux Qtile, 6.6 GB for KiroTux XFCE)
+- 64-bit PC with UEFI (KiroTux XFCE, KiroTux awesome, KiroTux Bspwm, KiroTux Qtile and KiroTux i3 also start on BIOS computers)
+- A USB stick that can hold an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome, KiroTux Bspwm, KiroTux Qtile and KiroTux i3, 6.6 GB for KiroTux XFCE)
 
 Full details on [Requirements](Requirements).

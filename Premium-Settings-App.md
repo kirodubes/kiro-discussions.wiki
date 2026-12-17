@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and Kiro TWM Tweak Tool Premium in KiroTux awesome, KiroTux Bspwm, KiroTux Qtile and the next X11 tiling editions (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and Kiro TWM Tweak Tool Premium in KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3 and the next X11 tiling editions (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -288,13 +288,13 @@ a Welcome page the first time. Its pages:
 
 - **Looks:** 50 ready-made looks for every day: the theme of your apps, window colours, icons, cursor, wallpaper,
   terminal colours and, if you like, a dock, in one click. On awesome a look colours both bars, the workspace numbers,
-  the window list, the menus and the window borders; on Bspwm and Qtile the bar and the window borders. **Preview** shows it full-size first.
+  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders. **Preview** shows it full-size first.
 - **Seasons:** 180 more looks for nine occasions through the year, 20 for each, with a reminder before a season ends.
 - **Your own looks:** save, name, export and import them, mix the colours of one look with the wallpaper of another,
   and **Back to my previous look**. **Look from a picture** finds a matching look for any picture; **Day and night**
   switches between a day look and an evening look by itself.
 - **Look:** theme, icons, cursor, font, light or dark for every app, with live previews.
-- **Theme and Border colours:** your window manager's own themes with a picture of each (on Bspwm: the gap between windows and the border width; on Qtile also the gap and the border width), and the border colour of the
+- **Theme and Border colours:** your window manager's own themes with a picture of each (on Bspwm: the gap between windows and the border width; on Qtile and i3 also the gap and the border width), and the border colour of the
   focused window and the others; "Theme colours" gives the theme's own colours back.
 - **Display:** resolution, refresh rate, screens on or off, the primary screen, and dragging your screens into the
   order they stand on your desk.
@@ -332,3 +332,12 @@ applied shows among them as "Your desktop look", and the same page sets the gap 
 | ![Desktop looks — Qtile](images/premium/2026-12/qtile/themes.jpg) | ![Theme — Qtile](images/premium/2026-12/qtile/theme.jpg) |
 
 The Qtile Seasons page is in the [Gallery](Gallery#qtile).
+
+On i3 the Theme page shows i3's 21 colour themes as pictures, each with Apply and Preview, and the same page sets
+the gap between windows and the border width. i3 has no dock, so the Dock page stays greyed out:
+
+| Desktop looks | Theme |
+|---|---|
+| ![Desktop looks — i3](images/premium/2026-12/i3/themes.jpg) | ![Theme — i3](images/premium/2026-12/i3/theme.jpg) |
+
+The i3 Seasons page is in the [Gallery](Gallery#i3).

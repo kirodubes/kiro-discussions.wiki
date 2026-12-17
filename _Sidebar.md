@@ -20,6 +20,7 @@
 - [Edition: awesome](Edition-Awesome)
 - [Edition: Bspwm](Edition-Bspwm)
 - [Edition: Qtile](Edition-Qtile)
+- [Edition: i3](Edition-i3)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -32,6 +33,7 @@
 - [Keybindings: awesome](Keybindings-Awesome)
 - [Keybindings: Bspwm](Keybindings-Bspwm)
 - [Keybindings: Qtile](Keybindings-Qtile)
+- [Keybindings: i3](Keybindings-i3)
 - [Updating](Updating)
 
 **Help and news**
@@ -59,6 +61,8 @@
 - [Arch Wiki: Bspwm](https://wiki.archlinux.org/title/Bspwm)
 - [Qtile docs](https://docs.qtile.org)
 - [Arch Wiki: Qtile](https://wiki.archlinux.org/title/Qtile)
+- [i3 User's Guide](https://i3wm.org/docs/userguide.html)
+- [Arch Wiki: i3](https://wiki.archlinux.org/title/I3)
 
 **Kiro**
 - [Website](https://kiroproject.be)

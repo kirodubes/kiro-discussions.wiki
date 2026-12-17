@@ -18,6 +18,7 @@ Each edition is its own donation:
 - **[Get KiroTux awesome on Ko-fi](https://ko-fi.com/s/55d455f9ea)**: another Christmas present
 - **[Get KiroTux Bspwm on Ko-fi](https://ko-fi.com/s/495fed0637)**: another Christmas present
 - **[Get KiroTux Qtile on Ko-fi](https://ko-fi.com/s/be5994c992)**: another Christmas present
+- **[Get KiroTux i3 on Ko-fi](https://ko-fi.com/s/68b8a55411)**: another Christmas present
 
 ## Verify the download
 
