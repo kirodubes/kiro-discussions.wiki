@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3) and [Leftwm](#leftwm).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3), [Leftwm](#leftwm) and [Ohmychadwm](#ohmychadwm).
 
 ## DMS colors follow your wallpaper
 
@@ -268,3 +268,20 @@ screen, and 230 looks that colour the bars and the window borders in one click. 
 | A light look: pick the picture of your lock screen | leftwm.org and Thunar, one above the other |
 | ![Thunar, the Qt settings and a calendar side by side](images/gallery/129-leftwm-light-thunar-qt-settings-calendar.jpg) | ![The key sheet on Leftwm, searched for tag keys, over a winter painting](images/gallery/130-leftwm-light-keybindings.jpg) |
 | Main and horizontal stack: Thunar, the Qt settings and a calendar | Super + Ctrl + S: every key, searchable |
+
+## Ohmychadwm
+
+Ohmychadwm with Kiro TWM Tweak Tool Premium: Kiro's own tiling desktop, twelve layouts one key away, one bar at the
+top of every screen, and 230 looks that colour the bar and the window borders in one click. See
+[Edition: Ohmychadwm](Edition-Ohmychadwm).
+
+| | |
+|---|---|
+| ![Firefox on the Ohmychadwm GitHub page above Thunar and a terminal with the layout keys, in a Christmas look](images/gallery/131-ohmychadwm-dark-christmas-github-layout-keys.jpg) | ![Thunar, VLC, the pacman log viewer and the calculator in four tiles over a violet painting](images/gallery/132-ohmychadwm-dark-grid-thunar-vlc-calculator.jpg) |
+| A Christmas look in the bottom stack layout: the Ohmychadwm project, Thunar and the layout keys | The grid layout: four windows, four tiles |
+| ![Premium's Bar & windows page floating over a painting of trees in blue light](images/gallery/133-ohmychadwm-dark-premium-bar-windows.jpg) | ![Vim on the layouts of Ohmychadwm next to Thunar in the bar themes folder](images/gallery/134-ohmychadwm-dark-deck-vim-layouts-themes.jpg) |
+| Bar & windows: the border, the gaps, the bar and the tray | The deck layout: the twelve layouts in `config.def.h` and the bar themes |
+| ![Firefox on Kiro's Ohmychadwm page above Thunar and a three-month calendar, in a light winter look](images/gallery/135-ohmychadwm-light-website-thunar-calendar.jpg) | ![Thunar and the calculator floating over a painting of grey hills by a pink sea](images/gallery/136-ohmychadwm-light-christmas-thunar-calculator.jpg) |
+| A light winter look: Kiro's Ohmychadwm page, Thunar and a calendar | A Christmas look with floating windows: Thunar and the calculator |
+| ![Thunar, the sound mixer and the window keys in the spiral layout over a winter painting](images/gallery/137-ohmychadwm-light-spiral-thunar-mixer-keys.jpg) | ![The key sheet searched for layout next to Thunar in the tile layout](images/gallery/138-ohmychadwm-light-tile-keybindings-layout.jpg) |
+| The spiral layout: Thunar, the sound mixer and the window keys | Super + Ctrl + S: every key, here searched for "layout" |

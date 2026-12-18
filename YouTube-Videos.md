@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 5:45:31.
+Newest first. Total running time: 5:47:09.
+
+## KIROTUX 039 : KiroTux Ohmychadwm: Kiro's own tiling desktop with 230 looks, each one click away
+
+The fourteenth edition and the sixth X11 tiling one, another Christmas present: a short showcase of KiroTux
+Ohmychadwm, Kiro's own tiling desktop built on chadwm. 230 looks in one click, each colouring the bar and the window
+borders, 18 Ohmychadwm themes with a painting each, and twelve layouts one key away. See
+[Edition: Ohmychadwm](Edition-Ohmychadwm) and [get it on Ko-fi](https://ko-fi.com/s/cdd60dc23c).
+
+[![KIROTUX 039 : KiroTux Ohmychadwm: Kiro's own tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/F1seNC9tF9w/hqdefault.jpg)](https://youtu.be/F1seNC9tF9w)
+
+https://youtu.be/F1seNC9tF9w
 
 ## KIROTUX 038 : KiroTux Leftwm premium app tour: one-click themes and a look from any picture
 

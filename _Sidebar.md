@@ -22,6 +22,7 @@
 - [Edition: Qtile](Edition-Qtile)
 - [Edition: i3](Edition-i3)
 - [Edition: Leftwm](Edition-Leftwm)
+- [Edition: Ohmychadwm](Edition-Ohmychadwm)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -36,6 +37,7 @@
 - [Keybindings: Qtile](Keybindings-Qtile)
 - [Keybindings: i3](Keybindings-i3)
 - [Keybindings: Leftwm](Keybindings-Leftwm)
+- [Keybindings: Ohmychadwm](Keybindings-Ohmychadwm)
 - [Updating](Updating)
 
 **Help and news**
@@ -67,6 +69,10 @@
 - [Arch Wiki: i3](https://wiki.archlinux.org/title/I3)
 - [Leftwm website](https://leftwm.org)
 - [Arch Wiki: Leftwm](https://wiki.archlinux.org/title/LeftWM)
+- [Ohmychadwm on GitHub](https://github.com/kirodubes/ohmychadwm)
+- [chadwm on GitHub](https://github.com/siduck/chadwm)
+- [dwm website](https://dwm.suckless.org)
+- [Arch Wiki: dwm](https://wiki.archlinux.org/title/Dwm)
 
 **Kiro**
 - [Website](https://kiroproject.be)

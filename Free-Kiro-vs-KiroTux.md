@@ -100,6 +100,20 @@ one ISO, with more:
 | Limine boot loader as an installer choice | no | yes |
 | KiroTux login screen | no | yes |
 
+## Kiro's Ohmychadwm vs KiroTux Ohmychadwm
+
+Ohmychadwm is Kiro's own tiling desktop: it comes on the Kiro ISO, next to XFCE, with its free settings app,
+Ohmychadwm Tweak Tool. KiroTux Ohmychadwm is the same Ohmychadwm on its own ISO, with more:
+
+| | Kiro (XFCE + ohmychadwm) | KiroTux Ohmychadwm |
+|---|---|---|
+| Ohmychadwm with Kiro's keys, its bar and twelve layouts | yes | yes |
+| Premium settings app with 230 looks and 18 Ohmychadwm themes (Ctrl + Alt + H) | no | yes |
+| Installer Extras page: untick the apps you don't want | no | yes |
+| Limine boot loader as an installer choice | no | yes |
+| KiroTux login screen | no | yes |
+| One desktop on the ISO | no (XFCE and Ohmychadwm, 6.86 GB) | yes (5.3 GB) |
+
 ## Why ask a donation for an ISO of free software?
 
 The code is free software and stays that way. Your donation supports the work of putting it together, testing it,
