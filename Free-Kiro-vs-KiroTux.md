@@ -86,6 +86,20 @@ with more:
 | Limine boot loader as an installer choice | no | yes |
 | KiroTux login screen | no | yes |
 
+## Kiro's Leftwm vs KiroTux Leftwm
+
+Kiro offers Leftwm as one of its tiling window managers (`kiro-leftwm`). KiroTux Leftwm is the same Leftwm setup on
+one ISO, with more:
+
+| | Kiro + kiro-leftwm | KiroTux Leftwm |
+|---|---|---|
+| Leftwm with Kiro's keys and its polybars | yes | yes |
+| Kiro TWM Tweak Tool (resolution, wallpaper, gaps, borders) | yes | yes |
+| Premium settings app with 230 looks (Ctrl + Alt + H) | no | yes |
+| Installer Extras page: untick the apps you don't want | no | yes |
+| Limine boot loader as an installer choice | no | yes |
+| KiroTux login screen | no | yes |
+
 ## Why ask a donation for an ISO of free software?
 
 The code is free software and stays that way. Your donation supports the work of putting it together, testing it,

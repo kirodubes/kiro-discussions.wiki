@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile) and [i3](#i3).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3) and [Leftwm](#leftwm).
 
 ## DMS colors follow your wallpaper
 
@@ -252,3 +252,19 @@ colour the bar and the window borders in one click. See [Edition: i3](Edition-i3
 | 180 seasonal looks, Christmas right now | 230 looks, each a whole desktop in one click |
 | ![i3's tabbed layout with the wiki and Thunar as tabs, next to Meld](images/gallery/121-i3-light-tabbed-wiki-meld.jpg) | ![The i3 config in Sublime Text next to the calculator](images/gallery/122-i3-light-sublime-config-calculator.jpg) |
 | Busy workspace? Tabs (Super + Z) | All of i3 in one plain text file |
+
+## Leftwm
+
+Leftwm with Kiro TWM Tweak Tool Premium: many layouts one key away, a polybar at the top and the bottom of every
+screen, and 230 looks that colour the bars and the window borders in one click. See [Edition: Leftwm](Edition-Leftwm).
+
+| | |
+|---|---|
+| ![A December calendar in the terminal and Thunar over a swirling painting](images/gallery/123-leftwm-dark-calendar-thunar.jpg) | ![Firefox on the Leftwm GitHub page, a terminal with Leftwm's commands and Thunar in the themes folder](images/gallery/124-leftwm-dark-github-terminal-thunar.jpg) |
+| A calendar and Thunar over the painting (EvenHorizontal layout) | Main and stack: the Leftwm project, its commands and its themes |
+| ![Premium's Leftwm Theme page over a painting of a castle by the sea](images/gallery/125-leftwm-dark-premium-leftwm-theme.jpg) | ![The layout keys in a terminal, the app finder and Thunar in the Fibonacci layout](images/gallery/126-leftwm-dark-layout-keys-appfinder-thunar.jpg) |
+| The Theme page: gap, border width and the Leftwm themes | Super + Space: the next layout, here Fibonacci |
+| ![The ArchLinux BetterLockScreen app over a light winter lake painting](images/gallery/127-leftwm-light-betterlockscreen.jpg) | ![Firefox on leftwm.org above Thunar](images/gallery/128-leftwm-light-website-thunar.jpg) |
+| A light look: pick the picture of your lock screen | leftwm.org and Thunar, one above the other |
+| ![Thunar, the Qt settings and a calendar side by side](images/gallery/129-leftwm-light-thunar-qt-settings-calendar.jpg) | ![The key sheet on Leftwm, searched for tag keys, over a winter painting](images/gallery/130-leftwm-light-keybindings.jpg) |
+| Main and horizontal stack: Thunar, the Qt settings and a calendar | Super + Ctrl + S: every key, searchable |

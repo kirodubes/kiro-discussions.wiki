@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 5:39:34.
+Newest first. Total running time: 5:45:31.
+
+## KIROTUX 038 : KiroTux Leftwm premium app tour: one-click themes and a look from any picture
+
+The thirteenth edition and the fifth X11 tiling one, another Christmas present: a tour of the premium settings app
+of KiroTux Leftwm. 230 looks in one click, each colouring the bars and the window borders, 26 Kiro themes and 6
+community themes as pictures, and Look from a picture, which finds a matching look for any picture. See
+[Edition: Leftwm](Edition-Leftwm) and [get it on Ko-fi](https://ko-fi.com/s/a6422f8387).
+
+[![KIROTUX 038 : KiroTux Leftwm premium app tour: one-click themes and a look from any picture](https://i.ytimg.com/vi/qbnu8s-RGqo/hqdefault.jpg)](https://youtu.be/qbnu8s-RGqo)
+
+https://youtu.be/qbnu8s-RGqo
 
 ## KIROTUX 034 : KiroTux i3: the tiling desktop with 230 looks, each one click away
 

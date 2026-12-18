@@ -288,13 +288,13 @@ a Welcome page the first time. Its pages:
 
 - **Looks:** 50 ready-made looks for every day: the theme of your apps, window colours, icons, cursor, wallpaper,
   terminal colours and, if you like, a dock, in one click. On awesome a look colours both bars, the workspace numbers,
-  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders. **Preview** shows it full-size first.
+  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders; on Leftwm the bars and the window borders. **Preview** shows it full-size first.
 - **Seasons:** 180 more looks for nine occasions through the year, 20 for each, with a reminder before a season ends.
 - **Your own looks:** save, name, export and import them, mix the colours of one look with the wallpaper of another,
   and **Back to my previous look**. **Look from a picture** finds a matching look for any picture; **Day and night**
   switches between a day look and an evening look by itself.
 - **Look:** theme, icons, cursor, font, light or dark for every app, with live previews.
-- **Theme and Border colours:** your window manager's own themes with a picture of each (on Bspwm: the gap between windows and the border width; on Qtile and i3 also the gap and the border width), and the border colour of the
+- **Theme and Border colours:** your window manager's own themes with a picture of each (on Bspwm: the gap between windows and the border width; on Qtile, i3 and Leftwm also the gap and the border width), and the border colour of the
   focused window and the others; "Theme colours" gives the theme's own colours back.
 - **Display:** resolution, refresh rate, screens on or off, the primary screen, and dragging your screens into the
   order they stand on your desk.
@@ -341,3 +341,20 @@ the gap between windows and the border width. i3 has no dock, so the Dock page s
 | ![Desktop looks — i3](images/premium/2026-12/i3/themes.jpg) | ![Theme — i3](images/premium/2026-12/i3/theme.jpg) |
 
 The i3 Seasons page is in the [Gallery](Gallery#i3).
+
+### On Leftwm
+
+On KiroTux Leftwm, Ctrl + Alt + H opens Kiro TWM Tweak Tool Premium with the Leftwm pages. A look colours both polybars
+and the window borders. The Theme page holds 26 Kiro themes and 6 community themes for Leftwm, each with a
+preview picture, and sets the gap between windows and the border width; your windows stay when you change them.
+Leftwm has no dock, so the Dock page stays greyed out:
+
+| Desktop looks | Theme |
+|---|---|
+| ![Desktop looks — Leftwm](images/premium/2026-12/leftwm/themes.jpg) | ![Theme — Leftwm](images/premium/2026-12/leftwm/theme.jpg) |
+
+| More themes: Kiro and community | Seasons |
+|---|---|
+| ![More themes — Leftwm](images/premium/2026-12/leftwm/theme-community.jpg) | ![Seasons — Leftwm](images/premium/2026-12/leftwm/seasons.jpg) |
+
+More Leftwm screenshots are in the [Gallery](Gallery#leftwm).
