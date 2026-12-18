@@ -111,7 +111,7 @@ Another Christmas present.
 - **Hibernation:** swap to a partition or a file, encrypted or not, on UEFI and on older BIOS computers.
 - **An installer in your language:** every install step is shown in your own language (14 languages).
 - **Tested on two desktops (Intel, and NVIDIA with three screens) plus UEFI and BIOS virtual machines:** GRUB,
-  systemd-boot and Limine; btrfs and xfs; hibernation; LUKS2; an install in Dutch.
+  systemd-boot and Limine; ext4, btrfs and xfs; hibernation; LUKS2; an install in Dutch.
 - **Fresh software:** kernel 7.3.9 (LTS 6.18.68 as backup), Ohmychadwm 26.12, rofi 2.1.2, Firefox 162 and the
   December Arch updates.
 - **Get it:** [KiroTux Ohmychadwm on Ko-fi](https://ko-fi.com/s/cdd60dc23c).
