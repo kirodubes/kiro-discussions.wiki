@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and Kiro TWM Tweak Tool Premium in KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3 and the next X11 tiling editions (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3 and Leftwm) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -282,8 +282,7 @@ The Themes and Seasons pages are in the [Gallery](Gallery#xfce).
 
 ## Kiro TWM Tweak Tool Premium
 
-The X11 tiling editions share one app, built for awesome, bspwm, chadwm, dusk, herbstluftwm, i3, leftwm and qtile; it
-shows the pages of the window manager you run. It is the free Kiro TWM Tweak Tool plus the premium pages, and opens on
+Every X11 tiling edition has a premium settings app with the pages of its own window manager. It is the free Kiro TWM Tweak Tool plus the premium pages, and opens on
 a Welcome page the first time. Its pages:
 
 - **Looks:** 50 ready-made looks for every day: the theme of your apps, window colours, icons, cursor, wallpaper,

@@ -31,7 +31,7 @@ The difference is the ISO itself: an image put together and tested for one deskt
 | KiroTux i3 | i3 (X11 tiling) |
 | KiroTux Leftwm | Leftwm (X11 tiling) |
 
-More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, Wayfire and XFCE each have their own, and the X11 tiling editions (awesome, Bspwm, Qtile and i3 so far) share Kiro TWM Tweak Tool Premium.
+More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, Wayfire and XFCE each have their own, and the X11 tiling editions (awesome, Bspwm, Qtile, i3 and Leftwm) all have a premium settings app, Kiro TWM Tweak Tool Premium.
 
 ## Requirements
 
