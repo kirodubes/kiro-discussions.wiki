@@ -1,0 +1,207 @@
+# Keybindings: Chadwm
+
+These are the default keybindings of KiroTux Chadwm. Super is the Windows key. For the other editions, see
+[Keybindings: Hyprland DMS](Keybindings), [Keybindings: Awesome](Keybindings-Awesome),
+[Keybindings: Bspwm](Keybindings-Bspwm), [Keybindings: Qtile](Keybindings-Qtile), [Keybindings: i3](Keybindings-i3),
+[Keybindings: Leftwm](Keybindings-Leftwm), [Keybindings: Ohmychadwm](Keybindings-Ohmychadwm) and the other
+Keybindings pages in the sidebar.
+On the desktop, press **Super + Ctrl + S** to show this list, with a search box.
+The Keys page of the [Premium Settings App](Premium-Settings-App#on-chadwm) lists every key, with a search box.
+**Ctrl + Alt + H** opens Kiro TWM Tweak Tool Premium: the list below names kiro-twm-tweak-tool, which hands over to
+it.
+
+The app keys live in `~/.config/chadwm/sxhkd/sxhkdrc`, the window keys in `~/.config/chadwm/chadwm/config.def.h`.
+Change a line in `sxhkdrc`, then press **Super + Shift + S** to reload the app keys.
+
+On Chadwm, **Super + Ctrl + M and P** step through the 13 layouts, **Super + Ctrl + F1 to F6** pick tile, spiral,
+bstack, bstackhoriz, grid and centeredmaster directly, and the ten tags are **Super + 1..9** plus **Super + 0** for
+all of them. Both QWERTY and AZERTY keys are listed.
+
+Some keys start apps that are not on the KiroTux Chadwm ISO (Vivaldi, VS Code, Inkscape, GIMP, VirtualBox,
+virt-manager, Spotify, Brave, Chromium, Opera, OBS and Claude).
+Install the app and its key works. All the screenshot keys (Super + U, Super + Ctrl + U, Print, Ctrl + Print,
+Ctrl + Shift + Print and Ctrl + Super + Print) have their apps on the ISO.
+
+```
+── 1. Applications & Launchers ───────────────────────────────────────────────
+  super + Return          alacritty (terminal)
+  super + KP_Enter        alacritty (terminal)
+  ctrl + alt + Return     alacritty (terminal)
+  ctrl + alt + t          alacritty (terminal)
+  super + t               alacritty (terminal)
+  super + d               rofi drun (launcher2 theme)
+  super + F1              vivaldi-stable
+  super + F2              code (VS Code)
+  super + F3              inkscape
+  super + F4              gimp
+  super + F5              meld
+  super + F6              vlc
+  super + F7              virtualbox
+  super + F8              thunar (file manager)
+  super + F9              virt-manager
+  super + F10             spotify
+  super + F11             rofi drun (fullscreen)
+  super + F12             rofi drun
+  super + shift + d       dmenu_run
+  super + ctrl + s        kiro-keybindings (this cheatsheet)
+  super + r               rofi-theme-selector
+  alt + r                 rofi-theme-selector
+  super + e               code (VS Code)
+  super + w               firefox
+  ctrl + alt + f          firefox
+  ctrl + alt + v          vivaldi-stable
+  ctrl + alt + b          brave
+  ctrl + alt + c          chromium
+  ctrl + alt + g          chromium
+  ctrl + alt + h          kiro-twm-tweak-tool (resolution, wallpaper, theme, gaps)
+  ctrl + alt + i          kiro-iso-builder
+  ctrl + alt + o          opera
+  super + shift + Return  thunar (file manager)
+  super + shift + KP_Enter  thunar (file manager)
+  ctrl + alt + s          fish-tweak-tool
+  super + v               pavucontrol
+  ctrl + alt + u          pavucontrol
+  ctrl + alt + d          obs
+  ctrl + alt + e          archlinux-tweak-tool
+  ctrl + alt + a          alacritty-tweak-tool
+  ctrl + alt + q          alacritty-tweak-tool
+  ctrl + alt + z          fastfetch-tweak-tool
+  ctrl + alt + w          fastfetch-tweak-tool
+  ctrl + alt + p          pamac-manager
+  ctrl + alt + m          mintstick -m iso (USB writer)
+  ctrl + alt + ,          mintstick -m iso (USB writer)
+  ctrl + alt + End        alacritty -e btop
+  ctrl + alt + n          alacritty -e btop
+  alt + F2                xfce4-appfinder (collapsed)
+  alt + F3                xfce4-appfinder
+  ctrl + shift + Escape   xfce4-taskmanager
+  F12                     alacritty (drop-down)
+  # Wallpaper — variety
+  super + ctrl + space    variety --selector
+  alt + n                 variety: next wallpaper
+  alt + p                 variety: previous wallpaper
+  alt + f                 variety: favourite wallpaper
+  alt + t                 variety: trash wallpaper
+  alt + Right             variety: next wallpaper
+  alt + Left              variety: previous wallpaper
+  alt + Up                variety: toggle-pause
+  alt + Down              variety: resume
+  alt + shift + n         variety next + pywal recolor
+  alt + shift + p         variety previous + pywal recolor
+  alt + shift + f         variety favourite + pywal recolor
+  alt + shift + t         variety trash + pywal recolor
+  alt + shift + u         pywal: recolor from current wallpaper
+  super + ctrl + a        pavucontrol
+  super + ctrl + shift + a  alacritty -e claude (AI agent)
+  super + shift + f       thunar (file manager)
+  super + shift + b       vivaldi-stable (browser)
+  super + shift + n       code (editor)
+  super + shift + m       spotify
+
+── 2. Window Management ───────────────────────────────────────────────────────
+  super + j               focus next window
+  super + k               focus previous window
+  super + shift + j       move window down the stack
+  super + shift + k       move window up the stack
+  super + ctrl + shift + Return  promote window to master (zoom)
+  super + f               toggle fullscreen
+  super + shift + space   toggle floating
+  super + q               close focused window
+  super + shift + q       close focused window
+  super + shift + c       close focused window
+  super + i               hide window        (also: +1 master count)
+  super + shift + i       restore window     (also: +1 inner gap)
+  super + shift + minus   decrease border width
+  super + shift + p       increase border width
+  super + shift + w       reset border width to default
+  super + shift + Escape  xkill (click to kill)
+
+── 3. Workspaces / Tags / Groups ─────────────────────────────────────────────
+  super + 1..9            switch to tag 1–9 (QWERTY)
+  super + ampersand..ccedilla  switch to tag 1–9 (AZERTY)
+  super + shift + ampersand..ccedilla  send window to tag 1–9
+  super + ctrl + ampersand..ccedilla  toggle tag 1–9 in view
+  super + ctrl + shift + ampersand..ccedilla  toggle tag 1–9 on window
+  super + 0 / agrave      view all tags (QWERTY / AZERTY)
+  super + shift + 0 / agrave  send window to all tags (QWERTY / AZERTY)
+  super + Tab             toggle to previous tag
+  super + Left            view previous tag
+  super + Right           view next tag
+
+── 4. Layout & Tiling ─────────────────────────────────────────────────────────
+  super + space           toggle to default layout
+  super + ctrl + p        previous layout (cycle)
+  super + ctrl + m        next layout (cycle)
+  super + ctrl + F1       set layout: tile
+  super + ctrl + F2       set layout: spiral
+  super + ctrl + F3       set layout: bstack
+  super + ctrl + F4       set layout: bstackhoriz
+  super + ctrl + F5       set layout: grid
+  super + ctrl + F6       set layout: centeredmaster
+  super + ctrl + F7..F12  set layout: tile
+  super + ctrl + w        toggle tab mode
+  super + i               increase master count  (also: hide window)
+  super + n               decrease master count
+  super + h               shrink master area
+  super + l               grow master area
+  super + shift + h       grow window size (cfact)
+  super + shift + l       shrink window size (cfact)
+  super + shift + o       reset window size (cfact)
+  super + ctrl + t        toggle gaps
+  super + ctrl + i        increase gaps
+  super + ctrl + d        decrease gaps
+  super + shift + i       increase inner gaps    (also: restore window)
+  super + ctrl + shift + i  decrease inner gaps
+  super + ctrl + o        increase outer gaps
+  super + ctrl + shift + o  decrease outer gaps
+  super + ctrl + section  increase inner horizontal gaps
+  super + ctrl + shift + section  decrease inner horizontal gaps
+  super + ctrl + egrave   increase inner vertical gaps
+  super + ctrl + shift + egrave  decrease inner vertical gaps
+  super + ctrl + exclam   increase outer horizontal gaps
+  super + ctrl + shift + exclam  decrease outer horizontal gaps
+  super + ctrl + ccedilla  increase outer vertical gaps
+  super + ctrl + shift + ccedilla  decrease outer vertical gaps
+  super + ctrl + shift + d  reset gaps to default
+
+── 5. Multi-monitor ───────────────────────────────────────────────────────────
+  super + comma           focus previous monitor
+  super + semicolon       focus next monitor
+  super + shift + Left    send window to previous monitor
+  super + shift + Right   send window to next monitor
+
+── 6. Multimedia & Hardware ───────────────────────────────────────────────────
+  XF86AudioRaiseVolume    raise volume
+  XF86AudioLowerVolume    lower volume
+  XF86AudioMute           toggle mute
+  XF86AudioPlay           play / pause (playerctl)
+  XF86AudioNext           next track (playerctl)
+  XF86AudioPrev           previous track (playerctl)
+  XF86AudioStop           stop (playerctl)
+  XF86MonBrightnessUp     increase screen brightness
+  XF86MonBrightnessDown   decrease screen brightness
+  XF86AudioMicMute        toggle microphone mute
+  alt + XF86AudioRaiseVolume  raise volume by 1%
+  alt + XF86AudioLowerVolume  lower volume by 1%
+
+── 7. Screenshots ─────────────────────────────────────────────────────────────
+  super + u               region screenshot to clipboard (maim)
+  super + ctrl + u        fullscreen screenshot to clipboard (maim)
+  Print                   full screenshot to Pictures (scrot)
+  ctrl + Print            xfce4-screenshooter
+  ctrl + shift + Print    gnome-screenshot (interactive)
+  ctrl + super + Print    flameshot gui
+
+── 8. System & Session ────────────────────────────────────────────────────────
+  super + b               toggle bar
+  super + g               toggle compositor (fastcompmgr)
+  super + x               archlinux-logout
+  ctrl + alt + k          archlinux-logout
+  ctrl + alt + l          archlinux-logout --settings
+  ctrl + alt + r          archlinux-betterlockscreen (lock screen)
+  super + shift + x       kiro-powermenu
+  super + shift + r       restart chadwm
+  ctrl + alt + Delete     quit chadwm
+  super + shift + s       reload sxhkd
+  super + ctrl + l        archlinux-betterlockscreen (lock screen)
+```

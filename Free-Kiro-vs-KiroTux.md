@@ -114,6 +114,20 @@ Ohmychadwm Tweak Tool. KiroTux Ohmychadwm is the same Ohmychadwm on its own ISO,
 | KiroTux login screen | no | yes |
 | One desktop on the ISO | no (XFCE and Ohmychadwm, 6.86 GB) | yes (5.3 GB) |
 
+## Kiro's Chadwm vs KiroTux Chadwm
+
+Kiro offers Chadwm as one of its tiling window managers (`kiro-chadwm`). KiroTux Chadwm is the same Chadwm setup on
+one ISO, with more:
+
+| | Kiro + kiro-chadwm | KiroTux Chadwm |
+|---|---|---|
+| Chadwm with Kiro's keys, its bar and 13 layouts | yes | yes |
+| Kiro TWM Tweak Tool (resolution, wallpaper, gaps, borders) | yes | yes |
+| Premium settings app with 230 looks (Ctrl + Alt + H) | no | yes |
+| Installer Extras page: untick the apps you don't want | no | yes |
+| Limine boot loader as an installer choice | no | yes |
+| KiroTux login screen | no | yes |
+
 ## Why ask a donation for an ISO of free software?
 
 The code is free software and stays that way. Your donation supports the work of putting it together, testing it,

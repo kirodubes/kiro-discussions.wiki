@@ -2,7 +2,27 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 5:47:09.
+Newest first. Total running time: 6:02:36.
+
+## KIROTUX 042 : KiroTux Chadwm: dwm with a modern bar and 230 looks, each one click away
+
+The fifteenth edition and the seventh X11 tiling one, another Christmas present: a short showcase of KiroTux
+Chadwm, dwm with a modern bar. 230 looks in one click, each colouring the bar and the window borders, Chadwm's
+nine colour themes, and 13 layouts one key away. See [Edition: Chadwm](Edition-Chadwm) and
+[get it on Ko-fi](https://ko-fi.com/s/47cf8ce2e9).
+
+[![KIROTUX 042 : KiroTux Chadwm: dwm with a modern bar and 230 looks, each one click away](https://i.ytimg.com/vi/zYAXKLIv71I/hqdefault.jpg)](https://youtu.be/zYAXKLIv71I)
+
+https://youtu.be/zYAXKLIv71I
+
+## KIROTUX 041 : KiroTux Chadwm premium app tour: one-click themes and Kiro Atelier wallpapers
+
+A tour of the premium settings app of KiroTux Chadwm: 230 looks in one click, Chadwm's colour themes, and Kiro
+Atelier paintings as wallpapers. See [Edition: Chadwm](Edition-Chadwm) and [get it on Ko-fi](https://ko-fi.com/s/47cf8ce2e9).
+
+[![KIROTUX 041 : KiroTux Chadwm premium app tour: one-click themes and Kiro Atelier wallpapers](https://i.ytimg.com/vi/N-Mp_SKxANo/hqdefault.jpg)](https://youtu.be/N-Mp_SKxANo)
+
+https://youtu.be/N-Mp_SKxANo
 
 ## KIROTUX 039 : KiroTux Ohmychadwm: Kiro's own tiling desktop with 230 looks, each one click away
 

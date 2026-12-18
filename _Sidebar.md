@@ -23,6 +23,7 @@
 - [Edition: i3](Edition-i3)
 - [Edition: Leftwm](Edition-Leftwm)
 - [Edition: Ohmychadwm](Edition-Ohmychadwm)
+- [Edition: Chadwm](Edition-Chadwm)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -38,6 +39,7 @@
 - [Keybindings: i3](Keybindings-i3)
 - [Keybindings: Leftwm](Keybindings-Leftwm)
 - [Keybindings: Ohmychadwm](Keybindings-Ohmychadwm)
+- [Keybindings: Chadwm](Keybindings-Chadwm)
 - [Updating](Updating)
 
 **Help and news**

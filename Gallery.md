@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3), [Leftwm](#leftwm) and [Ohmychadwm](#ohmychadwm).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3), [Leftwm](#leftwm), [Ohmychadwm](#ohmychadwm) and [Chadwm](#chadwm).
 
 ## DMS colors follow your wallpaper
 
@@ -285,3 +285,19 @@ top of every screen, and 230 looks that colour the bar and the window borders in
 | A light winter look: Kiro's Ohmychadwm page, Thunar and a calendar | A Christmas look with floating windows: Thunar and the calculator |
 | ![Thunar, the sound mixer and the window keys in the spiral layout over a winter painting](images/gallery/137-ohmychadwm-light-spiral-thunar-mixer-keys.jpg) | ![The key sheet searched for layout next to Thunar in the tile layout](images/gallery/138-ohmychadwm-light-tile-keybindings-layout.jpg) |
 | The spiral layout: Thunar, the sound mixer and the window keys | Super + Ctrl + S: every key, here searched for "layout" |
+
+## Chadwm
+
+Chadwm with Kiro TWM Tweak Tool Premium: dwm with a modern bar, 13 layouts one key away, a bar on every screen, and
+230 looks that colour the bar and the window borders in one click. See [Edition: Chadwm](Edition-Chadwm).
+
+| | |
+|---|---|
+| ![Firefox on the chadwm GitHub page above Thunar and a terminal with the border keys, stacked one below the other](images/gallery/139-chadwm-dark-bstackhoriz-github-thunar-keys.jpg) | ![Sublime Text on config.def.h next to Thunar in the colour themes folder and the calculator](images/gallery/140-chadwm-dark-dwindle-sublime-config-themes.jpg) |
+| The horizontal bottom stack: the chadwm project, Thunar and the border keys | The dwindle layout: Chadwm's settings in `config.def.h` and its colour themes |
+| ![Premium's Theme page and Thunar floating over a painting of two moons above green hills](images/gallery/141-chadwm-dark-premium-theme-thunar.jpg) | ![Thunar, VLC, the sound mixer, the calculator and a three-month calendar over a black and white painting](images/gallery/142-chadwm-dark-gaplessgrid-thunar-vlc-mixer.jpg) |
+| Theme: the colour theme, the bar colours, the gap and the border width | The gapless grid: five windows, no space lost |
+| ![Thunar in the middle between a calendar and the sound mixer over a painting of white paper waves](images/gallery/143-chadwm-light-centeredmaster-thunar-mixer-calendar.jpg) | ![Firefox on the chadwm GitHub page next to Thunar and the pacman log viewer over pink blossoms](images/gallery/144-chadwm-light-spiral-github-thunar-logviewer.jpg) |
+| A centred main window: Thunar, with a calendar and the sound mixer beside it | The spiral layout: the chadwm project, Thunar and the pacman log viewer |
+| ![The dwm website, Thunar, the pacman log viewer and the window keys in rows](images/gallery/145-chadwm-light-nrowgrid-dwm-website-keys.jpg) | ![The key sheet searched for tag above Thunar and a calendar](images/gallery/146-chadwm-light-horizgrid-keybindings-tags.jpg) |
+| The row grid: the dwm website, Thunar, the pacman log viewer and the window keys | Super + Ctrl + S: every key, here searched for "tag" |

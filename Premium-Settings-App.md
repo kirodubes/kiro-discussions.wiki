@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm and Ohmychadwm) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm and Chadwm) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -287,7 +287,7 @@ a Welcome page the first time. Its pages:
 
 - **Looks:** 50 ready-made looks for every day: the theme of your apps, window colours, icons, cursor, wallpaper,
   terminal colours and, if you like, a dock, in one click. On awesome a look colours both bars, the workspace numbers,
-  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders; on Leftwm the bars and the window borders; on Ohmychadwm the bar and the window borders. **Preview** shows it full-size first.
+  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders; on Leftwm the bars and the window borders; on Ohmychadwm the bar and the window borders; on Chadwm the bar and the window borders. **Preview** shows it full-size first.
 - **Seasons:** 180 more looks for nine occasions through the year, 20 for each, with a reminder before a season ends.
 - **Your own looks:** save, name, export and import them, mix the colours of one look with the wallpaper of another,
   and **Back to my previous look**. **Look from a picture** finds a matching look for any picture; **Day and night**
@@ -376,3 +376,21 @@ Ohmychadwm. The dock gets in the way on Ohmychadwm, so the Dock page stays greye
 | ![More themes — Ohmychadwm](images/premium/2026-12/ohmychadwm/theme-more.jpg) | ![Bar & windows — Ohmychadwm](images/premium/2026-12/ohmychadwm/bar-windows.jpg) |
 
 More Ohmychadwm screenshots are in the [Gallery](Gallery#ohmychadwm).
+
+### On Chadwm
+
+On KiroTux Chadwm, Ctrl + Alt + H opens Kiro TWM Tweak Tool Premium with the Chadwm pages. A look colours the bar and
+the window borders and rebuilds Chadwm for you, with one password prompt; the look's painting stays your wallpaper.
+The Theme page holds Chadwm's nine colour themes for the windows and the bar, and sets the gap between windows and
+the border width; Chadwm is rebuilt and restarts for you. The Border colours page sets the colour of the focused
+window and of the others. The dock gets in the way on Chadwm, so the Dock page stays greyed out:
+
+| Desktop looks | Theme |
+|---|---|
+| ![Desktop looks — Chadwm](images/premium/2026-12/chadwm/themes.jpg) | ![Theme — Chadwm](images/premium/2026-12/chadwm/theme.jpg) |
+
+| Border colours | Seasons |
+|---|---|
+| ![Border colours — Chadwm](images/premium/2026-12/chadwm/border-colours.jpg) | ![Seasons — Chadwm](images/premium/2026-12/chadwm/seasons.jpg) |
+
+More Chadwm screenshots are in the [Gallery](Gallery#chadwm).
