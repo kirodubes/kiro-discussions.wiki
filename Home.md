@@ -33,43 +33,30 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 - [Donate and Download](Donate-and-Download)
 - [Installation](Installation)
 - [First Boot](First-Boot)
-
-## Using KiroTux
-
-- [Edition: Hyprland DMS](Edition-Hyprland-DMS)
-- [Edition: Niri DMS](Edition-Niri-DMS)
-- [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia)
-- [Edition: Niri Noctalia](Edition-Niri-Noctalia)
-- [Edition: Wayfire](Edition-Wayfire)
-- [Edition: Hyprland Impasto](Edition-Hyprland-Impasto)
-- [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia)
-- [Edition: XFCE](Edition-XFCE)
-- [Edition: awesome](Edition-Awesome)
-- [Edition: Bspwm](Edition-Bspwm)
-- [Edition: Qtile](Edition-Qtile)
-- [Edition: i3](Edition-i3)
-- [Edition: Leftwm](Edition-Leftwm)
-- [Edition: Ohmychadwm](Edition-Ohmychadwm)
-- [Edition: Chadwm](Edition-Chadwm)
-- [Edition: Dusk](Edition-Dusk)
-- [Premium Settings App](Premium-Settings-App)
-- [Keybindings: Hyprland DMS](Keybindings)
-- [Keybindings: Niri DMS](Keybindings-Niri-DMS)
-- [Keybindings: Hyprland Noctalia](Keybindings-Hyprland-Noctalia)
-- [Keybindings: Niri Noctalia](Keybindings-Niri-Noctalia)
-- [Keybindings: Wayfire](Keybindings-Wayfire)
-- [Keybindings: Hyprland Impasto](Keybindings-Hyprland-Impasto)
-- [Keybindings: Hyprland Caelestia](Keybindings-Hyprland-Caelestia)
-- [Keybindings: XFCE](Keybindings-XFCE)
-- [Keybindings: awesome](Keybindings-Awesome)
-- [Keybindings: Bspwm](Keybindings-Bspwm)
-- [Keybindings: Qtile](Keybindings-Qtile)
-- [Keybindings: i3](Keybindings-i3)
-- [Keybindings: Leftwm](Keybindings-Leftwm)
-- [Keybindings: Ohmychadwm](Keybindings-Ohmychadwm)
-- [Keybindings: Chadwm](Keybindings-Chadwm)
-- [Keybindings: Dusk](Keybindings-Dusk)
 - [Updating](Updating)
+- [Premium Settings App](Premium-Settings-App)
+
+## Editions: Wayland
+
+- [Hyprland DMS](Edition-Hyprland-DMS) · [keys](Keybindings)
+- [Hyprland Noctalia](Edition-Hyprland-Noctalia) · [keys](Keybindings-Hyprland-Noctalia)
+- [Hyprland Impasto](Edition-Hyprland-Impasto) · [keys](Keybindings-Hyprland-Impasto)
+- [Hyprland Caelestia](Edition-Hyprland-Caelestia) · [keys](Keybindings-Hyprland-Caelestia)
+- [Niri DMS](Edition-Niri-DMS) · [keys](Keybindings-Niri-DMS)
+- [Niri Noctalia](Edition-Niri-Noctalia) · [keys](Keybindings-Niri-Noctalia)
+- [Wayfire](Edition-Wayfire) · [keys](Keybindings-Wayfire)
+
+## Editions: X11
+
+- [Awesome](Edition-Awesome) · [keys](Keybindings-Awesome)
+- [Bspwm](Edition-Bspwm) · [keys](Keybindings-Bspwm)
+- [Chadwm](Edition-Chadwm) · [keys](Keybindings-Chadwm)
+- [Dusk](Edition-Dusk) · [keys](Keybindings-Dusk)
+- [i3](Edition-i3) · [keys](Keybindings-i3)
+- [Leftwm](Edition-Leftwm) · [keys](Keybindings-Leftwm)
+- [Ohmychadwm](Edition-Ohmychadwm) · [keys](Keybindings-Ohmychadwm)
+- [Qtile](Edition-Qtile) · [keys](Keybindings-Qtile)
+- [XFCE](Edition-XFCE) · [keys](Keybindings-XFCE)
 
 ## Help and news
 
