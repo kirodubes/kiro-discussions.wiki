@@ -140,9 +140,10 @@ present.
 - **Hibernation:** swap to a partition or a file, on UEFI and on older BIOS computers.
 - **An installer in your language:** every install step is shown in your own language (14 languages), and the
   summary page says whether your disk is encrypted and which kind of swap you get.
-- **Tested on UEFI and BIOS virtual machines:** Limine with LUKS2 and btrfs, Limine with LUKS2 and ext4, GRUB on BIOS
-  with xfs; hibernation to a swap file on BIOS; an install in Dutch with a Belgian keyboard. Every install logs
-  straight into Xmonad, with its config compiled at the first login and Kiro's system check passing.<!--TESTED-METAL-->
+- **Tested on two desktops (Intel, and NVIDIA with three screens) plus UEFI and BIOS virtual machines:** GRUB,
+  systemd-boot and Limine; ext4, btrfs and xfs; hibernation to a partition and to a swap file; LUKS2 with Limine; an
+  install in Dutch with a Belgian keyboard. Every install logs straight into Xmonad, with its config compiled at the
+  first login and Kiro's system check passing. On three screens each bar shows its own workspaces from the first login.
 - **Fresh software:** kernel 7.3.9 (LTS 6.18.68 as backup), xmonad 0.18.1, xmonad-contrib 0.18.2, rofi 2.1.2,
   Firefox 162 and the December Arch updates.
 - **Get it:** [KiroTux Xmonad on Ko-fi](https://ko-fi.com/s/5ae9f3e0fb).
