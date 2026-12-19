@@ -11,10 +11,10 @@
 - [Premium Settings App](Premium-Settings-App)
 
 **Editions: Wayland** (edition · keys)
-- [Hyprland DMS](Edition-Hyprland-DMS) · [keys](Keybindings)
-- [Hyprland Noctalia](Edition-Hyprland-Noctalia) · [keys](Keybindings-Hyprland-Noctalia)
-- [Hyprland Impasto](Edition-Hyprland-Impasto) · [keys](Keybindings-Hyprland-Impasto)
 - [Hyprland Caelestia](Edition-Hyprland-Caelestia) · [keys](Keybindings-Hyprland-Caelestia)
+- [Hyprland DMS](Edition-Hyprland-DMS) · [keys](Keybindings)
+- [Hyprland Impasto](Edition-Hyprland-Impasto) · [keys](Keybindings-Hyprland-Impasto)
+- [Hyprland Noctalia](Edition-Hyprland-Noctalia) · [keys](Keybindings-Hyprland-Noctalia)
 - [Niri DMS](Edition-Niri-DMS) · [keys](Keybindings-Niri-DMS)
 - [Niri Noctalia](Edition-Niri-Noctalia) · [keys](Keybindings-Niri-Noctalia)
 - [Wayfire](Edition-Wayfire) · [keys](Keybindings-Wayfire)

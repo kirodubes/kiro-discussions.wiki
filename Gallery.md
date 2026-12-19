@@ -1,8 +1,50 @@
 # Gallery
 
-Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
-[Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3), [Leftwm](#leftwm), [Ohmychadwm](#ohmychadwm), [Chadwm](#chadwm), [Dusk](#dusk) and [Herbstluftwm](#herbstluftwm).
+Screenshots of KiroTux, taken on real hardware. Jump to an edition:
+
+**Wayland:** [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Wayfire](#wayfire)
+
+**X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce)
+
+## Hyprland Caelestia
+
+Hyprland with the Caelestia shell. Each wallpaper gives Caelestia, your apps and the terminal their colours; dark
+and light mode stay as you set them. See [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia).
+
+| | |
+|---|---|
+| ![The Caelestia desktop on the Kiro valley](images/gallery/73-caelestia-dark-desktop-kiro-valley.jpg) | ![The Caelestia dashboard in light mode](images/gallery/78-caelestia-light-dashboard.jpg) |
+| The desktop on the Kiro valley: the bar on the left and the rounded frame | The dashboard (Super + S) in light mode: weather, calendar, system load and media |
+| ![Thunar and the package manager](images/gallery/74-caelestia-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/79-caelestia-light-volume-wiki.jpg) |
+| Thunar and the package manager | Volume control and this wiki in Firefox |
+| ![The hyprland.lua config and Firefox](images/gallery/75-caelestia-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/80-caelestia-light-keybindings-app-packages.jpg) |
+| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![Meld, calculator and volume control](images/gallery/76-caelestia-dark-meld-calculator-volume.jpg) | ![Caelestia's settings next to Thunar](images/gallery/81-caelestia-light-settings-thunar.jpg) |
+| Meld comparing pacman.conf, the calculator and the volume control | Caelestia's own settings, Wallpaper and style (Super + Shift + S), next to Thunar |
+| ![The Caelestia launcher next to the keybindings](images/gallery/77-caelestia-dark-launcher-keybindings.jpg) | ![Fish Tweak Tool and the notifications sidebar](images/gallery/82-caelestia-light-fish-sidebar.jpg) |
+| The launcher (Super + D) next to keybindings.txt | Fish Tweak Tool, Alacritty and the notifications sidebar (Super + N) |
+
+## Hyprland DMS, dark and light
+
+The fixed DMS theme in a dark and a light setup, with everyday apps. See [Edition: Hyprland DMS](Edition-Hyprland-DMS).
+
+### Dark
+
+| | |
+|---|---|
+| ![Thunar and the package manager](images/gallery/23-dms-dark-thunar-packages.jpg) | ![The hyprland.lua config and the KiroTux website](images/gallery/24-dms-dark-config-website.jpg) |
+| Thunar and the package manager | The hyprland.lua config in Sublime Text, the KiroTux website next to it |
+| ![Volume control, Meld and the calculator](images/gallery/25-dms-dark-volume-meld.jpg) | ![DMS app launcher](images/gallery/26-dms-dark-launcher.jpg) |
+| Volume control, Meld and the calculator | DMS app launcher (Super + D) over Pacman Log Viewer and Logout settings |
+
+### Light
+
+| | |
+|---|---|
+| ![Volume control and this wiki in Firefox](images/gallery/27-dms-light-volume-wiki.jpg) | ![Kiro keybindings app and the package manager](images/gallery/28-dms-light-keybindings-app.jpg) |
+| Volume control and this wiki in Firefox | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![keybindings.txt and Meld](images/gallery/29-dms-light-keybindings-meld.jpg) | ![DMS dashboard, wallpaper tab](images/gallery/30-dms-light-dashboard.jpg) |
+| keybindings.txt in Sublime Text, Meld comparing pacman.conf | DMS dashboard, wallpaper tab, over Fish Tweak Tool |
 
 ## DMS colors follow your wallpaper
 
@@ -26,27 +68,40 @@ Out of the box DMS uses a fixed color theme. To get this behavior, choose the dy
 
 Wallpapers come from Variety's default sources (Wallhaven) and belong to their artists.
 
-## Hyprland DMS, dark and light
+## Hyprland Impasto
 
-The fixed DMS theme in a dark and a light setup, with everyday apps. See [Edition: Hyprland DMS](Edition-Hyprland-DMS).
-
-### Dark
-
-| | |
-|---|---|
-| ![Thunar and the package manager](images/gallery/23-dms-dark-thunar-packages.jpg) | ![The hyprland.lua config and the KiroTux website](images/gallery/24-dms-dark-config-website.jpg) |
-| Thunar and the package manager | The hyprland.lua config in Sublime Text, the KiroTux website next to it |
-| ![Volume control, Meld and the calculator](images/gallery/25-dms-dark-volume-meld.jpg) | ![DMS app launcher](images/gallery/26-dms-dark-launcher.jpg) |
-| Volume control, Meld and the calculator | DMS app launcher (Super + D) over Pacman Log Viewer and Logout settings |
-
-### Light
+Hyprland with the impasto shell. impasto keeps its own dark look; the bar, the panels and the apps take their colours
+from each wallpaper, and some apps go light. See [Edition: Hyprland Impasto](Edition-Hyprland-Impasto).
 
 | | |
 |---|---|
-| ![Volume control and this wiki in Firefox](images/gallery/27-dms-light-volume-wiki.jpg) | ![Kiro keybindings app and the package manager](images/gallery/28-dms-light-keybindings-app.jpg) |
-| Volume control and this wiki in Firefox | Kiro keybindings app (Super + Ctrl + S) and the package manager |
-| ![keybindings.txt and Meld](images/gallery/29-dms-light-keybindings-meld.jpg) | ![DMS dashboard, wallpaper tab](images/gallery/30-dms-light-dashboard.jpg) |
-| keybindings.txt in Sublime Text, Meld comparing pacman.conf | DMS dashboard, wallpaper tab, over Fish Tweak Tool |
+| ![The impasto desktop widgets on the painted Kiro valley](images/gallery/63-impasto-dark-widgets.jpg) | ![The impasto launcher over the desktop widgets](images/gallery/68-impasto-light-launcher-widgets.jpg) |
+| The desktop widgets on the painted Kiro valley, the default wallpaper | The launcher (Super + Space), in orange from a night-sky wallpaper |
+| ![Thunar and the package manager](images/gallery/64-impasto-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/69-impasto-light-volume-wiki.jpg) |
+| Thunar and the package manager, coloured by a rainbow wallpaper | Volume control and this wiki in Firefox |
+| ![The hyprland.lua config and Firefox](images/gallery/65-impasto-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/70-impasto-light-keybindings-app-packages.jpg) |
+| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![Calculator, volume control and Meld](images/gallery/66-impasto-dark-calculator-volume-meld.jpg) | ![The palette picker over Thunar](images/gallery/71-impasto-light-palette-thunar.jpg) |
+| Calculator, volume control and Meld comparing pacman.conf | The palette picker (Super + Alt + P) over Thunar |
+| ![impasto's list of every key](images/gallery/67-impasto-dark-every-key.jpg) | ![Fish Tweak Tool and Alacritty](images/gallery/72-impasto-light-fish-alacritty.jpg) |
+| impasto's list of every key (Super + Alt + H) over keybindings.txt | Fish Tweak Tool and Alacritty |
+
+## Hyprland Noctalia
+
+Hyprland with the Noctalia shell, in a dark and a light setup. See [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia).
+
+| Dark | Light |
+|---|---|
+| ![Keybindings reference and Arch Linux Tweak Tool](images/gallery/13-noctalia-dark-keybindings-att.jpg) | ![Thunar and Arch Linux Tweak Tool](images/gallery/18-noctalia-light-thunar-att.jpg) |
+| Keybindings reference and Arch Linux Tweak Tool | Thunar and Arch Linux Tweak Tool |
+| ![Thunar and the package manager](images/gallery/14-noctalia-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/19-noctalia-light-volume-wiki.jpg) |
+| Thunar and the package manager | Volume control and this wiki in Firefox |
+| ![The hyprland.lua config and Firefox](images/gallery/15-noctalia-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/20-noctalia-light-keybindings-app.jpg) |
+| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
+| ![Volume control, Meld and the calculator](images/gallery/16-noctalia-dark-volume-meld.jpg) | ![keybindings.txt and Meld](images/gallery/21-noctalia-light-sublime-meld.jpg) |
+| Volume control, Meld and the calculator | keybindings.txt in Sublime Text, Meld comparing pacman.conf |
+| ![Noctalia control center, audio page](images/gallery/17-noctalia-dark-control-center.jpg) | ![Fish Tweak Tool and Alacritty Tweak Tool](images/gallery/22-noctalia-light-tweak-tools.jpg) |
+| Noctalia control center (Super + S), audio page | Fish Tweak Tool and Alacritty Tweak Tool |
 
 ## Niri DMS
 
@@ -75,23 +130,6 @@ The fixed DMS theme in a dark and a light setup, with everyday apps, two columns
 | Meld, keybindings.txt in Sublime Text | DMS dashboard, wallpaper tab, over Fish Tweak Tool |
 | ![Arch Linux Tweak Tool and the keybindings](images/gallery/39-niri-dark-att-keybindings.jpg) | ![Arch Linux Tweak Tool and Thunar](images/gallery/40-niri-light-att-thunar.jpg) |
 | Arch Linux Tweak Tool and keybindings.txt in Alacritty (dark) | Arch Linux Tweak Tool and Thunar (light) |
-
-## Hyprland Noctalia
-
-Hyprland with the Noctalia shell, in a dark and a light setup. See [Edition: Hyprland Noctalia](Edition-Hyprland-Noctalia).
-
-| Dark | Light |
-|---|---|
-| ![Keybindings reference and Arch Linux Tweak Tool](images/gallery/13-noctalia-dark-keybindings-att.jpg) | ![Thunar and Arch Linux Tweak Tool](images/gallery/18-noctalia-light-thunar-att.jpg) |
-| Keybindings reference and Arch Linux Tweak Tool | Thunar and Arch Linux Tweak Tool |
-| ![Thunar and the package manager](images/gallery/14-noctalia-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/19-noctalia-light-volume-wiki.jpg) |
-| Thunar and the package manager | Volume control and this wiki in Firefox |
-| ![The hyprland.lua config and Firefox](images/gallery/15-noctalia-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/20-noctalia-light-keybindings-app.jpg) |
-| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
-| ![Volume control, Meld and the calculator](images/gallery/16-noctalia-dark-volume-meld.jpg) | ![keybindings.txt and Meld](images/gallery/21-noctalia-light-sublime-meld.jpg) |
-| Volume control, Meld and the calculator | keybindings.txt in Sublime Text, Meld comparing pacman.conf |
-| ![Noctalia control center, audio page](images/gallery/17-noctalia-dark-control-center.jpg) | ![Fish Tweak Tool and Alacritty Tweak Tool](images/gallery/22-noctalia-light-tweak-tools.jpg) |
-| Noctalia control center (Super + S), audio page | Fish Tweak Tool and Alacritty Tweak Tool |
 
 ## Niri Noctalia
 
@@ -137,57 +175,7 @@ colours from the wallpaper. See [Edition: Wayfire](Edition-Wayfire).
 | ![Kvantum Manager, Galculator and the volume control](images/gallery/57-wayfire-dark-kvantum-calculator-volume.jpg) | ![Pacman Log Viewer, logout settings and Fish Tweak Tool](images/gallery/62-wayfire-light-tweak-tools.jpg) |
 | Dark: Kvantum Manager, Galculator and the volume control | Light: Pacman Log Viewer, the ArchLinux Logout settings and Fish Tweak Tool |
 
-## Hyprland Impasto
-
-Hyprland with the impasto shell. impasto keeps its own dark look; the bar, the panels and the apps take their colours
-from each wallpaper, and some apps go light. See [Edition: Hyprland Impasto](Edition-Hyprland-Impasto).
-
-| | |
-|---|---|
-| ![The impasto desktop widgets on the painted Kiro valley](images/gallery/63-impasto-dark-widgets.jpg) | ![The impasto launcher over the desktop widgets](images/gallery/68-impasto-light-launcher-widgets.jpg) |
-| The desktop widgets on the painted Kiro valley, the default wallpaper | The launcher (Super + Space), in orange from a night-sky wallpaper |
-| ![Thunar and the package manager](images/gallery/64-impasto-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/69-impasto-light-volume-wiki.jpg) |
-| Thunar and the package manager, coloured by a rainbow wallpaper | Volume control and this wiki in Firefox |
-| ![The hyprland.lua config and Firefox](images/gallery/65-impasto-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/70-impasto-light-keybindings-app-packages.jpg) |
-| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
-| ![Calculator, volume control and Meld](images/gallery/66-impasto-dark-calculator-volume-meld.jpg) | ![The palette picker over Thunar](images/gallery/71-impasto-light-palette-thunar.jpg) |
-| Calculator, volume control and Meld comparing pacman.conf | The palette picker (Super + Alt + P) over Thunar |
-| ![impasto's list of every key](images/gallery/67-impasto-dark-every-key.jpg) | ![Fish Tweak Tool and Alacritty](images/gallery/72-impasto-light-fish-alacritty.jpg) |
-| impasto's list of every key (Super + Alt + H) over keybindings.txt | Fish Tweak Tool and Alacritty |
-
-## Hyprland Caelestia
-
-Hyprland with the Caelestia shell. Each wallpaper gives Caelestia, your apps and the terminal their colours; dark
-and light mode stay as you set them. See [Edition: Hyprland Caelestia](Edition-Hyprland-Caelestia).
-
-| | |
-|---|---|
-| ![The Caelestia desktop on the Kiro valley](images/gallery/73-caelestia-dark-desktop-kiro-valley.jpg) | ![The Caelestia dashboard in light mode](images/gallery/78-caelestia-light-dashboard.jpg) |
-| The desktop on the Kiro valley: the bar on the left and the rounded frame | The dashboard (Super + S) in light mode: weather, calendar, system load and media |
-| ![Thunar and the package manager](images/gallery/74-caelestia-dark-thunar-packages.jpg) | ![Volume control and this wiki in Firefox](images/gallery/79-caelestia-light-volume-wiki.jpg) |
-| Thunar and the package manager | Volume control and this wiki in Firefox |
-| ![The hyprland.lua config and Firefox](images/gallery/75-caelestia-dark-sublime-firefox.jpg) | ![Kiro keybindings app and the package manager](images/gallery/80-caelestia-light-keybindings-app-packages.jpg) |
-| The hyprland.lua config in Sublime Text, Firefox next to it | Kiro keybindings app (Super + Ctrl + S) and the package manager |
-| ![Meld, calculator and volume control](images/gallery/76-caelestia-dark-meld-calculator-volume.jpg) | ![Caelestia's settings next to Thunar](images/gallery/81-caelestia-light-settings-thunar.jpg) |
-| Meld comparing pacman.conf, the calculator and the volume control | Caelestia's own settings, Wallpaper and style (Super + Shift + S), next to Thunar |
-| ![The Caelestia launcher next to the keybindings](images/gallery/77-caelestia-dark-launcher-keybindings.jpg) | ![Fish Tweak Tool and the notifications sidebar](images/gallery/82-caelestia-light-fish-sidebar.jpg) |
-| The launcher (Super + D) next to keybindings.txt | Fish Tweak Tool, Alacritty and the notifications sidebar (Super + N) |
-
-## XFCE
-
-XFCE with KiroTux XFCE Premium: 230 themes, each a whole look in one click, on Kiro Atelier paintings. See
-[Edition: XFCE](Edition-XFCE).
-
-| | |
-|---|---|
-| ![The desktop in the Christmas look Starry Palace](images/gallery/83-xfce-christmas-desktop.jpg) | ![The Themes page of KiroTux XFCE Premium](images/gallery/84-xfce-premium-themes.jpg) |
-| The desktop in a Christmas look, on a Kiro Atelier painting | Themes: 50 ready-made looks for every day, with Preview and Surprise me |
-| ![The Seasons page with the Christmas looks](images/gallery/85-xfce-seasons-christmas.jpg) | ![The Seasons page with the winter looks](images/gallery/86-xfce-seasons-winter.jpg) |
-| Seasons: the Christmas looks | Seasons: 180 looks for nine occasions, here winter |
-| ![The Mouse and touchpad page](images/gallery/87-xfce-mouse-touchpad.jpg) | ![The Keyboard page](images/gallery/88-xfce-keyboard.jpg) |
-| Mouse & touchpad: pointer speed, natural scrolling and left-handed | Keyboard: your layout and a second one |
-
-## awesome
+## Awesome
 
 awesome with Kiro TWM Tweak Tool Premium: 230 looks, each colouring the whole tiling desktop in one click. See
 [Edition: awesome](Edition-Awesome).
@@ -220,71 +208,6 @@ window borders in one click. See [Edition: Bspwm](Edition-Bspwm).
 | A light look: a calculator and the Christmas paintings | The Desktop looks page and the volume mixer tiled together |
 | ![Firefox on the KiroTux wiki next to the app finder](images/gallery/105-bspwm-light-wiki-appfinder.jpg) | ![Meld and Sublime Text with the Bspwm files](images/gallery/106-bspwm-light-meld-sublime-keys.jpg) |
 | Firefox on the KiroTux wiki and the app finder | Meld and Sublime Text: the keys live in one plain file |
-
-## Qtile
-
-Qtile with Kiro TWM Tweak Tool Premium: every new window gets its own part of the screen, seven layouts, and 230
-looks colour the bar and the window borders in one click. See [Edition: Qtile](Edition-Qtile).
-
-| | |
-|---|---|
-| ![Thunar with the Christmas paintings and the key list in a terminal](images/gallery/107-qtile-dark-christmas-thunar-keys.jpg) | ![The searchable keybindings list](images/gallery/108-qtile-dark-keybindings.jpg) |
-| A dark look: the Christmas paintings in the file manager and the key list | Every key in one searchable list (Super + Ctrl + S) |
-| ![Firefox on the Kiro website, the Qtile config in a terminal and Thunar](images/gallery/109-qtile-dark-website-terminal-thunar.jpg) | ![The Seasons page with the winter looks](images/gallery/110-qtile-dark-premium-seasons.jpg) |
-| Three windows tiled by Qtile: Firefox, a terminal and the file manager | Seasons: 180 looks for nine occasions, here winter |
-| ![A calculator and Thunar in a light look](images/gallery/111-qtile-light-christmas-calculator-thunar.jpg) | ![The Desktop looks page next to the volume mixer](images/gallery/112-qtile-light-premium-looks-volume.jpg) |
-| A light look: a calculator and the Christmas paintings | The Desktop looks page and the volume mixer tiled together |
-| ![Firefox on the KiroTux wiki next to the app finder](images/gallery/113-qtile-light-wiki-appfinder.jpg) | ![Meld and Sublime Text with the Qtile files](images/gallery/114-qtile-light-meld-sublime-keys.jpg) |
-| Firefox on the KiroTux wiki and the app finder | Meld with the Qtile config and Sublime Text with the key list |
-
-## i3
-
-i3 with Kiro TWM Tweak Tool Premium: every new window gets its own place, splits, tabs and stacks, and 230 looks
-colour the bar and the window borders in one click. See [Edition: i3](Edition-i3).
-
-| | |
-|---|---|
-| ![A Christmas look on i3: a December calendar and Thunar over a snowy painting](images/gallery/115-i3-dark-christmas-calendar-thunar.jpg) | ![The key sheet on i3, searched for workspace keys](images/gallery/116-i3-dark-keybindings.jpg) |
-| A Christmas look: a calendar and Thunar floating over the painting | Super + Ctrl + S: every key, searchable |
-| ![i3 tiling a browser, a terminal with i3's layout keys and Thunar](images/gallery/117-i3-dark-website-terminal-thunar.jpg) | ![Premium's i3 Theme page with i3's colour themes as pictures](images/gallery/118-i3-dark-premium-i3-theme.jpg) |
-| Tiled: a browser, a terminal and Thunar | i3's 21 colour themes, one click each |
-| ![A light Christmas look with Premium's Seasons page](images/gallery/119-i3-light-christmas-premium-seasons.jpg) | ![Premium's Desktop looks tiled next to Thunar and the calculator](images/gallery/120-i3-light-premium-looks-thunar-calculator.jpg) |
-| 180 seasonal looks, Christmas right now | 230 looks, each a whole desktop in one click |
-| ![i3's tabbed layout with the wiki and Thunar as tabs, next to Meld](images/gallery/121-i3-light-tabbed-wiki-meld.jpg) | ![The i3 config in Sublime Text next to the calculator](images/gallery/122-i3-light-sublime-config-calculator.jpg) |
-| Busy workspace? Tabs (Super + Z) | All of i3 in one plain text file |
-
-## Leftwm
-
-Leftwm with Kiro TWM Tweak Tool Premium: many layouts one key away, a polybar at the top and the bottom of every
-screen, and 230 looks that colour the bars and the window borders in one click. See [Edition: Leftwm](Edition-Leftwm).
-
-| | |
-|---|---|
-| ![A December calendar in the terminal and Thunar over a swirling painting](images/gallery/123-leftwm-dark-calendar-thunar.jpg) | ![Firefox on the Leftwm GitHub page, a terminal with Leftwm's commands and Thunar in the themes folder](images/gallery/124-leftwm-dark-github-terminal-thunar.jpg) |
-| A calendar and Thunar over the painting (EvenHorizontal layout) | Main and stack: the Leftwm project, its commands and its themes |
-| ![Premium's Leftwm Theme page over a painting of a castle by the sea](images/gallery/125-leftwm-dark-premium-leftwm-theme.jpg) | ![The layout keys in a terminal, the app finder and Thunar in the Fibonacci layout](images/gallery/126-leftwm-dark-layout-keys-appfinder-thunar.jpg) |
-| The Theme page: gap, border width and the Leftwm themes | Super + Space: the next layout, here Fibonacci |
-| ![The ArchLinux BetterLockScreen app over a light winter lake painting](images/gallery/127-leftwm-light-betterlockscreen.jpg) | ![Firefox on leftwm.org above Thunar](images/gallery/128-leftwm-light-website-thunar.jpg) |
-| A light look: pick the picture of your lock screen | leftwm.org and Thunar, one above the other |
-| ![Thunar, the Qt settings and a calendar side by side](images/gallery/129-leftwm-light-thunar-qt-settings-calendar.jpg) | ![The key sheet on Leftwm, searched for tag keys, over a winter painting](images/gallery/130-leftwm-light-keybindings.jpg) |
-| Main and horizontal stack: Thunar, the Qt settings and a calendar | Super + Ctrl + S: every key, searchable |
-
-## Ohmychadwm
-
-Ohmychadwm with Kiro TWM Tweak Tool Premium: Kiro's own tiling desktop, twelve layouts one key away, one bar at the
-top of every screen, and 230 looks that colour the bar and the window borders in one click. See
-[Edition: Ohmychadwm](Edition-Ohmychadwm).
-
-| | |
-|---|---|
-| ![Firefox on the Ohmychadwm GitHub page above Thunar and a terminal with the layout keys, in a Christmas look](images/gallery/131-ohmychadwm-dark-christmas-github-layout-keys.jpg) | ![Thunar, VLC, the pacman log viewer and the calculator in four tiles over a violet painting](images/gallery/132-ohmychadwm-dark-grid-thunar-vlc-calculator.jpg) |
-| A Christmas look in the bottom stack layout: the Ohmychadwm project, Thunar and the layout keys | The grid layout: four windows, four tiles |
-| ![Premium's Bar & windows page floating over a painting of trees in blue light](images/gallery/133-ohmychadwm-dark-premium-bar-windows.jpg) | ![Vim on the layouts of Ohmychadwm next to Thunar in the bar themes folder](images/gallery/134-ohmychadwm-dark-deck-vim-layouts-themes.jpg) |
-| Bar & windows: the border, the gaps, the bar and the tray | The deck layout: the twelve layouts in `config.def.h` and the bar themes |
-| ![Firefox on Kiro's Ohmychadwm page above Thunar and a three-month calendar, in a light winter look](images/gallery/135-ohmychadwm-light-website-thunar-calendar.jpg) | ![Thunar and the calculator floating over a painting of grey hills by a pink sea](images/gallery/136-ohmychadwm-light-christmas-thunar-calculator.jpg) |
-| A light winter look: Kiro's Ohmychadwm page, Thunar and a calendar | A Christmas look with floating windows: Thunar and the calculator |
-| ![Thunar, the sound mixer and the window keys in the spiral layout over a winter painting](images/gallery/137-ohmychadwm-light-spiral-thunar-mixer-keys.jpg) | ![The key sheet searched for layout next to Thunar in the tile layout](images/gallery/138-ohmychadwm-light-tile-keybindings-layout.jpg) |
-| The spiral layout: Thunar, the sound mixer and the window keys | Super + Ctrl + S: every key, here searched for "layout" |
 
 ## Chadwm
 
@@ -335,3 +258,82 @@ See [Edition: Herbstluftwm](Edition-Herbstluftwm).
 | Three columns: a calendar, the herbstluftwm manual and Thunar | Theme: the gap between windows and the border width |
 | ![Thunar and the pacman log viewer next to the key sheet showing the frame keys](images/gallery/161-herbstluftwm-light-keybindings-frames-logviewer-thunar.jpg) | ![Thunar, the calculator and a calendar floating over a painting of a pink mountain by the sea](images/gallery/162-herbstluftwm-light-floating-tag-thunar-calculator.jpg) |
 | Super + Ctrl + S: every key, here the frame keys | Super + S: the whole tag floats, windows wherever you put them |
+
+## i3
+
+i3 with Kiro TWM Tweak Tool Premium: every new window gets its own place, splits, tabs and stacks, and 230 looks
+colour the bar and the window borders in one click. See [Edition: i3](Edition-i3).
+
+| | |
+|---|---|
+| ![A Christmas look on i3: a December calendar and Thunar over a snowy painting](images/gallery/115-i3-dark-christmas-calendar-thunar.jpg) | ![The key sheet on i3, searched for workspace keys](images/gallery/116-i3-dark-keybindings.jpg) |
+| A Christmas look: a calendar and Thunar floating over the painting | Super + Ctrl + S: every key, searchable |
+| ![i3 tiling a browser, a terminal with i3's layout keys and Thunar](images/gallery/117-i3-dark-website-terminal-thunar.jpg) | ![Premium's i3 Theme page with i3's colour themes as pictures](images/gallery/118-i3-dark-premium-i3-theme.jpg) |
+| Tiled: a browser, a terminal and Thunar | i3's 21 colour themes, one click each |
+| ![A light Christmas look with Premium's Seasons page](images/gallery/119-i3-light-christmas-premium-seasons.jpg) | ![Premium's Desktop looks tiled next to Thunar and the calculator](images/gallery/120-i3-light-premium-looks-thunar-calculator.jpg) |
+| 180 seasonal looks, Christmas right now | 230 looks, each a whole desktop in one click |
+| ![i3's tabbed layout with the wiki and Thunar as tabs, next to Meld](images/gallery/121-i3-light-tabbed-wiki-meld.jpg) | ![The i3 config in Sublime Text next to the calculator](images/gallery/122-i3-light-sublime-config-calculator.jpg) |
+| Busy workspace? Tabs (Super + Z) | All of i3 in one plain text file |
+
+## Leftwm
+
+Leftwm with Kiro TWM Tweak Tool Premium: many layouts one key away, a polybar at the top and the bottom of every
+screen, and 230 looks that colour the bars and the window borders in one click. See [Edition: Leftwm](Edition-Leftwm).
+
+| | |
+|---|---|
+| ![A December calendar in the terminal and Thunar over a swirling painting](images/gallery/123-leftwm-dark-calendar-thunar.jpg) | ![Firefox on the Leftwm GitHub page, a terminal with Leftwm's commands and Thunar in the themes folder](images/gallery/124-leftwm-dark-github-terminal-thunar.jpg) |
+| A calendar and Thunar over the painting (EvenHorizontal layout) | Main and stack: the Leftwm project, its commands and its themes |
+| ![Premium's Leftwm Theme page over a painting of a castle by the sea](images/gallery/125-leftwm-dark-premium-leftwm-theme.jpg) | ![The layout keys in a terminal, the app finder and Thunar in the Fibonacci layout](images/gallery/126-leftwm-dark-layout-keys-appfinder-thunar.jpg) |
+| The Theme page: gap, border width and the Leftwm themes | Super + Space: the next layout, here Fibonacci |
+| ![The ArchLinux BetterLockScreen app over a light winter lake painting](images/gallery/127-leftwm-light-betterlockscreen.jpg) | ![Firefox on leftwm.org above Thunar](images/gallery/128-leftwm-light-website-thunar.jpg) |
+| A light look: pick the picture of your lock screen | leftwm.org and Thunar, one above the other |
+| ![Thunar, the Qt settings and a calendar side by side](images/gallery/129-leftwm-light-thunar-qt-settings-calendar.jpg) | ![The key sheet on Leftwm, searched for tag keys, over a winter painting](images/gallery/130-leftwm-light-keybindings.jpg) |
+| Main and horizontal stack: Thunar, the Qt settings and a calendar | Super + Ctrl + S: every key, searchable |
+
+## Ohmychadwm
+
+Ohmychadwm with Kiro TWM Tweak Tool Premium: Kiro's own tiling desktop, twelve layouts one key away, one bar at the
+top of every screen, and 230 looks that colour the bar and the window borders in one click. See
+[Edition: Ohmychadwm](Edition-Ohmychadwm).
+
+| | |
+|---|---|
+| ![Firefox on the Ohmychadwm GitHub page above Thunar and a terminal with the layout keys, in a Christmas look](images/gallery/131-ohmychadwm-dark-christmas-github-layout-keys.jpg) | ![Thunar, VLC, the pacman log viewer and the calculator in four tiles over a violet painting](images/gallery/132-ohmychadwm-dark-grid-thunar-vlc-calculator.jpg) |
+| A Christmas look in the bottom stack layout: the Ohmychadwm project, Thunar and the layout keys | The grid layout: four windows, four tiles |
+| ![Premium's Bar & windows page floating over a painting of trees in blue light](images/gallery/133-ohmychadwm-dark-premium-bar-windows.jpg) | ![Vim on the layouts of Ohmychadwm next to Thunar in the bar themes folder](images/gallery/134-ohmychadwm-dark-deck-vim-layouts-themes.jpg) |
+| Bar & windows: the border, the gaps, the bar and the tray | The deck layout: the twelve layouts in `config.def.h` and the bar themes |
+| ![Firefox on Kiro's Ohmychadwm page above Thunar and a three-month calendar, in a light winter look](images/gallery/135-ohmychadwm-light-website-thunar-calendar.jpg) | ![Thunar and the calculator floating over a painting of grey hills by a pink sea](images/gallery/136-ohmychadwm-light-christmas-thunar-calculator.jpg) |
+| A light winter look: Kiro's Ohmychadwm page, Thunar and a calendar | A Christmas look with floating windows: Thunar and the calculator |
+| ![Thunar, the sound mixer and the window keys in the spiral layout over a winter painting](images/gallery/137-ohmychadwm-light-spiral-thunar-mixer-keys.jpg) | ![The key sheet searched for layout next to Thunar in the tile layout](images/gallery/138-ohmychadwm-light-tile-keybindings-layout.jpg) |
+| The spiral layout: Thunar, the sound mixer and the window keys | Super + Ctrl + S: every key, here searched for "layout" |
+
+## Qtile
+
+Qtile with Kiro TWM Tweak Tool Premium: every new window gets its own part of the screen, seven layouts, and 230
+looks colour the bar and the window borders in one click. See [Edition: Qtile](Edition-Qtile).
+
+| | |
+|---|---|
+| ![Thunar with the Christmas paintings and the key list in a terminal](images/gallery/107-qtile-dark-christmas-thunar-keys.jpg) | ![The searchable keybindings list](images/gallery/108-qtile-dark-keybindings.jpg) |
+| A dark look: the Christmas paintings in the file manager and the key list | Every key in one searchable list (Super + Ctrl + S) |
+| ![Firefox on the Kiro website, the Qtile config in a terminal and Thunar](images/gallery/109-qtile-dark-website-terminal-thunar.jpg) | ![The Seasons page with the winter looks](images/gallery/110-qtile-dark-premium-seasons.jpg) |
+| Three windows tiled by Qtile: Firefox, a terminal and the file manager | Seasons: 180 looks for nine occasions, here winter |
+| ![A calculator and Thunar in a light look](images/gallery/111-qtile-light-christmas-calculator-thunar.jpg) | ![The Desktop looks page next to the volume mixer](images/gallery/112-qtile-light-premium-looks-volume.jpg) |
+| A light look: a calculator and the Christmas paintings | The Desktop looks page and the volume mixer tiled together |
+| ![Firefox on the KiroTux wiki next to the app finder](images/gallery/113-qtile-light-wiki-appfinder.jpg) | ![Meld and Sublime Text with the Qtile files](images/gallery/114-qtile-light-meld-sublime-keys.jpg) |
+| Firefox on the KiroTux wiki and the app finder | Meld with the Qtile config and Sublime Text with the key list |
+
+## XFCE
+
+XFCE with KiroTux XFCE Premium: 230 themes, each a whole look in one click, on Kiro Atelier paintings. See
+[Edition: XFCE](Edition-XFCE).
+
+| | |
+|---|---|
+| ![The desktop in the Christmas look Starry Palace](images/gallery/83-xfce-christmas-desktop.jpg) | ![The Themes page of KiroTux XFCE Premium](images/gallery/84-xfce-premium-themes.jpg) |
+| The desktop in a Christmas look, on a Kiro Atelier painting | Themes: 50 ready-made looks for every day, with Preview and Surprise me |
+| ![The Seasons page with the Christmas looks](images/gallery/85-xfce-seasons-christmas.jpg) | ![The Seasons page with the winter looks](images/gallery/86-xfce-seasons-winter.jpg) |
+| Seasons: the Christmas looks | Seasons: 180 looks for nine occasions, here winter |
+| ![The Mouse and touchpad page](images/gallery/87-xfce-mouse-touchpad.jpg) | ![The Keyboard page](images/gallery/88-xfce-keyboard.jpg) |
+| Mouse & touchpad: pointer speed, natural scrolling and left-handed | Keyboard: your layout and a second one |
