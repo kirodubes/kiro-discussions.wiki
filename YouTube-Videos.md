@@ -2,7 +2,7 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 6:14:58.
+Newest first. Total running time: 8:05:37.
 
 ## KIROTUX 048 : KiroTux Herbstluftwm: cut your screen into frames, with 230 looks one click away
 
@@ -39,6 +39,36 @@ terminals, and 230 looks in one click that colour the bar and the window borders
 
 https://youtu.be/1P2hU3EEXL8
 
+## KIROTUX 045 : KiroTux Dusk is on its way: pick your own workspace labels
+
+A 30-second first look at KiroTux Dusk while it was in the making: the new Workspace labels page in the premium
+app, switching the bar to letters with one click. 0:31.
+[Edition page](Edition-Dusk), [get it on Ko-fi](https://ko-fi.com/s/37b52d39f1).
+
+[![KIROTUX 045 : KiroTux Dusk is on its way: pick your own workspace labels](https://i.ytimg.com/vi/S3im-0HzG5E/hqdefault.jpg)](https://youtu.be/S3im-0HzG5E)
+
+https://youtu.be/S3im-0HzG5E
+
+## KIROTUX 044 : Awesome workspace labels: icons, numbers or dots in one click
+
+Workspace labels arrive on KiroTux Awesome: icons, plain numbers or dots, picked on the new Workspace labels page of
+the premium app, and the bar changes straight away. It started with a viewer's question on YouTube. 2:39.
+[Edition page](Edition-Awesome), [get it on Ko-fi](https://ko-fi.com/s/55d455f9ea).
+
+[![KIROTUX 044 : Awesome workspace labels: icons, numbers or dots in one click](https://i.ytimg.com/vi/L8sTMu_tess/hqdefault.jpg)](https://youtu.be/L8sTMu_tess)
+
+https://youtu.be/L8sTMu_tess
+
+## KIROTUX 043 : Qtile workspace labels: numbers, Roman numerals, icons or Japanese in one click
+
+A user asked for numbers instead of dots, so Qtile got a Workspace labels page: dots, numbers, Roman numerals,
+letters, shapes, icons, words or Japanese numerals. Pick one, press Apply, and the bar changes. 1:06.
+[Edition page](Edition-Qtile), [get it on Ko-fi](https://ko-fi.com/s/be5994c992).
+
+[![KIROTUX 043 : Qtile workspace labels: numbers, Roman numerals, icons or Japanese in one click](https://i.ytimg.com/vi/hYishzjTkYc/hqdefault.jpg)](https://youtu.be/hYishzjTkYc)
+
+https://youtu.be/hYishzjTkYc
+
 ## KIROTUX 042 : KiroTux Chadwm: dwm with a modern bar and 230 looks, each one click away
 
 The fifteenth edition and the seventh X11 tiling one, another Christmas present: a short showcase of KiroTux
@@ -58,6 +88,16 @@ Atelier paintings as wallpapers. See [Edition: Chadwm](Edition-Chadwm) and [get 
 [![KIROTUX 041 : KiroTux Chadwm premium app tour: one-click themes and Kiro Atelier wallpapers](https://i.ytimg.com/vi/N-Mp_SKxANo/hqdefault.jpg)](https://youtu.be/N-Mp_SKxANo)
 
 https://youtu.be/N-Mp_SKxANo
+
+## KIROTUX 040 : KiroTux Ohmychadwm tour: 230 looks, three screens and app placement in one app
+
+A tour of KiroTux Ohmychadwm, Kiro's own tiling desktop, on real metal with three screens: the keybindings, the
+languages, the displays, 230 looks and app placement, all in one premium app. 11:16.
+[Edition page](Edition-Ohmychadwm), [get it on Ko-fi](https://ko-fi.com/s/cdd60dc23c).
+
+[![KIROTUX 040 : KiroTux Ohmychadwm tour: 230 looks, three screens and app placement in one app](https://i.ytimg.com/vi/SqJ6q8agzf4/hqdefault.jpg)](https://youtu.be/SqJ6q8agzf4)
+
+https://youtu.be/SqJ6q8agzf4
 
 ## KIROTUX 039 : KiroTux Ohmychadwm: Kiro's own tiling desktop with 230 looks, each one click away
 
@@ -81,16 +121,46 @@ community themes as pictures, and Look from a picture, which finds a matching lo
 
 https://youtu.be/qbnu8s-RGqo
 
-## KIROTUX 034 : KiroTux i3: the tiling desktop with 230 looks, each one click away
+## KIROTUX 037 : KiroTux i3 on one screen: 10 workspaces, 230 looks and your own app placement
+
+KiroTux i3 on a single screen: ten workspaces on Super+1 to Super+0, a keyboard layout in one click, 230 looks,
+and your own app placement in the premium app. 8:41.
+[Edition page](Edition-i3), [get it on Ko-fi](https://ko-fi.com/s/68b8a55411).
+
+[![KIROTUX 037 : KiroTux i3 on one screen: 10 workspaces, 230 looks and your own app placement](https://i.ytimg.com/vi/ccB1doMbPcw/hqdefault.jpg)](https://youtu.be/ccB1doMbPcw)
+
+https://youtu.be/ccB1doMbPcw
+
+## KIROTUX 036 : KiroTux Bspwm on three screens: 230 looks, drag-and-drop displays and a dock
+
+KiroTux Bspwm on real metal with three screens: Polybar at the top, Kiro's keys ready, displays dragged into place,
+230 looks in one click and a dock. 10:57.
+[Edition page](Edition-Bspwm), [get it on Ko-fi](https://ko-fi.com/s/495fed0637).
+
+[![KIROTUX 036 : KiroTux Bspwm on three screens: 230 looks, drag-and-drop displays and a dock](https://i.ytimg.com/vi/9foez0xDYOQ/hqdefault.jpg)](https://youtu.be/9foez0xDYOQ)
+
+https://youtu.be/9foez0xDYOQ
+
+## KIROTUX 035 : KiroTux i3: the tiling desktop with 230 looks, each one click away
 
 The twelfth edition and the fourth X11 tiling one, another Christmas present: i3 set up the Kiro way, with Kiro
 TWM Tweak Tool Premium and its 230 looks in one click. Splits, tabs and stacks, a bar at the bottom, i3's 21 colour
 themes as pictures, and an installer that speaks your language. See [Edition: i3](Edition-i3) and
 [get it on Ko-fi](https://ko-fi.com/s/68b8a55411).
 
-[![KIROTUX 034 : KiroTux i3: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/AWYml3wWs94/hqdefault.jpg)](https://youtu.be/AWYml3wWs94)
+[![KIROTUX 035 : KiroTux i3: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/AWYml3wWs94/hqdefault.jpg)](https://youtu.be/AWYml3wWs94)
 
 https://youtu.be/AWYml3wWs94
+
+## KIROTUX 034 : KiroTux Qtile on real metal: NVIDIA, three screens, 230 looks and a dock
+
+KiroTux Qtile on real metal: an NVIDIA GeForce RTX 2060 with the latest drivers, three screens, 230 looks in one
+click and a dock. 8:12.
+[Edition page](Edition-Qtile), [get it on Ko-fi](https://ko-fi.com/s/be5994c992).
+
+[![KIROTUX 034 : KiroTux Qtile on real metal: NVIDIA, three screens, 230 looks and a dock](https://i.ytimg.com/vi/Li-SCMJPb6Y/hqdefault.jpg)](https://youtu.be/Li-SCMJPb6Y)
+
+https://youtu.be/Li-SCMJPb6Y
 
 ## KIROTUX 033 : KiroTux Qtile: the tiling desktop with 230 looks, each one click away
 
@@ -114,16 +184,46 @@ and the installer hibernates from a swap file on UEFI and BIOS. See [Edition: Bs
 
 https://youtu.be/5FintfQCnHs
 
-## KIROTUX 029: KIRO 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away (1:42)
+## KIROTUX 031 : KiroTux awesome on three screens: drag your displays, swap looks, place every app
+
+No virtual machine: KiroTux Awesome on a real computer with three screens. Drag your displays into place, swap
+looks in one click and place every app where you want it. 21:23.
+[Edition page](Edition-Awesome), [get it on Ko-fi](https://ko-fi.com/s/55d455f9ea).
+
+[![KIROTUX 031 : KiroTux awesome on three screens: drag your displays, swap looks, place every app](https://i.ytimg.com/vi/mDgJI847DJk/hqdefault.jpg)](https://youtu.be/mDgJI847DJk)
+
+https://youtu.be/mDgJI847DJk
+
+## KIROTUX 030 : Install KiroTux awesome: encrypted Limine install and a tour of 230 looks
+
+A full encrypted install of KiroTux Awesome with Limine, the Calamares Extras page where you choose what stays off
+your system, and a tour of the 230 looks. 26:34.
+[Edition page](Edition-Awesome), [get it on Ko-fi](https://ko-fi.com/s/55d455f9ea).
+
+[![KIROTUX 030 : Install KiroTux awesome: encrypted Limine install and a tour of 230 looks](https://i.ytimg.com/vi/dooNIRHfFJ4/hqdefault.jpg)](https://youtu.be/dooNIRHfFJ4)
+
+https://youtu.be/dooNIRHfFJ4
+
+## KIROTUX 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away (1:42)
 
 The ninth edition and the first tiling one, another Christmas present: awesome set up the Kiro way, with Kiro TWM
 Tweak Tool Premium and its 230 looks, each colouring the whole desktop in one click. The installer hibernates from a
 swap file on UEFI and BIOS and speaks your language. See [Edition: awesome](Edition-Awesome) and
 [get it on Ko-fi](https://ko-fi.com/s/55d455f9ea).
 
-[![KIROTUX 029: KIRO 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/5nJesHx9jRE/hqdefault.jpg)](https://www.youtube.com/watch?v=5nJesHx9jRE)
+[![KIROTUX 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away](https://i.ytimg.com/vi/5nJesHx9jRE/hqdefault.jpg)](https://www.youtube.com/watch?v=5nJesHx9jRE)
 
 https://www.youtube.com/watch?v=5nJesHx9jRE
+
+## KIROTUX 028 : Install KiroTux XFCE: Calamares Extras page, seasonal looks and the premium app
+
+Install KiroTux XFCE step by step: the boot menu, the Calamares Extras page where you untick what you don't need,
+the seasonal looks and a tour of the premium settings app. 19:17.
+[Edition page](Edition-XFCE), [get it on Ko-fi](https://ko-fi.com/s/fa65c1dbc5).
+
+[![KIROTUX 028 : Install KiroTux XFCE: Calamares Extras page, seasonal looks and the premium app](https://i.ytimg.com/vi/k6kQwT1IFLA/hqdefault.jpg)](https://youtu.be/k6kQwT1IFLA)
+
+https://youtu.be/k6kQwT1IFLA
 
 ## KIROTUX 027: KiroTux XFCE released: new ISO, Limine, make Kiro lean in Calamares, 230 themes (1:34)
 
