@@ -30,6 +30,7 @@
 - [Ohmychadwm](Edition-Ohmychadwm) · [keys](Keybindings-Ohmychadwm)
 - [Qtile](Edition-Qtile) · [keys](Keybindings-Qtile)
 - [XFCE](Edition-XFCE) · [keys](Keybindings-XFCE)
+- [Xmonad](Edition-Xmonad) · [keys](Keybindings-Xmonad)
 
 **Help and news**
 - [FAQ](FAQ)
@@ -58,6 +59,7 @@
 - [Ohmychadwm on GitHub](https://github.com/kirodubes/ohmychadwm)
 - [Qtile docs](https://docs.qtile.org) · [Arch Wiki](https://wiki.archlinux.org/title/Qtile)
 - [XFCE docs](https://docs.xfce.org/) · [Arch Wiki](https://wiki.archlinux.org/title/Xfce)
+- [Xmonad website](https://xmonad.org) · [Arch Wiki](https://wiki.archlinux.org/title/Xmonad)
 
 </details>
 

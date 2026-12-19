@@ -4,7 +4,7 @@ Screenshots of KiroTux, taken on real hardware. Jump to an edition:
 
 **Wayland:** [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Wayfire](#wayfire)
 
-**X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce)
+**X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce) · [Xmonad](#xmonad)
 
 ## Hyprland Caelestia
 
@@ -337,3 +337,22 @@ XFCE with KiroTux XFCE Premium: 230 themes, each a whole look in one click, on K
 | Seasons: the Christmas looks | Seasons: 180 looks for nine occasions, here winter |
 | ![The Mouse and touchpad page](images/gallery/87-xfce-mouse-touchpad.jpg) | ![The Keyboard page](images/gallery/88-xfce-keyboard.jpg) |
 | Mouse & touchpad: pointer speed, natural scrolling and left-handed | Keyboard: your layout and a second one |
+
+## Xmonad
+
+Xmonad with Kiro TWM Tweak Tool Premium: the tiling window manager that arranges your windows for you, with four
+layouts (tall, wide, grid and full), nine workspaces, a bar on every screen, and 230 looks that colour the bar in one
+click. See [Edition: Xmonad](Edition-Xmonad).
+
+| | |
+|---|---|
+| ![Firefox on xmonad.org as the master on the left, Thunar and a three-month calendar stacked on the right](images/gallery/163-xmonad-dark-tall-christmas-firefox-thunar-calendar.jpg) | ![Thunar as the master on top, the calculator and a terminal with the layout keys below, and a dock at the bottom](images/gallery/164-xmonad-dark-wide-dock-thunar-calculator-keys.jpg) |
+| Tall: the master on the left, the other windows stacked on the right, in a Christmas look | Wide: the master on top; this look brings a dock |
+| ![Sublime Text on the keys in xmonad.hs filling the screen, a small calendar floating on top](images/gallery/165-xmonad-dark-full-sublime-config-calendar.jpg) | ![Thunar on the xmonad config folder above Meld on the left, the pacman log viewer on the right](images/gallery/166-xmonad-dark-two-masters-thunar-meld-logviewer.jpg) |
+| Full: one window fills the screen below the bar, a small calendar floats on top | Two masters (Super + I): Thunar over Meld, the pacman log viewer on the right |
+| ![Premium's Theme page for Xmonad floating over Firefox on the xmonad GitHub page and Thunar](images/gallery/167-xmonad-dark-premium-theme-github-thunar.jpg) | ![Thunar, the calculator, VLC and a terminal with the Kiro settings in four equal cells](images/gallery/168-xmonad-light-grid-thunar-calculator-vlc-terminal.jpg) |
+| Theme: the gap between windows and the border width; Xmonad restarts in place and your windows stay | Grid: four windows in four equal cells |
+| ![The key sheet in a narrow master on the left, Firefox on the Xmonad configuration tutorial and Thunar on the right](images/gallery/169-xmonad-light-narrow-master-keybindings-tutorial-thunar.jpg) | ![Thunar and Sublime Text on the Kiro settings side by side on top, a calendar, the calculator and VLC below](images/gallery/170-xmonad-light-wide-two-masters-thunar-settings-vlc.jpg) |
+| A narrow master (Super + H and Super + L set its width): the key sheet, Xmonad's tutorial and Thunar | Wide with two masters on top, a calendar, the calculator and VLC below |
+| ![The calculator and a calendar floating over Thunar and Meld](images/gallery/171-xmonad-light-floating-christmas-calculator-calendar.jpg) | ![Thunar as the master on the left, VLC, the pacman log viewer and a terminal with the Kiro settings on the right](images/gallery/172-xmonad-light-tall-thunar-vlc-logviewer-settings.jpg) |
+| Super + middle click lets a window float: the calculator and a calendar over Thunar and Meld, in a Christmas look | Tall with Thunar as the master, VLC, the pacman log viewer and a terminal stacked on the right |

@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk and Herbstluftwm) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -287,7 +287,7 @@ a Welcome page the first time. Its pages:
 
 - **Looks:** 50 ready-made looks for every day: the theme of your apps, window colours, icons, cursor, wallpaper,
   terminal colours and, if you like, a dock, in one click. On awesome a look colours both bars, the workspace numbers,
-  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders; on Leftwm the bars and the window borders; on Ohmychadwm the bar and the window borders; on Chadwm the bar and the window borders; on Dusk the bar and the window borders; on Herbstluftwm the bar. **Preview** shows it full-size first.
+  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders; on Leftwm the bars and the window borders; on Ohmychadwm the bar and the window borders; on Chadwm the bar and the window borders; on Dusk the bar and the window borders; on Herbstluftwm and Xmonad the bar. **Preview** shows it full-size first.
 - **Seasons:** 180 more looks for nine occasions through the year, 20 for each, with a reminder before a season ends.
 - **Your own looks:** save, name, export and import them, mix the colours of one look with the wallpaper of another,
   and **Back to my previous look**. **Look from a picture** finds a matching look for any picture; **Day and night**
@@ -431,3 +431,22 @@ numbers, Roman numerals, letters, shapes, icons, words or Japanese numerals:
 | ![Workspace labels — Herbstluftwm](images/premium/2026-12/herbstluftwm/workspace-labels.jpg) | ![Border colours — Herbstluftwm](images/premium/2026-12/herbstluftwm/border-colours.jpg) |
 
 More Herbstluftwm screenshots are in the [Gallery](Gallery#herbstluftwm).
+
+### On Xmonad
+
+On KiroTux Xmonad, Ctrl + Alt + H opens Kiro TWM Tweak Tool Premium with the Xmonad pages. A look colours the bar at
+once, and the looks with a dock bring it along. The Theme page sets the gap between windows and the border width; the
+Border colours page sets the border colour of the focused window and of the others. The Windows page decides whether
+the focus follows the mouse, and whether a workspace with one window shows no gaps or border. The Workspace labels
+page names your workspaces in the bar in eight styles: dots, numbers, Roman numerals, letters, shapes, icons, words or
+Japanese numerals. Xmonad restarts in place to show a change, and your windows stay:
+
+| Desktop looks | Theme |
+|---|---|
+| ![Desktop looks — Xmonad](images/premium/2026-12/xmonad/themes.jpg) | ![Theme — Xmonad](images/premium/2026-12/xmonad/theme.jpg) |
+
+| Workspace labels | Border colours |
+|---|---|
+| ![Workspace labels — Xmonad](images/premium/2026-12/xmonad/workspace-labels.jpg) | ![Border colours — Xmonad](images/premium/2026-12/xmonad/border-colours.jpg) |
+
+More Xmonad screenshots are in the [Gallery](Gallery#xmonad).

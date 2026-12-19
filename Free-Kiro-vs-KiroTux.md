@@ -156,6 +156,21 @@ Herbstluftwm setup on one ISO, with more:
 | Limine boot loader as an installer choice | no | yes |
 | KiroTux login screen | no | yes |
 
+## Kiro's Xmonad vs KiroTux Xmonad
+
+Kiro offers Xmonad as one of its tiling window managers (`kiro-xmonad`). KiroTux Xmonad is the same Xmonad setup on
+one ISO, with more:
+
+| | Kiro + kiro-xmonad | KiroTux Xmonad |
+|---|---|---|
+| Xmonad with Kiro's keys, its bar and four layouts (tall, wide, grid, full) | yes | yes |
+| Your config recompiled by itself after an Xmonad or Haskell update | yes | yes |
+| Kiro TWM Tweak Tool (resolution, wallpaper, gaps, borders) | yes | yes |
+| Premium settings app with 230 looks (Ctrl + Alt + H) | no | yes |
+| Installer Extras page: untick the apps you don't want | no | yes |
+| Limine boot loader as an installer choice | no | yes |
+| KiroTux login screen | no | yes |
+
 ## Why ask a donation for an ISO of free software?
 
 The code is free software and stays that way. Your donation supports the work of putting it together, testing it,

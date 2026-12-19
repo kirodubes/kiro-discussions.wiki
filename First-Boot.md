@@ -1,6 +1,6 @@
 # First Boot
 
-Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk or Herbstluftwm.
+Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm or Xmonad.
 
 ## The first five keys to know
 
@@ -24,6 +24,7 @@ On KiroTux Ohmychadwm, Super + D opens rofi and there is no control center key; 
 On KiroTux Chadwm, Super + D opens rofi and there is no control center key; see [Keybindings: Chadwm](Keybindings-Chadwm).
 On KiroTux Dusk, Super + D opens rofi and there is no control center key; see [Keybindings: Dusk](Keybindings-Dusk).
 On KiroTux Herbstluftwm, Super + D opens rofi and there is no control center key; see [Keybindings: Herbstluftwm](Keybindings-Herbstluftwm).
+On KiroTux Xmonad, Super + D opens rofi and there is no control center key; see [Keybindings: Xmonad](Keybindings-Xmonad).
 
 ## Things to do first
 
