@@ -2,7 +2,19 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 6:04:07.
+Newest first. Total running time: 6:13:20.
+
+## KIROTUX 047 : KiroTux Dusk on three screens: workspaces per screen and 230 looks
+
+A tour of KiroTux Dusk on three real screens and its premium settings app. Dusk spreads its workspaces in its own
+order (the middle screen gets 1, 4 and 7); the new section on the Workspace labels page lets you choose a screen for
+every workspace, so 1-2-3 sit on the left, 4-5-6 in the middle and 7-8-9 on the right. Also: workspace labels,
+looks you save as your own, border colours and fonts. 9:13. [Edition page](Edition-Dusk),
+[get it on Ko-fi](https://ko-fi.com/s/37b52d39f1).
+
+[![KIROTUX 047 : KiroTux Dusk on three screens: workspaces per screen and 230 looks](https://i.ytimg.com/vi/7FMUVV0QuHs/hqdefault.jpg)](https://youtu.be/7FMUVV0QuHs)
+
+https://youtu.be/7FMUVV0QuHs
 
 ## KIROTUX 046 : KiroTux Dusk: the dwm fork you set up in one text file, with 230 looks one click away
 

@@ -16,6 +16,8 @@ More screenshots in the [Gallery](Gallery#dusk).
 
 **Watch:** [the KiroTux Dusk launch video](https://youtu.be/1P2hU3EEXL8)
 
+**Watch:** [KiroTux Dusk on three screens: workspaces per screen and 230 looks](https://youtu.be/7FMUVV0QuHs) (9:13)
+
 ## What's on the desktop
 
 - **Dusk** with a **bar** at the top of every screen: the workspaces, the layout you are in and the window title; the
