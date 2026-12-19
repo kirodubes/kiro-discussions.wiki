@@ -24,7 +24,7 @@ Jump to the videos of an edition:
 - **Ohmychadwm:** [039](#kirotux-039--kirotux-ohmychadwm-kiros-own-tiling-desktop-with-230-looks-each-one-click-away) · [040](#kirotux-040--kirotux-ohmychadwm-tour-230-looks-three-screens-and-app-placement-in-one-app)
 - **Qtile:** [033](#kirotux-033--kirotux-qtile-the-tiling-desktop-with-230-looks-each-one-click-away) · [034](#kirotux-034--kirotux-qtile-on-real-metal-nvidia-three-screens-230-looks-and-a-dock) · [043](#kirotux-043--qtile-workspace-labels-numbers-roman-numerals-icons-or-japanese-in-one-click)
 - **XFCE:** [027](#kirotux-027-kirotux-xfce-released-new-iso-limine-make-kiro-lean-in-calamares-230-themes-134) · [028](#kirotux-028--install-kirotux-xfce-calamares-extras-page-seasonal-looks-and-the-premium-app)
-- **Xmonad:** [049](#kirotux-049--kirotux-xmonad-tiling-that-arranges-your-windows-with-230-looks-one-click-away)
+- **Xmonad:** [050](#kirotux-050--kirotux-xmonad-tiling-that-arranges-your-windows-with-230-looks-one-click-away)
 
 - **More than one edition:** [012](#kirotux-012-kirotux-drive-your-kirotux-isos-and-premium-apps-right-in-your-home-folder-1222) · [018](#kirotux-018-teaser-kirotux-hyprland-premium-one-page-welcome-12-themes-island-and-dock-605) · [026](#kirotux-026-new-kirotux-isos-welcome-screen-fixes-your-virtual-machine-resolution-in-one-click-1116)
 
