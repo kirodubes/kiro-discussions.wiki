@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware: Hyprland DMS first, then [Niri DMS](#niri-dms),
 [Hyprland Noctalia](#hyprland-noctalia), [Niri Noctalia](#niri-noctalia), [Wayfire](#wayfire),
-[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3), [Leftwm](#leftwm), [Ohmychadwm](#ohmychadwm), [Chadwm](#chadwm) and [Dusk](#dusk).
+[Hyprland Impasto](#hyprland-impasto), [Hyprland Caelestia](#hyprland-caelestia), [XFCE](#xfce), [awesome](#awesome), [Bspwm](#bspwm), [Qtile](#qtile), [i3](#i3), [Leftwm](#leftwm), [Ohmychadwm](#ohmychadwm), [Chadwm](#chadwm), [Dusk](#dusk) and [Herbstluftwm](#herbstluftwm).
 
 ## DMS colors follow your wallpaper
 
@@ -318,3 +318,20 @@ over your screens, three scratchpads, and 230 looks that colour the bar and the 
 | A centred main window, laid out top to bottom: the Dusk wiki, Thunar and a calendar | Theme: seven colour themes for Dusk, the gap and the border width |
 | ![The key sheet on the workspace keys, the pacman log viewer and Thunar](images/gallery/153-dusk-light-keybindings-logviewer-thunar.jpg) | ![A calendar, a terminal, Meld and Thunar over a painting of the sea](images/gallery/154-dusk-light-meld-thunar-calendar.jpg) |
 | Super + Ctrl + S: every key, here the workspace keys | Meld, Thunar, a calendar and a terminal |
+
+## Herbstluftwm
+
+Herbstluftwm with Kiro TWM Tweak Tool Premium: you cut the screen into frames yourself, each with its own layout
+(vertical, horizontal, max or grid), nine tags, a bar on every screen, and 230 looks that colour the bar in one click.
+See [Edition: Herbstluftwm](Edition-Herbstluftwm).
+
+| | |
+|---|---|
+| ![Thunar, a three-month calendar, the calculator and the sound mixer two by two over a painting of a big moon](images/gallery/155-herbstluftwm-dark-grid-thunar-calendar-calculator-mixer.jpg) | ![An empty frame on the left over a golden painting of trees, Thunar above a terminal on the right and a dock at the bottom](images/gallery/156-herbstluftwm-dark-empty-frame-dock-thunar-layout.jpg) |
+| One frame in the grid layout: four windows, two by two | An empty frame draws no border, so the painting stays in view; this Christmas look brings a dock |
+| ![Firefox on the herbstluftwm tutorial on the left, a terminal and Thunar on the herbstluftwm config folder on the right](images/gallery/157-herbstluftwm-dark-max-tutorial-thunar-config.jpg) | ![Sublime Text on the frame keys of the autostart, Thunar on the config folder and a floating terminal with the border theme](images/gallery/158-herbstluftwm-dark-sublime-autostart-theme-attributes.jpg) |
+| A max frame with the herbstluftwm tutorial, next to a terminal and Thunar on the config folder | Every key and setting in one script, the `autostart`: here the frame keys |
+| ![A calendar, Firefox on the herbstluftwm manual and Thunar in three columns](images/gallery/159-herbstluftwm-light-three-columns-calendar-manual-thunar.jpg) | ![Premium's Theme page for Herbstluftwm next to VLC above a calendar](images/gallery/160-herbstluftwm-light-premium-theme-vlc-calendar.jpg) |
+| Three columns: a calendar, the herbstluftwm manual and Thunar | Theme: the gap between windows and the border width |
+| ![Thunar and the pacman log viewer next to the key sheet showing the frame keys](images/gallery/161-herbstluftwm-light-keybindings-frames-logviewer-thunar.jpg) | ![Thunar, the calculator and a calendar floating over a painting of a pink mountain by the sea](images/gallery/162-herbstluftwm-light-floating-tag-thunar-calculator.jpg) |
+| Super + Ctrl + S: every key, here the frame keys | Super + S: the whole tag floats, windows wherever you put them |

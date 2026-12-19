@@ -3,20 +3,20 @@
 | | Minimum |
 |---|---|
 | CPU | 64-bit (x86_64) |
-| Firmware | UEFI (KiroTux XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm and Dusk: UEFI or BIOS) |
+| Firmware | UEFI (KiroTux XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk and Herbstluftwm: UEFI or BIOS) |
 | Memory | 2 GB RAM (more is better for a Wayland desktop) |
 | Disk | 25 GB free |
-| USB stick | big enough for an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Chadwm and KiroTux Dusk, 5.4 GB for KiroTux Leftwm, 5.3 GB for KiroTux Ohmychadwm, 6.6 GB for KiroTux XFCE) |
+| USB stick | big enough for an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Chadwm, KiroTux Dusk and KiroTux Herbstluftwm, 5.4 GB for KiroTux Leftwm, 5.3 GB for KiroTux Ohmychadwm, 6.6 GB for KiroTux XFCE) |
 | Internet | recommended during installation, not required |
 
 The installer checks memory and disk space before it lets you continue.
 
 ## Graphics
 
-The Wayland editions depend on the graphics driver more than an X11 desktop does; KiroTux XFCE, KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Leftwm, KiroTux Ohmychadwm, KiroTux Chadwm and KiroTux Dusk run on X11.
+The Wayland editions depend on the graphics driver more than an X11 desktop does; KiroTux XFCE, KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Leftwm, KiroTux Ohmychadwm, KiroTux Chadwm, KiroTux Dusk and KiroTux Herbstluftwm run on X11.
 Pick the right driver in the boot menu: see the NVIDIA question in the [FAQ](FAQ).
 
-Every release is tested before it ships: v26.12.19 (Dusk) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.18 (Chadwm) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.18 (Ohmychadwm) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.18 (Leftwm) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.17 (i3) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.17 (Qtile) on two desktops (Intel, and NVIDIA
+Every release is tested before it ships: v26.12.19 (Herbstluftwm) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.19 (Dusk) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.18 (Chadwm) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.18 (Ohmychadwm) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.18 (Leftwm) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.17 (i3) on two desktops (Intel, and NVIDIA with three screens) and UEFI and BIOS virtual machines, v26.12.17 (Qtile) on two desktops (Intel, and NVIDIA
 with three screens) and UEFI and BIOS virtual machines, v26.12.17 (Bspwm) on two desktops (Intel, and NVIDIA
 with three screens) and UEFI and BIOS virtual machines, v26.12.16 (awesome) on two desktops (Intel, and NVIDIA
 with three screens), three laptops (Intel + AMD, NVIDIA with PRIME, and an old BIOS laptop with an NVIDIA Fermi card

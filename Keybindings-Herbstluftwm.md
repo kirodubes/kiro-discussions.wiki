@@ -1,0 +1,145 @@
+# Keybindings: Herbstluftwm
+
+These are the default keybindings of KiroTux Herbstluftwm. Super is the Windows key. For the other editions, see
+[Keybindings: Hyprland DMS](Keybindings), [Keybindings: Awesome](Keybindings-Awesome),
+[Keybindings: Bspwm](Keybindings-Bspwm), [Keybindings: Qtile](Keybindings-Qtile), [Keybindings: i3](Keybindings-i3),
+[Keybindings: Leftwm](Keybindings-Leftwm), [Keybindings: Ohmychadwm](Keybindings-Ohmychadwm),
+[Keybindings: Chadwm](Keybindings-Chadwm), [Keybindings: Dusk](Keybindings-Dusk) and the other Keybindings pages in
+the sidebar.
+On the desktop, press **Super + Ctrl + S** to show this list, with a search box.
+The Keys page of the [Premium Settings App](Premium-Settings-App#on-herbstluftwm) lists every key, with a search box.
+**Ctrl + Alt + H** opens Kiro TWM Tweak Tool Premium: the list below names kiro-twm-tweak-tool, which hands over to
+it.
+
+Every key lives in one script, `~/.config/herbstluftwm/autostart`, together with all of Herbstluftwm's other
+settings; it runs at login. Change a line, then press **Super + Shift + R**: Herbstluftwm reloads it and your windows
+stay.
+
+Herbstluftwm works with **frames** you cut yourself: **Super + O** splits a frame to the right, **Super + A** splits
+it below, **Super + W** merges it again, and **Super + P** steps through the frame's layouts (vertical, horizontal,
+max, grid). **Super + Q** closes a window, and the frame it leaves empty goes too. **Super + S** makes the whole tag
+float. The tag keys use the number row, so they work the same on Belgian AZERTY keyboards.
+
+Some keys start apps that are not on the KiroTux Herbstluftwm ISO (VS Code, Vivaldi, Inkscape, GIMP, VirtualBox,
+virt-manager, Spotify and Brave).
+Install the app and its key works. All the screenshot keys (Print, Ctrl + Print, Ctrl + Shift + Print,
+Ctrl + Super + Print, Super + U and Super + Ctrl + U) have their apps on the ISO.
+
+```
+── 1. Applications & Launchers ───────────────────────────────────────────────
+  super + Return          alacritty (terminal)
+  super + t               alacritty (terminal)
+  super + KP_Enter        alacritty (terminal, numpad)
+  ctrl + alt + Return     alacritty (terminal)
+  ctrl + alt + t          alacritty (terminal)
+  super + shift + Return  thunar (file manager)
+  super + space           rofi drun (app launcher)
+  super + r               rofi drun (app launcher)
+  super + d               rofi drun (app launcher)
+  super + shift + d       rofi drun (app launcher)
+  alt + F2                xfce4-appfinder (app finder)
+  super + F11             rofi drun (app launcher)
+  super + F12             rofi drun (app launcher)
+  super + e               code (editor)
+  super + v               pavucontrol (audio mixer)
+  super + F1              vivaldi-stable (browser)
+  super + F2              code (editor)
+  super + F3              inkscape
+  super + F4              gimp
+  super + F5              meld
+  super + F6              vlc
+  super + F7              virtualbox
+  super + F8              thunar (file manager)
+  super + F9              virt-manager
+  super + F10             spotify
+  ctrl + alt + f          firefox (browser)
+  ctrl + alt + b          brave (browser)
+  ctrl + alt + e          archlinux-tweak-tool
+  ctrl + alt + p          pamac-manager
+  ctrl + alt + h          kiro-twm-tweak-tool (resolution, wallpaper, theme, gaps)
+
+── 2. Window Management ───────────────────────────────────────────────────────
+  super + q               close focused window (its frame goes too when empty)
+  super + shift + q       close focused window (its frame goes too when empty)
+  super + shift + c       close focused window (its frame goes too when empty)
+  super + f               toggle fullscreen
+  super + shift + f       toggle floating (focused window)
+  super + s               toggle floating mode (whole tag)
+  super + y               toggle pseudotile
+  super + c               cycle windows within the frame
+  super + i               jump to urgent window
+  super + shift + Escape  xkill (force-kill a window)
+  ctrl + shift + Escape   xfce4-taskmanager (task manager)
+  super + Mouse1 (drag)   move window
+  super + Mouse2          zoom (swap with the largest frame)
+  super + Mouse3 (drag)   resize window
+
+── 3. Workspaces / Tags ───────────────────────────────────────────────────────
+  super + 1..9            switch to tag 1–9
+  super + shift + 1..9    send window to tag 1–9
+  super + Tab             toggle previous tag
+  super + grave           cycle to next used tag
+  super + shift + grave   cycle to previous used tag
+
+── 4. Layout & Tiling (frames) ────────────────────────────────────────────────
+  super + h / Left        focus frame left
+  super + j / Down        focus frame down
+  super + k / Up          focus frame up
+  super + l / Right       focus frame right
+  super + shift + h/j/k/l  move window left/down/up/right
+  super + shift + arrows   move window left/down/up/right
+  super + ctrl + h/j/k/l   resize frame
+  super + o               split frame to the right
+  super + a               split frame below (empty frame shows no border)
+  super + ctrl + space    explode frame into subframes
+  super + w               merge frame into its parent
+  super + m               cycle frame layout
+  super + p               cycle layouts (vertical / horizontal / max / grid)
+
+── 5. Multi-monitor ───────────────────────────────────────────────────────────
+  super + comma           focus previous monitor
+  super + period          focus next monitor
+  super + BackSpace       focus next monitor
+
+── 6. Multimedia & Hardware ───────────────────────────────────────────────────
+  XF86AudioRaiseVolume    raise volume (pamixer)
+  XF86AudioLowerVolume    lower volume (pamixer)
+  XF86AudioMute           toggle mute (pamixer)
+  XF86AudioMicMute        toggle microphone mute (pamixer)
+  XF86AudioPlay           play / pause (playerctl)
+  XF86AudioNext           next track (playerctl)
+  XF86AudioPrev           previous track (playerctl)
+  XF86AudioStop           stop (playerctl)
+  XF86MonBrightnessUp     increase screen brightness
+  XF86MonBrightnessDown   decrease screen brightness
+
+── 6b. Wallpaper (Variety) ────────────────────────────────────────────────────
+  alt + n                 variety: next wallpaper
+  alt + p                 variety: previous wallpaper
+  alt + f                 variety: favorite wallpaper
+  alt + t                 variety: trash wallpaper
+  alt + Right             variety: next wallpaper
+  alt + Left              variety: previous wallpaper
+  alt + Up                variety: toggle pause
+  alt + Down              variety: resume
+
+── 7. Screenshots ─────────────────────────────────────────────────────────────
+  super + u               region screenshot to clipboard (maim)
+  super + ctrl + u        fullscreen screenshot to clipboard (maim)
+  Print                   full screenshot to Pictures (maim)
+  ctrl + Print            xfce4-screenshooter (interactive)
+  ctrl + shift + Print    gnome-screenshot (interactive)
+  super + ctrl + Print    flameshot gui
+
+── 8. System & Session ────────────────────────────────────────────────────────
+  super + shift + r       reload herbstluftwm config
+  super + x               archlinux-logout
+  ctrl + alt + k          archlinux-logout
+  ctrl + alt + l          archlinux-logout --settings
+  ctrl + alt + r          archlinux-betterlockscreen (lock screen)
+  super + shift + x       kiro-powermenu
+  super + ctrl + s        kiro-keybindings (show this cheatsheet)
+  super + b               toggle status bar (polybar)
+  super + g               toggle compositor (fastcompmgr)
+  ctrl + alt + shift + Delete  quit herbstluftwm
+```

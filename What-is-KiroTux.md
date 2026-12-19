@@ -8,7 +8,7 @@ The difference is the ISO itself: an image put together and tested for one deskt
 - **A live session that boots straight into the desktop.** Try it on your hardware before you install anything.
 - **Its own installer.** Calamares (Qt6), with ext4 as the default file system and a choice of boot loader.
 - **One desktop, set up from the first boot.** The Wayland editions carry no X11 desktops; KiroTux XFCE, KiroTux
-  awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Leftwm, KiroTux Ohmychadwm, KiroTux Chadwm and KiroTux Dusk are X11 editions, and their installer lets you untick the apps you don't want.
+  awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Leftwm, KiroTux Ohmychadwm, KiroTux Chadwm, KiroTux Dusk and KiroTux Herbstluftwm are X11 editions, and their installer lets you untick the apps you don't want.
 - **Its own login screen and file-manager setup.**
 - **The premium settings app** for that desktop. See [Premium Settings App](Premium-Settings-App).
 - **Updates for donors** of the premium components.
@@ -33,12 +33,13 @@ The difference is the ISO itself: an image put together and tested for one deskt
 | KiroTux Ohmychadwm | Ohmychadwm (X11 tiling) |
 | KiroTux Chadwm | Chadwm (X11 tiling) |
 | KiroTux Dusk | Dusk (X11 tiling) |
+| KiroTux Herbstluftwm | Herbstluftwm (X11 tiling) |
 
-More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, Wayfire and XFCE each have their own, and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm and Dusk) all have a premium settings app, Kiro TWM Tweak Tool Premium.
+More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, Wayfire and XFCE each have their own, and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk and Herbstluftwm) all have a premium settings app, Kiro TWM Tweak Tool Premium.
 
 ## Requirements
 
-- 64-bit PC with UEFI (KiroTux XFCE, KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Leftwm, KiroTux Ohmychadwm, KiroTux Chadwm and KiroTux Dusk also start on BIOS computers)
-- A USB stick that can hold an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Chadwm and KiroTux Dusk, 5.4 GB for KiroTux Leftwm, 5.3 GB for KiroTux Ohmychadwm, 6.6 GB for KiroTux XFCE)
+- 64-bit PC with UEFI (KiroTux XFCE, KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Leftwm, KiroTux Ohmychadwm, KiroTux Chadwm, KiroTux Dusk and KiroTux Herbstluftwm also start on BIOS computers)
+- A USB stick that can hold an ISO of about 4.5 to 4.9 GB (5.1 GB for KiroTux awesome, KiroTux Bspwm, KiroTux Qtile, KiroTux i3, KiroTux Chadwm, KiroTux Dusk and KiroTux Herbstluftwm, 5.4 GB for KiroTux Leftwm, 5.3 GB for KiroTux Ohmychadwm, 6.6 GB for KiroTux XFCE)
 
 Full details on [Requirements](Requirements).

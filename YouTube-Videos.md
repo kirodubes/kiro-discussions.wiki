@@ -2,7 +2,19 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 6:13:20.
+Newest first. Total running time: 6:14:58.
+
+## KIROTUX 048 : KiroTux Herbstluftwm: cut your screen into frames, with 230 looks one click away
+
+The seventeenth edition and the ninth X11 tiling one, another Christmas present: a short showcase of KiroTux
+Herbstluftwm, the tiling window manager where you cut the screen into frames yourself, each with its own layout:
+vertical, horizontal, max or grid. Nine tags, a bar on every screen, every setting in one script, and 230 looks in
+one click that colour the bar, with a dock where the look has one. 1:38. [Edition page](Edition-Herbstluftwm),
+[get it on Ko-fi](https://ko-fi.com/s/81705bfaec).
+
+[![KIROTUX 048 : KiroTux Herbstluftwm: cut your screen into frames, with 230 looks one click away](https://i.ytimg.com/vi/JaewpGOlyNk/hqdefault.jpg)](https://youtu.be/JaewpGOlyNk)
+
+https://youtu.be/JaewpGOlyNk
 
 ## KIROTUX 047 : KiroTux Dusk on three screens: workspaces per screen and 230 looks
 
