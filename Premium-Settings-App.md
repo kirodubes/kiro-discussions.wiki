@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm and Chadwm) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm and Dusk) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -287,7 +287,7 @@ a Welcome page the first time. Its pages:
 
 - **Looks:** 50 ready-made looks for every day: the theme of your apps, window colours, icons, cursor, wallpaper,
   terminal colours and, if you like, a dock, in one click. On awesome a look colours both bars, the workspace numbers,
-  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders; on Leftwm the bars and the window borders; on Ohmychadwm the bar and the window borders; on Chadwm the bar and the window borders. **Preview** shows it full-size first.
+  the window list, the menus and the window borders; on Bspwm, Qtile and i3 the bar and the window borders; on Leftwm the bars and the window borders; on Ohmychadwm the bar and the window borders; on Chadwm the bar and the window borders; on Dusk the bar and the window borders. **Preview** shows it full-size first.
 - **Seasons:** 180 more looks for nine occasions through the year, 20 for each, with a reminder before a season ends.
 - **Your own looks:** save, name, export and import them, mix the colours of one look with the wallpaper of another,
   and **Back to my previous look**. **Look from a picture** finds a matching look for any picture; **Day and night**
@@ -394,3 +394,22 @@ window and of the others. The dock gets in the way on Chadwm, so the Dock page s
 | ![Border colours — Chadwm](images/premium/2026-12/chadwm/border-colours.jpg) | ![Seasons — Chadwm](images/premium/2026-12/chadwm/seasons.jpg) |
 
 More Chadwm screenshots are in the [Gallery](Gallery#chadwm).
+
+### On Dusk
+
+On KiroTux Dusk, Ctrl + Alt + H opens Kiro TWM Tweak Tool Premium with the Dusk pages. A look colours the bar and
+the window borders at once, and the looks with a dock bring it along. The Theme page holds seven colour themes for
+Dusk (Kiro, Catppuccin, Dracula, Gruvbox, Nord, One Dark and Tokyo Night) and sets the gap between windows and the
+border width; Dusk restarts in place and your windows stay. The Workspace labels page names your workspaces in the
+bar in eight styles and, with more than one screen, pins each workspace to a screen. The Dock page puts a dock on
+the screen edge you pick:
+
+| Desktop looks | Theme |
+|---|---|
+| ![Desktop looks — Dusk](images/premium/2026-12/dusk/themes.jpg) | ![Theme — Dusk](images/premium/2026-12/dusk/theme.jpg) |
+
+| Workspace labels | Dock |
+|---|---|
+| ![Workspace labels — Dusk](images/premium/2026-12/dusk/workspace-labels.jpg) | ![Dock — Dusk](images/premium/2026-12/dusk/dock.jpg) |
+
+More Dusk screenshots are in the [Gallery](Gallery#dusk).

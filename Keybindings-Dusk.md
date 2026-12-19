@@ -1,0 +1,148 @@
+# Keybindings: Dusk
+
+These are the default keybindings of KiroTux Dusk. Super is the Windows key. For the other editions, see
+[Keybindings: Hyprland DMS](Keybindings), [Keybindings: Awesome](Keybindings-Awesome),
+[Keybindings: Bspwm](Keybindings-Bspwm), [Keybindings: Qtile](Keybindings-Qtile), [Keybindings: i3](Keybindings-i3),
+[Keybindings: Leftwm](Keybindings-Leftwm), [Keybindings: Ohmychadwm](Keybindings-Ohmychadwm),
+[Keybindings: Chadwm](Keybindings-Chadwm) and the other Keybindings pages in the sidebar.
+On the desktop, press **Super + Ctrl + S** to show this list, with a search box.
+The Keys page of the [Premium Settings App](Premium-Settings-App#on-dusk) lists every key, with a search box.
+**Ctrl + Alt + H** opens Kiro TWM Tweak Tool Premium: the list below names kiro-twm-tweak-tool, which hands over to
+it.
+
+Every key lives in one text file, `~/.config/dusk/dusk.cfg`, together with all of Dusk's other settings. Change a
+line, then press **Super + Shift + R**: Dusk restarts in place and your windows stay. Nothing needs compiling.
+
+Dusk has **workspaces** instead of tags: nine of them, **Super + 1..9**, shared over your screens. **Super + W, E
+and R** bring a floating terminal (a scratchpad) over whatever you are doing and hide it again. Dusk has 17 layouts;
+there is no key to step through them: scroll on the layout symbol in the bar, and **Super + Space** goes back to the
+previous one. The workspace keys use the number row, so they work the same on AZERTY keyboards.
+
+Some keys start apps that are not on the KiroTux Dusk ISO (Vivaldi, VS Code, Inkscape, GIMP, VirtualBox,
+virt-manager, Spotify, Brave, Chromium, Opera and OBS).
+Install the app and its key works. All the screenshot keys (Print, Ctrl + Print, Ctrl + Shift + Print,
+Ctrl + Super + Print and Super + Shift + S) have their apps on the ISO.
+
+```
+── 1. Applications & Launchers ───────────────────────────────────────────────
+  super + Return          alacritty (terminal)
+  super + t               alacritty (terminal)
+  ctrl + alt + t          alacritty (terminal)
+  super + shift + Return  thunar (file manager)
+  super + d               rofi drun (app launcher)
+  super + F11 / F12       rofi drun (app launcher)
+  super + F1              vivaldi-stable (browser)
+  super + F2              code (editor)
+  super + F3              inkscape
+  super + F4              gimp
+  super + F5              meld
+  super + F6              vlc
+  super + F7              virtualbox
+  super + F8              thunar (file manager)
+  super + F9              virt-manager
+  super + F10             spotify
+  ctrl + alt + f          firefox (browser)
+  ctrl + alt + b          brave (browser)
+  ctrl + alt + c / g      chromium (browser)
+  ctrl + alt + v          vivaldi-stable (browser)
+  ctrl + alt + o          opera (browser)
+  ctrl + alt + d          obs
+  ctrl + alt + e          archlinux-tweak-tool
+  ctrl + alt + a / q      alacritty-tweak-tool
+  ctrl + alt + s          fish-tweak-tool
+  ctrl + alt + z / w      fastfetch-tweak-tool
+  ctrl + alt + h          kiro-twm-tweak-tool (resolution, wallpaper, theme, gaps)
+  ctrl + alt + i          kiro-iso-builder
+  ctrl + alt + p          pamac-manager
+  ctrl + alt + m          mintstick (iso writer)
+  ctrl + alt + u          pavucontrol
+  super + shift + Escape  xkill
+  alt + F2                xfce4-appfinder (collapsed)
+  ctrl + shift + Escape   xfce4-taskmanager
+
+── 2. Window Management ───────────────────────────────────────────────────────
+  super + q               close focused window
+  super + shift + q       close focused window
+  super + z               hide / show focused window
+  super + g               toggle floating
+  super + ctrl + g        center floating window (80% of screen)
+  super + f               toggle fullscreen
+  super + shift + f       toggle fake fullscreen
+  super + n               move window to / from master (zoom)
+  super + j / k           focus next / previous window in stack
+  super + Left/Right/Up/Down   focus window in that direction
+  super + ctrl + Left/Right/Up/Down   swap places with window in that direction
+  super + ctrl + j / k    move window down / up the stack
+  super + m               mark / unmark window (for group actions)
+  super + a               mark all windows
+  super + shift + a       unmark all windows
+  super + v / shift + v   group / ungroup floating windows
+  super + w / e / r       show / hide scratchpad terminal w, e or r (floating, over any workspace)
+  super + ctrl + w / e / r     make the focused window scratchpad w, e or r
+  super + ctrl + shift + w / e / r   turn scratchpad w, e or r back into a normal window
+  super + b               toggle the bar
+
+── 3. Workspaces / Tags / Groups ─────────────────────────────────────────────
+  super + 1..9            view workspace 1..9
+  super + shift + 1..9    move focused window to workspace 1..9
+  super + ctrl + 1..9     send focused window to workspace 1..9 (keep it here too)
+  super + alt + 1..9      enable workspace 1..9 alongside the current one
+  super + ctrl + shift + 1..9   move all windows to workspace 1..9
+  super + 0               view all occupied workspaces on this monitor
+  super + ctrl + 0        view all workspaces on this monitor
+  super + o               view the selected workspace
+  super + comma / period  view previous / next occupied workspace
+  super + Tab             view previous / next occupied workspace
+  super + backslash       pin / unpin the current workspace
+
+── 4. Layout & Tiling ─────────────────────────────────────────────────────────
+  super + space           toggle previous layout
+  super + i / u           increase / decrease windows in the master area
+  super + ctrl + i / u    increase / decrease windows in the primary stack
+  super + h / l           shrink / grow the master area (mfact)
+  super + shift + h / l   shrink / grow the focused window (cfact)
+  super + shift + o       reset window size factor
+  super + bracketleft/right   rotate layout split / arrangement
+  super + ctrl + m        mirror layout (flip master and stack)
+  super + ctrl + shift + m    flip layout horizontal / vertical
+
+── 5. Multi-monitor ───────────────────────────────────────────────────────────
+  super + shift + comma / period   focus previous / next monitor
+  super + alt + comma / period     send window to previous / next monitor
+  super + alt + shift + comma / period   send all windows to adjacent monitor
+
+── 6. Multimedia & Hardware ───────────────────────────────────────────────────
+  XF86AudioRaiseVolume    volume up 5% (up to 100%)
+  XF86AudioLowerVolume    volume down 5%
+  XF86AudioMute           mute / unmute speakers
+  XF86AudioMicMute        mute / unmute microphone
+  (wpctl, PipeWire; also the volctl tray applet. Brightness keys are not bound)
+
+── 6b. Wallpaper (Variety) ────────────────────────────────────────────────────
+  alt + n                 variety: next wallpaper
+  alt + p                 variety: previous wallpaper
+  alt + f                 variety: favorite wallpaper
+  alt + t                 variety: trash wallpaper
+  alt + Right             variety: next wallpaper
+  alt + Left              variety: previous wallpaper
+  alt + Up                variety: toggle pause
+  alt + Down              variety: resume
+
+── 7. Screenshots ─────────────────────────────────────────────────────────────
+  super + shift + s       flameshot (region screenshot GUI)
+  Print                   full screenshot to Pictures (scrot)
+  ctrl + Print            xfce4-screenshooter
+  ctrl + shift + Print    gnome-screenshot (interactive)
+  ctrl + super + Print    flameshot gui
+
+── 8. System & Session ────────────────────────────────────────────────────────
+  super + ctrl + s        show this keybindings cheatsheet (kiro-keybindings)
+  super + ctrl + l        lock the screen (betterlockscreen)
+  ctrl + alt + r          lock the screen (archlinux-betterlockscreen)
+  super + x               logout screen (archlinux-logout)
+  ctrl + alt + k          logout screen (archlinux-logout)
+  ctrl + alt + l          logout settings (archlinux-logout --settings)
+  super + shift + x       powermenu (kiro-powermenu)
+  super + shift + r       restart dusk
+  super + ctrl + alt + q  quit dusk (exit the session)
+```

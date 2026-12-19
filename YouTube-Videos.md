@@ -2,7 +2,18 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
-Newest first. Total running time: 6:02:36.
+Newest first. Total running time: 6:04:07.
+
+## KIROTUX 046 : KiroTux Dusk: the dwm fork you set up in one text file, with 230 looks one click away
+
+The sixteenth edition and the eighth X11 tiling one, another Christmas present: a short showcase of KiroTux Dusk,
+the dwm fork you set up in one text file. 17 layouts, nine workspaces shared over your screens, three scratchpad
+terminals, and 230 looks in one click that colour the bar and the window borders, with a dock where the look has one.
+1:31. [Edition page](Edition-Dusk), [get it on Ko-fi](https://ko-fi.com/s/37b52d39f1).
+
+[![KIROTUX 046 : KiroTux Dusk: the dwm fork you set up in one text file, with 230 looks one click away](https://i.ytimg.com/vi/1P2hU3EEXL8/hqdefault.jpg)](https://youtu.be/1P2hU3EEXL8)
+
+https://youtu.be/1P2hU3EEXL8
 
 ## KIROTUX 042 : KiroTux Chadwm: dwm with a modern bar and 230 looks, each one click away
 

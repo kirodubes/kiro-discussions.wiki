@@ -22,6 +22,7 @@ Each edition is its own donation:
 - **[Get KiroTux Leftwm on Ko-fi](https://ko-fi.com/s/a6422f8387)**: another Christmas present
 - **[Get KiroTux Ohmychadwm on Ko-fi](https://ko-fi.com/s/cdd60dc23c)**: another Christmas present
 - **[Get KiroTux Chadwm on Ko-fi](https://ko-fi.com/s/47cf8ce2e9)**: another Christmas present
+- **[Get KiroTux Dusk on Ko-fi](https://ko-fi.com/s/37b52d39f1)**: another Christmas present
 
 ## Verify the download
 

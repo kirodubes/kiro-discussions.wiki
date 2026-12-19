@@ -24,6 +24,7 @@
 - [Edition: Leftwm](Edition-Leftwm)
 - [Edition: Ohmychadwm](Edition-Ohmychadwm)
 - [Edition: Chadwm](Edition-Chadwm)
+- [Edition: Dusk](Edition-Dusk)
 - [Premium Settings App](Premium-Settings-App)
 - [Keybindings: Hyprland DMS](Keybindings)
 - [Keybindings: Niri DMS](Keybindings-Niri-DMS)
@@ -40,6 +41,7 @@
 - [Keybindings: Leftwm](Keybindings-Leftwm)
 - [Keybindings: Ohmychadwm](Keybindings-Ohmychadwm)
 - [Keybindings: Chadwm](Keybindings-Chadwm)
+- [Keybindings: Dusk](Keybindings-Dusk)
 - [Updating](Updating)
 
 **Help and news**
@@ -75,6 +77,7 @@
 - [chadwm on GitHub](https://github.com/siduck/chadwm)
 - [dwm website](https://dwm.suckless.org)
 - [Arch Wiki: dwm](https://wiki.archlinux.org/title/Dwm)
+- [Dusk on GitHub](https://github.com/bakkeby/dusk)
 
 **Kiro**
 - [Website](https://kiroproject.be)

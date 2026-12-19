@@ -128,6 +128,20 @@ one ISO, with more:
 | Limine boot loader as an installer choice | no | yes |
 | KiroTux login screen | no | yes |
 
+## Kiro's Dusk vs KiroTux Dusk
+
+Kiro offers Dusk as one of its tiling window managers (`kiro-dusk`). KiroTux Dusk is the same Dusk setup on
+one ISO, with more:
+
+| | Kiro + kiro-dusk | KiroTux Dusk |
+|---|---|---|
+| Dusk with Kiro's keys, its bar, 17 layouts and three scratchpads | yes | yes |
+| Kiro TWM Tweak Tool (resolution, wallpaper, gaps, borders) | yes | yes |
+| Premium settings app with 230 looks (Ctrl + Alt + H) | no | yes |
+| Installer Extras page: untick the apps you don't want | no | yes |
+| Limine boot loader as an installer choice | no | yes |
+| KiroTux login screen | no | yes |
+
 ## Why ask a donation for an ISO of free software?
 
 The code is free software and stays that way. Your donation supports the work of putting it together, testing it,
