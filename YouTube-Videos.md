@@ -30,7 +30,7 @@ Jump to the videos of an edition:
 
 Newest first. Total running time: 8:07:11.
 
-## KIROTUX 049 : KiroTux Xmonad: tiling that arranges your windows, with 230 looks one click away
+## KIROTUX 050 : KiroTux Xmonad: tiling that arranges your windows, with 230 looks one click away
 
 The eighteenth edition and the tenth X11 tiling one, another Christmas present: a short showcase of KiroTux Xmonad,
 the tiling window manager that arranges your windows for you. The master window takes the left side and the others
@@ -38,7 +38,7 @@ stack on the right; four layouts (tall, wide, grid and full), nine workspaces, a
 is recompiled by itself after an update, and 230 looks in one click that colour the bar, with a dock where the look
 has one. 1:34. [Edition page](Edition-Xmonad), [get it on Ko-fi](https://ko-fi.com/s/5ae9f3e0fb).
 
-[![KIROTUX 049 : KiroTux Xmonad: tiling that arranges your windows, with 230 looks one click away](https://i.ytimg.com/vi/gqQ8-VcGWsw/hqdefault.jpg)](https://youtu.be/gqQ8-VcGWsw)
+[![KIROTUX 050 : KiroTux Xmonad: tiling that arranges your windows, with 230 looks one click away](https://i.ytimg.com/vi/gqQ8-VcGWsw/hqdefault.jpg)](https://youtu.be/gqQ8-VcGWsw)
 
 https://youtu.be/gqQ8-VcGWsw
 
