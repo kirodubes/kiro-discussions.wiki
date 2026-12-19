@@ -2,6 +2,31 @@
 
 KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtube.com/@ErikDubois).
 
+Jump to the videos of an edition:
+
+**Wayland**
+- **Hyprland Caelestia:** [016](#kirotux-016-kirotux-hyprland-caelestia-install-and-first-look-at-the-new-quickshell-desktop-1156) · [017](#kirotux-017-kirotux-hyprland-caelestia-hands-on-dashboard-wallpapers-premium-app-on-two-screens-2144) · [022](#kirotux-022-kirotux-hyprland-caelestia-premium-app-tour-themes-and-kiro-atelier-wallpapers-1224)
+- **Hyprland DMS:** [001](#kirotux-001-meet-kirotux-434) · [002](#kirotux-002-how-to-install-kirotux-hyprland-dms-619) · [003](#kirotux-003-kirotux-hyprland-dms-first-look-621) · [004](#kirotux-004-hyprland-settings-app-tour-900) · [005](#kirotux-005-rice-hyprland-with-dankmaterialshell-1719) · [019](#kirotux-019-kirotux-hyprland-dms-premium-app-tour-one-click-themes-and-colors-from-your-wallpaper-1343)
+- **Hyprland Impasto:** [015](#kirotux-015-kirotux-hyprland-impasto-is-here-glassy-desktop-widgets-wallpaper-colours-247) · [021](#kirotux-021-kirotux-hyprland-impasto-premium-app-one-click-themes-and-kiro-atelier-wallpapers-1304)
+- **Hyprland Noctalia:** [009](#kirotux-009-kirotux-hyprland-noctalia-install-walkthrough-1955) · [020](#kirotux-020-kirotux-hyprland-noctalia-premium-app-one-click-themes-and-kiro-atelier-wallpapers-1509)
+- **Niri DMS:** [006](#kirotux-006-niri-scrolling-tiling-on-kirotux-118) · [007](#kirotux-007-kirotux-niri-dms-installation-1123) · [008](#kirotux-008-kirotux-niri-dms-tour-1447) · [023](#kirotux-023-kirotux-niri-dms-premium-app-tour-one-click-themes-and-colors-from-your-wallpaper-1745)
+- **Niri Noctalia:** [010](#kirotux-010-kirotux-niri-noctalia-install-and-first-look-1256) · [011](#kirotux-011-niri-and-noctalia-tour-keybindings-themes-and-the-premium-settings-app-on-kirotux-2534) · [024](#kirotux-024-kirotux-niri-noctalia-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers-1603)
+- **Wayfire:** [013](#kirotux-013-install-kirotux-wayfire-wayland-desktop-with-3d-effects-step-by-step-in-a-vm-1016) · [014](#kirotux-014-kirotux-wayfire-on-real-metal-ricing-wobbly-windows-3d-cube-premium-settings-app-1812) · [025](#kirotux-025-kirotux-wayfire-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers-1908)
+
+**X11**
+- **Awesome:** [029](#kirotux-029--kirotux-awesome-the-tiling-desktop-with-230-looks-each-one-click-away-142) · [030](#kirotux-030--install-kirotux-awesome-encrypted-limine-install-and-a-tour-of-230-looks) · [031](#kirotux-031--kirotux-awesome-on-three-screens-drag-your-displays-swap-looks-place-every-app) · [044](#kirotux-044--awesome-workspace-labels-icons-numbers-or-dots-in-one-click)
+- **Bspwm:** [032](#kirotux-032--kirotux-bspwm-the-tiling-desktop-with-230-looks-each-one-click-away) · [036](#kirotux-036--kirotux-bspwm-on-three-screens-230-looks-drag-and-drop-displays-and-a-dock)
+- **Chadwm:** [041](#kirotux-041--kirotux-chadwm-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers) · [042](#kirotux-042--kirotux-chadwm-dwm-with-a-modern-bar-and-230-looks-each-one-click-away)
+- **Dusk:** [045](#kirotux-045--kirotux-dusk-is-on-its-way-pick-your-own-workspace-labels) · [046](#kirotux-046--kirotux-dusk-the-dwm-fork-you-set-up-in-one-text-file-with-230-looks-one-click-away) · [047](#kirotux-047--kirotux-dusk-on-three-screens-workspaces-per-screen-and-230-looks)
+- **Herbstluftwm:** [048](#kirotux-048--kirotux-herbstluftwm-cut-your-screen-into-frames-with-230-looks-one-click-away)
+- **i3:** [035](#kirotux-035--kirotux-i3-the-tiling-desktop-with-230-looks-each-one-click-away) · [037](#kirotux-037--kirotux-i3-on-one-screen-10-workspaces-230-looks-and-your-own-app-placement)
+- **Leftwm:** [038](#kirotux-038--kirotux-leftwm-premium-app-tour-one-click-themes-and-a-look-from-any-picture)
+- **Ohmychadwm:** [039](#kirotux-039--kirotux-ohmychadwm-kiros-own-tiling-desktop-with-230-looks-each-one-click-away) · [040](#kirotux-040--kirotux-ohmychadwm-tour-230-looks-three-screens-and-app-placement-in-one-app)
+- **Qtile:** [033](#kirotux-033--kirotux-qtile-the-tiling-desktop-with-230-looks-each-one-click-away) · [034](#kirotux-034--kirotux-qtile-on-real-metal-nvidia-three-screens-230-looks-and-a-dock) · [043](#kirotux-043--qtile-workspace-labels-numbers-roman-numerals-icons-or-japanese-in-one-click)
+- **XFCE:** [027](#kirotux-027-kirotux-xfce-released-new-iso-limine-make-kiro-lean-in-calamares-230-themes-134) · [028](#kirotux-028--install-kirotux-xfce-calamares-extras-page-seasonal-looks-and-the-premium-app)
+
+- **More than one edition:** [012](#kirotux-012-kirotux-drive-your-kirotux-isos-and-premium-apps-right-in-your-home-folder-1222) · [018](#kirotux-018-teaser-kirotux-hyprland-premium-one-page-welcome-12-themes-island-and-dock-605) · [026](#kirotux-026-new-kirotux-isos-welcome-screen-fixes-your-virtual-machine-resolution-in-one-click-1116)
+
 Newest first. Total running time: 8:05:37.
 
 ## KIROTUX 048 : KiroTux Herbstluftwm: cut your screen into frames, with 230 looks one click away
