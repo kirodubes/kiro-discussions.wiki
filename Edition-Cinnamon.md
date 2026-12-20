@@ -5,7 +5,7 @@ yourself, and its own apps for everyday work. KiroTux Cinnamon is **pure Cinnamo
 own premium settings app: **230 looks**, each one click away. You pick the X11 or the Wayland session at the login
 screen; X11 is preselected.
 
-![KiroTux Cinnamon: the Themes page of KiroTux Cinnamon Premium](images/desktop/cinnamon.webp)
+![KiroTux Cinnamon: Nemo, a terminal and the menu](images/desktop/cinnamon.webp)
 
 More screenshots in the [Gallery](Gallery#cinnamon).
 
@@ -18,6 +18,16 @@ More screenshots in the [Gallery](Gallery#cinnamon).
 **The full tour:** KIROTUX 053 : KiroTux Cinnamon: the Linux Mint look and apps, plus a premium app with 230 looks (14:21)
 
 [![KIROTUX 053 : KiroTux Cinnamon tour](https://i.ytimg.com/vi/PSfsGzCBs2A/hqdefault.jpg)](https://youtu.be/PSfsGzCBs2A)
+
+## Dark and light
+
+Five of the 230 looks, each in a dark and a light version, with Cinnamon's own apps. More in the [Gallery](Gallery#cinnamon).
+
+| | |
+|---|---|
+| ![A dark look: Nemo, a terminal and the menu](images/gallery/180-cinnamon-dark-nemo-terminal-menu.jpg) | ![A light look: Nemo, a terminal and the menu](images/gallery/181-cinnamon-light-nemo-terminal-menu-2.jpg) |
+| ![A dark look: Xed and Xviewer with a Kiro Atelier painting](images/gallery/182-cinnamon-dark-xed-xviewer.jpg) | ![A light look: Xed and Xviewer](images/gallery/183-cinnamon-light-xed-xviewer.jpg) |
+| ![A dark look: Celluloid, Nemo and a Sticky note](images/gallery/188-cinnamon-dark-celluloid-nemo-sticky.jpg) | ![A light look: Celluloid, Nemo and a Sticky note](images/gallery/189-cinnamon-light-celluloid-nemo-sticky.jpg) |
 
 ## What's on the desktop
 
