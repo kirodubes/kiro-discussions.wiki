@@ -1,0 +1,72 @@
+# Edition: Cinnamon
+
+**[Cinnamon](https://wiki.archlinux.org/title/Cinnamon)** is a full desktop: a panel, a menu, windows you move and resize
+yourself, and its own apps for everyday work. KiroTux Cinnamon is **pure Cinnamon, on Arch**, built on Kiro, with its
+own premium settings app: **230 looks**, each one click away. You pick the X11 or the Wayland session at the login
+screen; X11 is preselected.
+
+![KiroTux Cinnamon: the Themes page of KiroTux Cinnamon Premium](images/desktop/cinnamon.webp)
+
+More screenshots in the [Gallery](Gallery#cinnamon).
+
+**[Get KiroTux Cinnamon on Ko-fi](https://ko-fi.com/s/1c4480bbdb)**
+
+**Watch:** KIROTUX 052 : KiroTux Cinnamon: pure Cinnamon on Arch, with 230 looks one click away (1:15)
+
+[![KIROTUX 052 : KiroTux Cinnamon](https://i.ytimg.com/vi/pkrNpCOaAEE/hqdefault.jpg)](https://youtu.be/pkrNpCOaAEE)
+
+## What's on the desktop
+
+- **Cinnamon with its own apps:** Nemo for your files, Xed, Xreader, Xviewer, Pix, Warpinator, Hypnotix, Celluloid,
+  Sticky, Bulky and more
+- **Nemo's right-click menu** checks an ISO (MD5, SHA-1, SHA-256) and writes it to a USB stick, converts a picture to
+  JPG or WebP or makes it your wallpaper, and opens a folder in a terminal
+- **Two sessions:** X11 or Wayland, picked at the login screen; X11 is preselected and gives you everything, the dock
+  included
+- **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
+  Kiro Atelier paintings come with it
+- **Logout menu** (Super + X) and the lock screen (Super + Ctrl + L)
+- **Premium settings app** (Ctrl + Alt + H), see [Premium Settings App](Premium-Settings-App#kirotux-cinnamon-premium)
+
+## KiroTux Cinnamon Premium
+
+- **Themes:** 50 ready-made looks for every day, each a whole look in one click, and **Look from a picture**, which
+  builds a matching look around any picture. Save your own looks.
+- **Seasons:** 180 more looks for nine occasions through the year, each on its own painting.
+- **Panel & dock:** eight panel layouts and a dock (the dock in the X11 session).
+- **Wallpaper:** Kiro Atelier paintings, KiroTux and Kiro wallpapers or Variety, in five fill modes.
+- **Keyboard:** one or two layouts, switched at once in X11 and Wayland.
+- **Windows, Mouse & touchpad, Keys** (every Cinnamon shortcut), **Cinnamon settings** and **Update & News**, in
+  13 languages.
+
+## Working with windows
+
+Super + arrow keys tile a window to a side or a corner, Super + Q closes it. Ctrl + Alt + arrow keys move between
+workspaces. Super opens the Cinnamon menu, Super + Shift + D opens dmenu, Super + Return a terminal and
+Super + Shift + Return Nemo.
+
+Press **Super + Ctrl + S** for the searchable list of all keys. All keys are on
+[Keybindings: Cinnamon](Keybindings-Cinnamon).
+
+## Upstream projects
+
+KiroTux packages and configures these projects; their own docs go deeper.
+
+- Arch Wiki: [Cinnamon](https://wiki.archlinux.org/title/Cinnamon)
+
+## Releases
+
+Newest first. The same list for every edition: [Release Notes](Release-Notes).
+
+### v26.12.20 — December 20, 2026
+The first KiroTux Cinnamon release, the nineteenth KiroTux edition.
+
+- **Pure Cinnamon, on Arch:** Cinnamon with its own apps, on its own 6.8 GB ISO, UEFI and BIOS.
+- **X11 and Wayland:** pick the session at the login screen; X11 is preselected.
+- **KiroTux Cinnamon Premium** (Ctrl + Alt + H): 230 looks, Look from a picture, eight panel layouts and a dock,
+  wallpaper, keyboard, mouse and every Cinnamon shortcut, in 13 languages.
+- **The installer:** GRUB, systemd-boot or Limine; ext4, btrfs or xfs, encrypted or not. The **Extras** page lets
+  you untick Office (LibreOffice), Mail (Thunderbird), everyday apps or single apps; no internet needed.
+- **Tested** on an Intel desktop (picard) and a virtual machine, with GRUB, systemd-boot and Limine, ext4 and btrfs,
+  in the X11 and the Wayland session.
+- **Get it:** [KiroTux Cinnamon on Ko-fi](https://ko-fi.com/s/1c4480bbdb).

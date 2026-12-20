@@ -4,7 +4,7 @@ Screenshots of KiroTux, taken on real hardware. Jump to an edition:
 
 **Wayland:** [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Wayfire](#wayfire)
 
-**X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce) · [Xmonad](#xmonad)
+**X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Cinnamon](#cinnamon) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce) · [Xmonad](#xmonad)
 
 ## Hyprland Caelestia
 
@@ -224,6 +224,19 @@ Chadwm with Kiro TWM Tweak Tool Premium: dwm with a modern bar, 13 layouts one k
 | A centred main window: Thunar, with a calendar and the sound mixer beside it | The spiral layout: the chadwm project, Thunar and the pacman log viewer |
 | ![The dwm website, Thunar, the pacman log viewer and the window keys in rows](images/gallery/145-chadwm-light-nrowgrid-dwm-website-keys.jpg) | ![The key sheet searched for tag above Thunar and a calendar](images/gallery/146-chadwm-light-horizgrid-keybindings-tags.jpg) |
 | The row grid: the dwm website, Thunar, the pacman log viewer and the window keys | Super + Ctrl + S: every key, here searched for "tag" |
+
+## Cinnamon
+
+Cinnamon with KiroTux Cinnamon Premium: pure Cinnamon, on Arch, with 230 looks in one click and Nemo's right-click menu. See [Edition: Cinnamon](Edition-Cinnamon).
+
+| | |
+|---|---|
+| ![The Themes page of KiroTux Cinnamon Premium](images/gallery/173-cinnamon-premium-themes.jpg) | ![The Seasons page of KiroTux Cinnamon Premium](images/gallery/174-cinnamon-premium-seasons.jpg) |
+| Themes: 50 ready-made looks for every day | Seasons: 180 looks for nine occasions |
+| ![Nemo's right-click menu on an ISO](images/gallery/175-cinnamon-nemo-iso-menu.jpg) | ![Nemo's right-click menu on a picture](images/gallery/176-cinnamon-nemo-picture-menu.jpg) |
+| Right-click an ISO: check MD5, SHA-1 or SHA-256 and make a bootable USB stick | Right-click a picture: convert it to JPG or WebP, or make it your wallpaper |
+| ![Nemo's right-click menu in a folder](images/gallery/177-cinnamon-nemo-folder-menu.jpg) | ![The login screen with the session menu](images/gallery/178-cinnamon-login-session-menu.jpg) |
+| Right-click in a folder: search, disk usage, a terminal | The login screen: pick the X11 or the Wayland session |
 
 ## Dusk
 

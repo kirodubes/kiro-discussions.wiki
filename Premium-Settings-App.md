@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), KiroTux Cinnamon Premium in KiroTux Cinnamon (see [KiroTux Cinnamon Premium](#kirotux-cinnamon-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Wayland apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -279,6 +279,36 @@ Welcome page the first time you open it. Its pages:
 | ![Update and News — XFCE](images/premium/2026-12/xfce/update-news.png) |
 
 The Themes and Seasons pages are in the [Gallery](Gallery#xfce).
+
+## KiroTux Cinnamon Premium
+
+KiroTux Cinnamon has its own app, built for Cinnamon: **230 looks**, each a whole look in one click, in the X11 and the Wayland session. It opens on a Welcome page the first time you open it. Its pages:
+
+- **Themes:** 50 ready-made looks for every day, and **Look from a picture**, which builds a matching look around any picture. Save your own looks.
+- **Seasons:** 180 more looks for nine occasions through the year, each on its own painting.
+- **Panel & dock:** eight panel layouts and a dock (the dock in the X11 session).
+- **Windows:** title bar buttons, see-through windows and snapping.
+- **Wallpaper:** Kiro Atelier, KiroTux and Kiro wallpapers or Variety, in five fill modes.
+- **Keyboard:** one or two layouts, switched at once in X11 and Wayland.
+- **Mouse & touchpad, Keys** (every Cinnamon shortcut, searchable), **Cinnamon settings** and **Update & News**, in 13 languages.
+
+| Welcome | Panel & dock |
+|---|---|
+| ![Welcome — Cinnamon](images/premium/2026-12/cinnamon/welcome.png) | ![Panel and dock — Cinnamon](images/premium/2026-12/cinnamon/panel-dock.png) |
+
+| Windows | Wallpaper |
+|---|---|
+| ![Windows — Cinnamon](images/premium/2026-12/cinnamon/windows.png) | ![Wallpaper — Cinnamon](images/premium/2026-12/cinnamon/wallpaper.png) |
+
+| Keyboard | Keys |
+|---|---|
+| ![Keyboard — Cinnamon](images/premium/2026-12/cinnamon/keyboard.png) | ![Keys — Cinnamon](images/premium/2026-12/cinnamon/keys.png) |
+
+| Cinnamon settings | Update & News |
+|---|---|
+| ![Cinnamon settings — Cinnamon](images/premium/2026-12/cinnamon/cinnamon-settings.png) | ![Update and News — Cinnamon](images/premium/2026-12/cinnamon/update-news.png) |
+
+The Themes and Seasons pages are in the [Gallery](Gallery#cinnamon).
 
 ## Kiro TWM Tweak Tool Premium
 

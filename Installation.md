@@ -1,6 +1,6 @@
 # Installation
 
-Boot the USB stick. The live session starts straight into the desktop of your edition (Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm or Xmonad), so you can check your
+Boot the USB stick. The live session starts straight into the desktop of your edition (Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm, Xmonad or Cinnamon), so you can check your
 hardware (screen, Wi-Fi, sound) before you install.
 
 Start the installer from the desktop. It's Calamares, with its steps as tabs along the top.
@@ -30,7 +30,7 @@ Use QEMU/KVM (virt-manager) with a `virtio` graphics card and 3D acceleration tu
 
    ![The KiroTux XFCE Bootloader page: GRUB, systemd-boot and Limine](images/installer/bootloader-limine.webp)
 
-6. **Extras** (KiroTux XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad): every app on the ISO, in groups, all ticked. Untick a group and the
+6. **Extras** (KiroTux XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm, Xmonad and Cinnamon): every app on the ISO, in groups, all ticked. Untick a group and the
    installer leaves it out, or press **Customize…** and untick single apps. Apps that depend on each other are ticked
    and unticked together, so the install never breaks on a missing piece; an app another app still needs stays, and
    the page says so. Everything is already on the ISO, so nothing is downloaded. On XFCE the groups include browsers,

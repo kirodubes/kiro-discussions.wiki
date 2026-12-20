@@ -23,6 +23,7 @@
 - [Awesome](Edition-Awesome) · [keys](Keybindings-Awesome)
 - [Bspwm](Edition-Bspwm) · [keys](Keybindings-Bspwm)
 - [Chadwm](Edition-Chadwm) · [keys](Keybindings-Chadwm)
+- [Cinnamon](Edition-Cinnamon) · [keys](Keybindings-Cinnamon)
 - [Dusk](Edition-Dusk) · [keys](Keybindings-Dusk)
 - [Herbstluftwm](Edition-Herbstluftwm) · [keys](Keybindings-Herbstluftwm)
 - [i3](Edition-i3) · [keys](Keybindings-i3)
