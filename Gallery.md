@@ -231,6 +231,18 @@ Cinnamon with KiroTux Cinnamon Premium: pure Cinnamon, on Arch, with 230 looks i
 
 | | |
 |---|---|
+| ![KiroTux Cinnamon: Nemo, a terminal and the menu](images/gallery/179-cinnamon-light-nemo-terminal-menu.jpg) | ![A dark look: Nemo, a terminal and the menu](images/gallery/180-cinnamon-dark-nemo-terminal-menu.jpg) |
+| KiroTux Cinnamon: Nemo, a terminal and the menu | A dark look: Nemo, a terminal and the menu |
+| ![A light look: Nemo, a terminal and the menu](images/gallery/181-cinnamon-light-nemo-terminal-menu-2.jpg) | ![A dark look: Xed and Xviewer with a Kiro Atelier painting](images/gallery/182-cinnamon-dark-xed-xviewer.jpg) |
+| A light look: Nemo, a terminal and the menu | A dark look: Xed and Xviewer with a Kiro Atelier painting |
+| ![A light look: Xed and Xviewer](images/gallery/183-cinnamon-light-xed-xviewer.jpg) | ![A dark look with KiroTux Cinnamon Premium on the Themes page](images/gallery/184-cinnamon-dark-premium-themes.jpg) |
+| A light look: Xed and Xviewer | A dark look with KiroTux Cinnamon Premium on the Themes page |
+| ![A light look with the Seasons page](images/gallery/185-cinnamon-light-premium-seasons.jpg) | ![A dark look: Xreader and Hypnotix](images/gallery/186-cinnamon-dark-xreader-hypnotix.jpg) |
+| A light look with the Seasons page | A dark look: Xreader and Hypnotix |
+| ![A light look: Xreader and the Cinnamon theme settings](images/gallery/187-cinnamon-light-xreader-theme-settings.jpg) | ![A dark look: Celluloid, Nemo and a Sticky note](images/gallery/188-cinnamon-dark-celluloid-nemo-sticky.jpg) |
+| A light look: Xreader and the Cinnamon theme settings | A dark look: Celluloid, Nemo and a Sticky note |
+| ![A light look: Celluloid, Nemo and a Sticky note](images/gallery/189-cinnamon-light-celluloid-nemo-sticky.jpg) |  |
+| A light look: Celluloid, Nemo and a Sticky note |  |
 | ![The Themes page of KiroTux Cinnamon Premium](images/gallery/173-cinnamon-premium-themes.jpg) | ![The Seasons page of KiroTux Cinnamon Premium](images/gallery/174-cinnamon-premium-seasons.jpg) |
 | Themes: 50 ready-made looks for every day | Seasons: 180 looks for nine occasions |
 | ![Nemo's right-click menu on an ISO](images/gallery/175-cinnamon-nemo-iso-menu.jpg) | ![Nemo's right-click menu on a picture](images/gallery/176-cinnamon-nemo-picture-menu.jpg) |
