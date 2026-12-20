@@ -15,6 +15,10 @@ More screenshots in the [Gallery](Gallery#cinnamon).
 
 [![KIROTUX 052 : KiroTux Cinnamon](https://i.ytimg.com/vi/pkrNpCOaAEE/hqdefault.jpg)](https://youtu.be/pkrNpCOaAEE)
 
+**The full tour:** KIROTUX 053 : KiroTux Cinnamon: the Linux Mint look and apps, plus a premium app with 230 looks (14:21)
+
+[![KIROTUX 053 : KiroTux Cinnamon tour](https://i.ytimg.com/vi/PSfsGzCBs2A/hqdefault.jpg)](https://youtu.be/PSfsGzCBs2A)
+
 ## What's on the desktop
 
 - **Cinnamon with its own apps:** Nemo for your files, Xed, Xreader, Xviewer, Pix, Warpinator, Hypnotix, Celluloid,

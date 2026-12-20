@@ -17,7 +17,7 @@ Jump to the videos of an edition:
 - **Awesome:** [029](#kirotux-029--kirotux-awesome-the-tiling-desktop-with-230-looks-each-one-click-away-142) · [030](#kirotux-030--install-kirotux-awesome-encrypted-limine-install-and-a-tour-of-230-looks) · [031](#kirotux-031--kirotux-awesome-on-three-screens-drag-your-displays-swap-looks-place-every-app) · [044](#kirotux-044--awesome-workspace-labels-icons-numbers-or-dots-in-one-click)
 - **Bspwm:** [032](#kirotux-032--kirotux-bspwm-the-tiling-desktop-with-230-looks-each-one-click-away) · [036](#kirotux-036--kirotux-bspwm-on-three-screens-230-looks-drag-and-drop-displays-and-a-dock)
 - **Chadwm:** [041](#kirotux-041--kirotux-chadwm-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers) · [042](#kirotux-042--kirotux-chadwm-dwm-with-a-modern-bar-and-230-looks-each-one-click-away)
-- **Cinnamon:** [052](#kirotux-052--kirotux-cinnamon-pure-cinnamon-on-arch-with-230-looks-one-click-away)
+- **Cinnamon:** [053](#kirotux-053--kirotux-cinnamon-the-linux-mint-look-and-apps-plus-a-premium-app-with-230-looks) · [052](#kirotux-052--kirotux-cinnamon-pure-cinnamon-on-arch-with-230-looks-one-click-away)
 - **Dusk:** [045](#kirotux-045--kirotux-dusk-is-on-its-way-pick-your-own-workspace-labels) · [046](#kirotux-046--kirotux-dusk-the-dwm-fork-you-set-up-in-one-text-file-with-230-looks-one-click-away) · [047](#kirotux-047--kirotux-dusk-on-three-screens-workspaces-per-screen-and-230-looks)
 - **Herbstluftwm:** [048](#kirotux-048--kirotux-herbstluftwm-cut-your-screen-into-frames-with-230-looks-one-click-away)
 - **i3:** [035](#kirotux-035--kirotux-i3-the-tiling-desktop-with-230-looks-each-one-click-away) · [037](#kirotux-037--kirotux-i3-on-one-screen-10-workspaces-230-looks-and-your-own-app-placement)
@@ -29,7 +29,15 @@ Jump to the videos of an edition:
 
 - **More than one edition:** [012](#kirotux-012-kirotux-drive-your-kirotux-isos-and-premium-apps-right-in-your-home-folder-1222) · [018](#kirotux-018-teaser-kirotux-hyprland-premium-one-page-welcome-12-themes-island-and-dock-605) · [026](#kirotux-026-new-kirotux-isos-welcome-screen-fixes-your-virtual-machine-resolution-in-one-click-1116)
 
-Newest first. Total running time: 8:08:26.
+Newest first. Total running time: 8:22:47.
+
+## KIROTUX 053 : KiroTux Cinnamon: the Linux Mint look and apps, plus a premium app with 230 looks
+
+The full tour of KiroTux Cinnamon: the desktop, its own apps and every page of KiroTux Cinnamon Premium. 14:21. [Edition page](Edition-Cinnamon), [get it on Ko-fi](https://ko-fi.com/s/1c4480bbdb).
+
+[![KIROTUX 053 : KiroTux Cinnamon: the Linux Mint look and apps, plus a premium app with 230 looks](https://i.ytimg.com/vi/PSfsGzCBs2A/hqdefault.jpg)](https://youtu.be/PSfsGzCBs2A)
+
+https://youtu.be/PSfsGzCBs2A
 
 ## KIROTUX 052 : KiroTux Cinnamon: pure Cinnamon on Arch, with 230 looks one click away
 
