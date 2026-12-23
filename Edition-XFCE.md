@@ -61,6 +61,23 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.23 — December 23, 2026
+**Why a new ISO:** a safer installer, and your desktop has sounds now. Already installed? No need to reinstall: your apps and the premium
+app keep updating as usual. This ISO is for new installs.
+
+- **The installer no longer closes by itself** on the partition page when you quickly change the swap or the file
+  system.
+- **Sounds:** a sound when you log in, when you change the volume and with some notifications. Turn them off in
+  Settings > Appearance > "Enable event sounds".
+- **"Log in automatically"** now starts the KiroTux session, just like a normal login.
+- **In French and Spanish** the "Go Back" button before the install starts reads right.
+- **When memory runs low,** the system no longer closes your whole desktop.
+- **The newest premium app:** the dock's icons can zoom, and seasonal looks bring their painting the first time.
+- **Fresh software:** the newest Linux kernel and the December Arch updates.
+- **Tested** on a desktop with Intel graphics and in virtual machines: with and without encryption, with every boot
+  loader and file system, and with real hibernate and wake-up.
+- **Get it:** [KiroTux XFCE on Ko-fi](https://ko-fi.com/s/fa65c1dbc5).
+
 ### v26.12.16 — December 16, 2026
 **Why a new ISO:** a better installer. Already installed? No need to reinstall: your apps and the premium app keep
 updating as usual. This ISO is for new installs.
