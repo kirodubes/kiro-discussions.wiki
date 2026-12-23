@@ -89,6 +89,19 @@ developers.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.23 — December 23, 2026
+**Why a new ISO:** a safer installer. Already installed? No need to reinstall: your apps and the premium app keep
+updating as usual. This ISO is for new installs.
+
+- **The installer no longer closes by itself** on the partition page when you quickly change the swap or the file
+  system.
+- **In French and Spanish** the "Go Back" button before the install starts reads right.
+- **When memory runs low,** the system no longer closes your whole desktop.
+- **A new volume icon** in the bar.
+- **Fresh software:** the newest premium app and Linux kernel, and the December Arch updates.
+- **Tested** in UEFI and BIOS virtual machines: with and without encryption, with real hibernate and wake-up.
+- **Get it:** [KiroTux Ohmychadwm on Ko-fi](https://ko-fi.com/s/cdd60dc23c).
+
 ### v26.12.18 — December 18, 2026
 **Why a new ISO:** the first KiroTux Ohmychadwm, and the sixth KiroTux edition on an X11 tiling window manager:
 Kiro's own tiling desktop on its own ISO, with its own premium settings app, built on Kiro and tested as one ISO.
