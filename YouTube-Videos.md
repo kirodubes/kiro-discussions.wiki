@@ -11,6 +11,7 @@ Jump to the videos of an edition:
 - **Hyprland Noctalia:** [009](#kirotux-009-kirotux-hyprland-noctalia-install-walkthrough-1955) · [020](#kirotux-020-kirotux-hyprland-noctalia-premium-app-one-click-themes-and-kiro-atelier-wallpapers-1509)
 - **Niri DMS:** [006](#kirotux-006-niri-scrolling-tiling-on-kirotux-118) · [007](#kirotux-007-kirotux-niri-dms-installation-1123) · [008](#kirotux-008-kirotux-niri-dms-tour-1447) · [023](#kirotux-023-kirotux-niri-dms-premium-app-tour-one-click-themes-and-colors-from-your-wallpaper-1745)
 - **Niri Noctalia:** [010](#kirotux-010-kirotux-niri-noctalia-install-and-first-look-1256) · [011](#kirotux-011-niri-and-noctalia-tour-keybindings-themes-and-the-premium-settings-app-on-kirotux-2534) · [024](#kirotux-024-kirotux-niri-noctalia-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers-1603)
+- **Plasma:** [install and tour](#kirotux-plasma-install-and-premium-app-tour-one-click-themes-on-kde-plasma)
 - **Wayfire:** [013](#kirotux-013-install-kirotux-wayfire-wayland-desktop-with-3d-effects-step-by-step-in-a-vm-1016) · [014](#kirotux-014-kirotux-wayfire-on-real-metal-ricing-wobbly-windows-3d-cube-premium-settings-app-1812) · [025](#kirotux-025-kirotux-wayfire-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers-1908)
 
 **X11**
@@ -18,7 +19,6 @@ Jump to the videos of an edition:
 - **Bspwm:** [032](#kirotux-032--kirotux-bspwm-the-tiling-desktop-with-230-looks-each-one-click-away) · [036](#kirotux-036--kirotux-bspwm-on-three-screens-230-looks-drag-and-drop-displays-and-a-dock)
 - **Chadwm:** [041](#kirotux-041--kirotux-chadwm-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers) · [042](#kirotux-042--kirotux-chadwm-dwm-with-a-modern-bar-and-230-looks-each-one-click-away)
 - **Cinnamon:** [053](#kirotux-053--kirotux-cinnamon-the-linux-mint-look-and-apps-plus-a-premium-app-with-230-looks) · [052](#kirotux-052--kirotux-cinnamon-pure-cinnamon-on-arch-with-230-looks-one-click-away)
-- **Plasma:** [install and tour](#kirotux-plasma-install-and-premium-app-tour-one-click-themes-on-kde-plasma)
 - **Dusk:** [045](#kirotux-045--kirotux-dusk-is-on-its-way-pick-your-own-workspace-labels) · [046](#kirotux-046--kirotux-dusk-the-dwm-fork-you-set-up-in-one-text-file-with-230-looks-one-click-away) · [047](#kirotux-047--kirotux-dusk-on-three-screens-workspaces-per-screen-and-230-looks)
 - **Herbstluftwm:** [048](#kirotux-048--kirotux-herbstluftwm-cut-your-screen-into-frames-with-230-looks-one-click-away)
 - **i3:** [035](#kirotux-035--kirotux-i3-the-tiling-desktop-with-230-looks-each-one-click-away) · [037](#kirotux-037--kirotux-i3-on-one-screen-10-workspaces-230-looks-and-your-own-app-placement)
@@ -30,7 +30,7 @@ Jump to the videos of an edition:
 
 - **More than one edition:** [012](#kirotux-012-kirotux-drive-your-kirotux-isos-and-premium-apps-right-in-your-home-folder-1222) · [018](#kirotux-018-teaser-kirotux-hyprland-premium-one-page-welcome-12-themes-island-and-dock-605) · [026](#kirotux-026-new-kirotux-isos-welcome-screen-fixes-your-virtual-machine-resolution-in-one-click-1116)
 
-Newest first. Total running time: 8:22:47.
+Newest first. Total running time: 8:38:26.
 
 ## KiroTux Plasma: install and premium app tour, one-click themes on KDE Plasma
 
