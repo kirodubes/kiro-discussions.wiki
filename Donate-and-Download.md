@@ -26,6 +26,7 @@ Each edition is its own donation:
 - **[Get KiroTux Herbstluftwm on Ko-fi](https://ko-fi.com/s/81705bfaec)**: another Christmas present
 - **[Get KiroTux Xmonad on Ko-fi](https://ko-fi.com/s/5ae9f3e0fb)**: another Christmas present
 - **[Get KiroTux Cinnamon on Ko-fi](https://ko-fi.com/s/1c4480bbdb)**
+- **[Get KiroTux Plasma on Ko-fi](https://ko-fi.com/s/db64dcc422)**
 
 ## Verify the download
 

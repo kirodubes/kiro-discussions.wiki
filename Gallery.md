@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware. Jump to an edition:
 
-**Wayland:** [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Wayfire](#wayfire)
+**Wayland:** [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Plasma](#plasma) · [Wayfire](#wayfire)
 
 **X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Cinnamon](#cinnamon) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce) · [Xmonad](#xmonad)
 
@@ -156,6 +156,25 @@ Niri with the Noctalia shell, in a dark and a light setup. See [Edition: Niri No
 | The package manager and the Kiro keybindings app (Super + Ctrl + S) | Meld comparing pacman.conf, keybindings.txt in Sublime Text |
 | ![Fish Tweak Tool and the logout settings](images/gallery/50-niri-noctalia-light-tweak-tools.jpg) | ![Kirotux Niri Premium and the Noctalia launcher](images/gallery/52-niri-noctalia-light-premium-launcher.jpg) |
 | Fish Tweak Tool and the ArchLinux Logout settings | Kirotux Niri Premium and the Noctalia launcher (Super + D) |
+
+## Plasma
+
+KDE Plasma with KiroTux Plasma Premium: KDE Plasma, on Arch, with 230 looks in one click. See [Edition: Plasma](Edition-Plasma).
+
+| | |
+|---|---|
+| ![A dark look: Dolphin and Konsole](images/gallery/190-plasma-dark-dolphin-konsole.jpg) | ![A light look: Dolphin and Konsole](images/gallery/191-plasma-light-dolphin-konsole.jpg) |
+| A dark look: Dolphin and Konsole | A light look: Dolphin and Konsole |
+| ![A dark look: Kate and Gwenview](images/gallery/192-plasma-dark-kate-gwenview.jpg) | ![A light look: Kate and Gwenview](images/gallery/193-plasma-light-kate-gwenview.jpg) |
+| A dark look: Kate and Gwenview with a Kiro Atelier painting | A light look: Kate and Gwenview with a Kiro Atelier painting |
+| ![A dark look: Dolphin and KCalc](images/gallery/194-plasma-dark-dolphin-kcalc.jpg) | ![A light look: Dolphin and KCalc](images/gallery/195-plasma-light-dolphin-kcalc.jpg) |
+| A dark look: Dolphin and KCalc | A light look: Dolphin and KCalc |
+| ![A dark look with the Windows page of KiroTux Plasma Premium](images/gallery/196-plasma-dark-dolphin-premium-windows.jpg) | ![A light look with the Panel and dock page of KiroTux Plasma Premium](images/gallery/197-plasma-light-dolphin-premium-panel.jpg) |
+| A dark look with KiroTux Plasma Premium on the Windows page | A light look with the Panel & dock page |
+| ![A dark look: Gwenview and Konsole](images/gallery/198-plasma-dark-gwenview-konsole.jpg) | ![A light look: Gwenview and Dolphin](images/gallery/199-plasma-light-gwenview-dolphin.jpg) |
+| A dark look: Gwenview and Konsole | A light look: Gwenview and Dolphin |
+| ![The Themes page of KiroTux Plasma Premium](images/gallery/200-plasma-premium-themes.jpg) | ![The Seasons page of KiroTux Plasma Premium](images/gallery/201-plasma-premium-seasons.jpg) |
+| Themes: 50 ready-made looks for every day | Seasons: 180 looks for nine occasions |
 
 ## Wayfire
 
