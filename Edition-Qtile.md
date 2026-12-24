@@ -83,6 +83,23 @@ KiroTux packages and configures these projects; their own docs go deeper. Thank 
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.24 — December 24, 2026
+**Why a new ISO:** workspaces that switch again, and a safer installer.
+
+- **Workspaces switch again:** since an Arch update of December 23, windows stayed on the screen when you went to another
+  workspace. On this ISO that is fixed.
+- **A crash in the installer is fixed:** it could close by itself on the partition page when you quickly changed the
+  swap or the file system.
+- **In French and Spanish** the "Go Back" button before the install starts reads right.
+- **When memory runs low,** the system no longer closes your whole desktop.
+- **Fresh software:** the newest premium app and Linux kernel, and the December Arch updates.
+- **Tested** in UEFI and BIOS virtual machines, with and without encryption, and on a real computer with an NVIDIA card
+  and three screens, with real hibernate and wake-up.
+- **Get it:** [KiroTux Qtile on Ko-fi](https://ko-fi.com/s/be5994c992).
+
+**Already installed?** No need to reinstall. If windows stay on the screen when you switch workspace, run `sudo pacman -Syu python-xcffib-kiro`
+in a terminal, answer yes when it asks to replace python-xcffib, then log out and in again.
+
 ### v26.12.17 — December 17, 2026
 **Why a new ISO:** the first KiroTux Qtile, and the third KiroTux edition on an X11 tiling window manager: Qtile set
 up the Kiro way, with its own premium settings app, built on Kiro and tested as one ISO. Another Christmas present.
