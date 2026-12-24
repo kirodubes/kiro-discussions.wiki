@@ -30,6 +30,10 @@ Kiro itself comes with XFCE, next to ohmychadwm. KiroTux XFCE is the same XFCE d
 | Limine boot loader as an installer choice | no | yes |
 | KiroTux login screen | no | yes |
 
+**Already on Kiro XFCE?** You don't need to reinstall. Your donation also gets you the premium app as a package: install
+it on the Kiro you have and press Ctrl + Alt + H. ATT stays and looks after your system; the premium app is for your XFCE
+desktop. How to install the package: [Updating](Updating#premium-components).
+
 ## Kiro's awesome vs KiroTux awesome
 
 Kiro offers awesome as one of its tiling window managers (`kiro-awesome`). KiroTux awesome is the same awesome setup
