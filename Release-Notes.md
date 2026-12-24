@@ -4,6 +4,7 @@ Every KiroTux ISO release, newest first. The full notes are on each edition's pa
 
 | Date | Version | Edition | Why a new ISO |
 |---|---|---|---|
+| December 24, 2026 | v26.12.24 | [Niri Noctalia](Edition-Niri-Noctalia#v261224--december-24-2026) | The installer types on the keyboard you pick, a crash on the partition page is fixed, and low memory no longer closes your whole desktop. Plus Noctalia 5.8, and Gaming Tweak Tool on the ISO. For new installs; already installed systems update as usual. |
 | December 24, 2026 | v26.12.24 | [Hyprland Impasto](Edition-Hyprland-Impasto#v261224--december-24-2026) | The installer types on the keyboard you pick, a crash on the partition page is fixed, and low memory no longer closes your whole desktop. Plus Gaming Tweak Tool on the ISO. For new installs; already installed systems update as usual. |
 | December 24, 2026 | v26.12.24 | [Hyprland Caelestia](Edition-Hyprland-Caelestia#v261224--december-24-2026) | The installer types on the keyboard you pick, a crash on the partition page is fixed, and low memory no longer closes your whole desktop. For new installs; already installed systems update as usual. |
 | December 24, 2026 | v26.12.24 | [Wayfire](Edition-Wayfire#v261224--december-24-2026) | The installer types on the keyboard you pick, a crash on the partition page is fixed, and low memory no longer closes your whole desktop. And the Print key takes screenshots. For new installs; already installed systems update as usual. |
