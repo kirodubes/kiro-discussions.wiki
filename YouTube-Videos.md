@@ -18,6 +18,7 @@ Jump to the videos of an edition:
 - **Bspwm:** [032](#kirotux-032--kirotux-bspwm-the-tiling-desktop-with-230-looks-each-one-click-away) · [036](#kirotux-036--kirotux-bspwm-on-three-screens-230-looks-drag-and-drop-displays-and-a-dock)
 - **Chadwm:** [041](#kirotux-041--kirotux-chadwm-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers) · [042](#kirotux-042--kirotux-chadwm-dwm-with-a-modern-bar-and-230-looks-each-one-click-away)
 - **Cinnamon:** [053](#kirotux-053--kirotux-cinnamon-the-linux-mint-look-and-apps-plus-a-premium-app-with-230-looks) · [052](#kirotux-052--kirotux-cinnamon-pure-cinnamon-on-arch-with-230-looks-one-click-away)
+- **Plasma:** [install and tour](#kirotux-plasma-install-and-premium-app-tour-one-click-themes-on-kde-plasma)
 - **Dusk:** [045](#kirotux-045--kirotux-dusk-is-on-its-way-pick-your-own-workspace-labels) · [046](#kirotux-046--kirotux-dusk-the-dwm-fork-you-set-up-in-one-text-file-with-230-looks-one-click-away) · [047](#kirotux-047--kirotux-dusk-on-three-screens-workspaces-per-screen-and-230-looks)
 - **Herbstluftwm:** [048](#kirotux-048--kirotux-herbstluftwm-cut-your-screen-into-frames-with-230-looks-one-click-away)
 - **i3:** [035](#kirotux-035--kirotux-i3-the-tiling-desktop-with-230-looks-each-one-click-away) · [037](#kirotux-037--kirotux-i3-on-one-screen-10-workspaces-230-looks-and-your-own-app-placement)
@@ -30,6 +31,14 @@ Jump to the videos of an edition:
 - **More than one edition:** [012](#kirotux-012-kirotux-drive-your-kirotux-isos-and-premium-apps-right-in-your-home-folder-1222) · [018](#kirotux-018-teaser-kirotux-hyprland-premium-one-page-welcome-12-themes-island-and-dock-605) · [026](#kirotux-026-new-kirotux-isos-welcome-screen-fixes-your-virtual-machine-resolution-in-one-click-1116)
 
 Newest first. Total running time: 8:22:47.
+
+## KiroTux Plasma: install and premium app tour, one-click themes on KDE Plasma
+
+Install KiroTux Plasma: the boot menu, the Extras page of the installer, looks in one click and a tour of KiroTux Plasma Premium, page by page. 15:39. [Edition page](Edition-Plasma), [get it on Ko-fi](https://ko-fi.com/s/db64dcc422).
+
+[![KiroTux Plasma: install and premium app tour, one-click themes on KDE Plasma](https://i.ytimg.com/vi/k90ovBpl1RI/hqdefault.jpg)](https://youtu.be/k90ovBpl1RI)
+
+https://youtu.be/k90ovBpl1RI
 
 ## KIROTUX 053 : KiroTux Cinnamon: the Linux Mint look and apps, plus a premium app with 230 looks
 

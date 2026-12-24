@@ -10,6 +10,10 @@ More screenshots in the [Gallery](Gallery#plasma).
 
 **[Get KiroTux Plasma on Ko-fi](https://ko-fi.com/s/db64dcc422)**
 
+**Watch:** KiroTux Plasma: install and premium app tour, one-click themes on KDE Plasma (15:39)
+
+[![KiroTux Plasma: install and premium app tour, one-click themes on KDE Plasma](https://i.ytimg.com/vi/k90ovBpl1RI/hqdefault.jpg)](https://youtu.be/k90ovBpl1RI)
+
 ## Dark and light
 
 Three of the 230 looks in a dark and a light version, with KDE's own apps. More in the [Gallery](Gallery#plasma).
