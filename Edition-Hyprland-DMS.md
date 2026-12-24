@@ -49,6 +49,10 @@ Newest first. The same list for every edition: [Release Notes](Release-Notes).
 ### v26.12.24 — December 24, 2026
 **Why a new ISO:** a safer installer, and DankMaterialShell 2.2.
 
+- **The installer types on the keyboard you pick:** before, it kept typing US QWERTY, so on another layout your password could turn
+  out different at the login screen.
+- **Downloaded this ISO before noon on 24 December?** For a new install, download it again: the name is the same, the checksum of the
+  new one starts with `4454a1de`.
 - **A crash in the installer is fixed:** it could close by itself on the partition page when you quickly changed the
   swap or the file system.
 - **In French and Spanish** the "Go Back" button before the install starts reads right.
