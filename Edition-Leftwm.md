@@ -24,7 +24,7 @@ More screenshots in the [Gallery](Gallery#leftwm).
 - **Alacritty** as the terminal (Super + Return) and **Thunar** as the file manager (Super + Shift + Return)
 - **rofi** to launch apps (Super + D), the app finder (Alt + F2), **Firefox** (Ctrl + Alt + F)
 - **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
-  Kiro Atelier paintings come with it
+  [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Logout menu** (Super + X) and the power menu (Super + Shift + X)
 - **Notifications** for updates, news and your apps' messages
 - **Premium settings app** (Ctrl + Alt + H), see [Premium Settings App](Premium-Settings-App#on-leftwm)

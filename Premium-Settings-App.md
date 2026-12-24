@@ -25,7 +25,7 @@ panels too, so everything is light or dark together.
 
 ## Themes
 
-Whole looks painted with Kiro Atelier. One click changes the whole desktop: wallpaper, colours, light or dark,
+Whole looks painted with [Kiro Atelier](Kiro-Atelier). One click changes the whole desktop: wallpaper, colours, light or dark,
 icons, cursor, windows, Qt apps and the login screen, not only the wallpaper. Your keyboard, screens and apps stay as
 they are, and **Back to my previous look** undoes it.
 

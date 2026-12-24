@@ -29,7 +29,7 @@ More screenshots in the [Gallery](Gallery#dusk).
 - **Screenshots:** Print saves the whole screen to Pictures, Super + Shift + S lets you pick an area, Ctrl + Print and
   Ctrl + Shift + Print open a screenshot tool
 - **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
-  Kiro Atelier paintings come with it
+  [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Logout menu** (Super + X) and the power menu (Super + Shift + X); Ctrl + Shift + Escape opens the task manager
 - **Notifications** for updates, news and your apps' messages
 - **Premium settings app** (Ctrl + Alt + H), see [Premium Settings App](Premium-Settings-App#on-dusk)

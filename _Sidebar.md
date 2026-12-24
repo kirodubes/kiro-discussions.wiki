@@ -36,6 +36,7 @@
 
 **More from Kiro**
 - [Gaming Tweak Tool](Gaming-Tweak-Tool)
+- [Kiro Atelier](Kiro-Atelier)
 - [Kiro-NixOS](Kiro-NixOS)
 
 **Help and news**

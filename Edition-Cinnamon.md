@@ -38,7 +38,7 @@ Five of the 230 looks, each in a dark and a light version, with Cinnamon's own a
 - **Two sessions:** X11 or Wayland, picked at the login screen; X11 is preselected and gives you everything, the dock
   included
 - **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
-  Kiro Atelier paintings come with it
+  [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Logout menu** (Super + X) and the lock screen (Super + Ctrl + L)
 - **Premium settings app** (Ctrl + Alt + H), see [Premium Settings App](Premium-Settings-App#kirotux-cinnamon-premium)
 

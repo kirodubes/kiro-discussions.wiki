@@ -18,7 +18,7 @@ More screenshots in the [Gallery](Gallery#xfce).
 
 - **XFCE 4.20** with the Kiro panel, the Whisker menu (Alt + F1) and the app finder (Alt + F3)
 - **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
-  Kiro Atelier paintings come with it
+  [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Thunar** as the file manager (Super + Shift + Return)
 - **Logout menu** (Super + X) and the lock screen (Ctrl + Alt + R)
 - **Screenshots** with Print (whole screen) and Ctrl + Print (choose)

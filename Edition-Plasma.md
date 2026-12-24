@@ -30,7 +30,7 @@ Three of the 230 looks in a dark and a light version, with KDE's own apps. More 
   Discover and more
 - **Desktop effects:** wobbly windows, a magic lamp that sucks a minimised window into the panel, closed windows that break into
   pieces, and rings where you click. Switch them on in the premium app; some looks bring the effect that suits their picture
-- **Variety** for the wallpaper: Alt + N (next), Alt + P (previous); Kiro Atelier paintings come with it
+- **Variety** for the wallpaper: Alt + N (next), Alt + P (previous); [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Logout menu** (Super + X) and the lock screen (Super + L)
 - **Premium settings app** (Ctrl + Alt + H), see [Premium Settings App](Premium-Settings-App#kirotux-plasma-premium)
 

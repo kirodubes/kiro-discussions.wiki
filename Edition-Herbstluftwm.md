@@ -24,7 +24,7 @@ More screenshots in the [Gallery](Gallery#herbstluftwm).
 - **Screenshots:** Print saves the whole screen to Pictures, Super + U copies an area to the clipboard, Ctrl + Print
   and Ctrl + Shift + Print open a screenshot tool, Ctrl + Super + Print lets you pick and mark an area
 - **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
-  Kiro Atelier paintings come with it
+  [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Logout menu** (Super + X) and the power menu (Super + Shift + X); Ctrl + Alt + R locks the screen and
   Ctrl + Shift + Escape opens the task manager
 - **Notifications** at the bottom right, clear of the clock: updates, news and your apps' messages

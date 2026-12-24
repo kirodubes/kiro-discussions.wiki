@@ -24,7 +24,7 @@ More screenshots in the [Gallery](Gallery#ohmychadwm).
 - **Alacritty** as the terminal (Super + Return) and **Thunar** as the file manager (Super + Shift + Return)
 - **rofi** to launch apps (Super + D), the app finder (Alt + F2), **Firefox** (Ctrl + Alt + F)
 - **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
-  Kiro Atelier paintings come with it
+  [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Logout menu** (Super + X), the power menu (Super + Shift + X) and the Ohmychadwm system menu (Super + Escape);
   a right-click on the desktop opens the Ohmychadwm menu
 - **Notifications** for updates, news and your apps' messages
