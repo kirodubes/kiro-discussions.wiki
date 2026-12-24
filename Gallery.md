@@ -381,6 +381,10 @@ XFCE with KiroTux XFCE Premium: 230 themes, each a whole look in one click, on K
 | Seasons: the Christmas looks | Seasons: 180 looks for nine occasions, here winter |
 | ![The Mouse and touchpad page](images/gallery/87-xfce-mouse-touchpad.jpg) | ![The Keyboard page](images/gallery/88-xfce-keyboard.jpg) |
 | Mouse & touchpad: pointer speed, natural scrolling and left-handed | Keyboard: your layout and a second one |
+| ![XFCE in the Christmas look Golden Lights](images/gallery/203-xfce-golden-lights.jpg) | ![XFCE in the Christmas look Lit House](images/gallery/204-xfce-lit-house.jpg) |
+| Golden Lights, a dark Christmas look with the bar at the bottom | Lit House, a dark Christmas look |
+| ![XFCE in a light Christmas look with red baubles](images/gallery/205-xfce-light-red-baubles.jpg) | ![The Panel and dock page of KiroTux XFCE Premium](images/gallery/206-xfce-premium-panel-dock.jpg) |
+| A light Christmas look with red baubles | Panel & dock: panel layouts and a dock |
 
 ## Xmonad
 
