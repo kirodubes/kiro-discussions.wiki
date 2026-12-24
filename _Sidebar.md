@@ -37,7 +37,7 @@
 **More from Kiro**
 - [Gaming Tweak Tool](Gaming-Tweak-Tool)
 - [Kiro Atelier](Kiro-Atelier)
-- [Kiro-NixOS](Kiro-NixOS)
+- [Kiro-NixOS](Kiro-NixOS) · [for Arch users](NixOS-for-Arch-Users)
 
 **Help and news**
 - [FAQ](FAQ)

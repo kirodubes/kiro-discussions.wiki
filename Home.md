@@ -69,7 +69,7 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 
 - [Gaming Tweak Tool](Gaming-Tweak-Tool): gets your computer ready for games, and looks after it while you play
 - [Kiro Atelier](Kiro-Atelier): turns your photos into paintings, and packs of ready-painted wallpapers
-- [Kiro-NixOS](Kiro-NixOS): the Kiro desktop on NixOS, a system you can roll back
+- [Kiro-NixOS](Kiro-NixOS): the Kiro desktop on NixOS, a system you can roll back. Coming from Arch? [Start here](NixOS-for-Arch-Users)
 
 ## Help and news
 

@@ -62,11 +62,13 @@ Kiro-NixOS is young, so start in a virtual machine or on a spare computer.
 
 - **Use a whole disk.** Installing next to Windows does not work yet.
 - **NVIDIA:** you start on the open driver, and you can add NVIDIA's own in a few steps.
-- **pacman and the AUR** are not there: NixOS has its own packages.
+- **pacman and the AUR** are not there: NixOS has its own packages. See
+  [NixOS for Arch users](NixOS-for-Arch-Users).
 - **The Kiro tweak tools** are not included: they are made for Arch.
 
 ## How-tos
 
+- **[NixOS for Arch users](NixOS-for-Arch-Users):** the pacman commands you know, and what you do here
 - [Install NVIDIA's own driver](https://github.com/kirodubes/kiro-discussions/discussions/186)
 - [Change kernels](https://github.com/kirodubes/kiro-discussions/discussions/188)
 - [Read more, or tell us how it went](https://github.com/kirodubes/kiro-discussions/discussions/185)
