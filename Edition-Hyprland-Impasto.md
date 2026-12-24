@@ -63,6 +63,22 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.24 — December 24, 2026
+**Why a new ISO:** a safer installer that types on your own keyboard, and Impasto settings that keep up with updates.
+
+- **The installer types on the keyboard you pick:** before, it kept typing US QWERTY, so on another layout your password could turn
+  out different at the login screen.
+- **A crash in the installer is fixed:** it could close by itself on the partition page when you quickly changed the
+  swap or the file system.
+- **In French and Spanish** the "Go Back" button before the install starts reads right.
+- **When memory runs low,** the system no longer closes your whole desktop.
+- **Updates reach your desktop:** new Kiro defaults for Impasto now come with an update; a config you edited yourself is left alone.
+- **New key:** Super + Ctrl + Space opens the wallpaper selector.
+- **Gaming Tweak Tool,** our free app that sets up Steam and GameMode, is on the ISO: Super + Ctrl + Shift + G opens it.
+- **Fresh software:** the newest premium app, Linux kernel and NVIDIA driver, and the December Arch updates.
+- **Tested** on a real computer with an NVIDIA card and three screens, with real suspend, hibernate and wake-up.
+- **Already installed?** No need to reinstall: update as usual (`sudo pacman -Syu`), and the same software comes to you.
+
 ### v26.12.01 — December 1, 2026
 **Why a new ISO:** a fix for NVIDIA cards at startup: the login screen now waits until the graphics driver is ready.
 Plus new screen features in the premium settings app.
