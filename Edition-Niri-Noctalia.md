@@ -63,7 +63,7 @@ Newest first. The same list for every edition: [Release Notes](Release-Notes).
 - **When memory runs low,** the system no longer closes your whole desktop.
 - **Noctalia 5.8,** the newest version of the bar and panels, and it keeps your notifications from the first login on.
 - **Workspace keys work on Belgian AZERTY,** and Super + Ctrl + Space opens the wallpaper selector.
-- **Gaming Tweak Tool,** our free app that sets up Steam and GameMode, is on the ISO: Super + Ctrl + Shift + G opens it.
+- **[Gaming Tweak Tool](Gaming-Tweak-Tool),** our free app that sets up Steam and GameMode, is on the ISO: Super + Ctrl + Shift + G opens it.
 - **Fresh software:** the newest premium app, Linux kernel and NVIDIA driver, and the December Arch updates.
 - **Tested** in a virtual machine.
 - **Already installed?** No need to reinstall: update as usual (`sudo pacman -Syu`), and the same software comes to you.

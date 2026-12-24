@@ -34,6 +34,10 @@
 - [XFCE](Edition-XFCE) · [keys](Keybindings-XFCE)
 - [Xmonad](Edition-Xmonad) · [keys](Keybindings-Xmonad)
 
+**More from Kiro**
+- [Gaming Tweak Tool](Gaming-Tweak-Tool)
+- [Kiro-NixOS](Kiro-NixOS)
+
 **Help and news**
 - [FAQ](FAQ)
 - [Known Issues](Known-Issues)

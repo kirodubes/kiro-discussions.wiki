@@ -65,6 +65,11 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 - [XFCE](Edition-XFCE) · [keys](Keybindings-XFCE)
 - [Xmonad](Edition-Xmonad) · [keys](Keybindings-Xmonad)
 
+## More from Kiro
+
+- [Gaming Tweak Tool](Gaming-Tweak-Tool): gets your computer ready for games, and looks after it while you play
+- [Kiro-NixOS](Kiro-NixOS): the Kiro desktop on NixOS, a system you can roll back
+
 ## Help and news
 
 - [FAQ](FAQ)
