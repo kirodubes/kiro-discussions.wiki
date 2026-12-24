@@ -50,6 +50,24 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.24 — December 24, 2026
+**Why a new ISO:** a safer installer that types on your own keyboard, and DankMaterialShell 2.2.
+
+- **The installer types on the keyboard you pick:** before, it kept typing US QWERTY, so on another layout your password could turn
+  out different at the login screen.
+- **A crash in the installer is fixed:** it could close by itself on the partition page when you quickly changed the
+  swap or the file system.
+- **On a small screen** the Install button stays in view on the last page.
+- **In French and Spanish** the "Go Back" button before the install starts reads right.
+- **When memory runs low,** the system no longer closes your whole desktop.
+- **DankMaterialShell 2.2:** a Control Center with several pages, and profiles to save and switch your settings. A "What's
+  New" window shows them once, at your first login.
+- **The first login is calmer:** the bar stays on screen, and the pink "failed to load config" message is gone.
+- **Workspace keys work on Belgian AZERTY,** and Super + Ctrl + Space opens the wallpaper selector.
+- **Fresh software:** the newest premium app, Linux kernel and NVIDIA driver, and the December Arch updates.
+- **Tested** in a virtual machine and on a real computer with Intel graphics, with real suspend, hibernate and wake-up.
+- **Already installed?** No need to reinstall: update as usual (`sudo pacman -Syu`), and the same software comes to you.
+
 ### v26.12.01 — December 1, 2026
 **Why a new ISO:** a fix for NVIDIA cards at startup: the login screen now waits until the graphics driver is ready.
 Plus new screen features in the premium settings app.
