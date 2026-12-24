@@ -90,6 +90,18 @@ KiroTux packages and configures these projects; their own docs go deeper. Thank 
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v26.12.23 — December 24, 2026
+**Why a new ISO:** a safer installer. Already installed? No need to reinstall: your apps and the premium app keep
+updating as usual. This ISO is for new installs.
+
+- **A crash in the installer is fixed:** it could close by itself on the partition page when you quickly changed the
+  swap or the file system.
+- **In French and Spanish** the "Go Back" button before the install starts reads right.
+- **When memory runs low,** the system no longer closes your whole desktop.
+- **Fresh software:** the newest premium app and Linux kernel, and the December Arch updates.
+- **Tested** in UEFI and BIOS virtual machines: with and without encryption, with real hibernate and wake-up.
+- **Get it:** [KiroTux Herbstluftwm on Ko-fi](https://ko-fi.com/s/81705bfaec).
+
 ### v26.12.19 — December 19, 2026
 **Why a new ISO:** the first KiroTux Herbstluftwm, and the ninth KiroTux edition on an X11 tiling window manager:
 Herbstluftwm set up the Kiro way, with its own premium settings app, built on Kiro and tested as one ISO. Another
