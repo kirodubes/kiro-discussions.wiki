@@ -21,7 +21,7 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 **KiroTux Cinnamon** (pure Cinnamon, on Arch, with Cinnamon's own apps and 230 looks).
 
 > **Current releases:** **KiroTux awesome**, **KiroTux Bspwm**, **KiroTux Chadwm**, **KiroTux Dusk**, **KiroTux Herbstluftwm**, **KiroTux i3**, **KiroTux Leftwm** and **KiroTux Xmonad** at v26.12.23
-> (December 24, 2026), **KiroTux Cinnamon v26.12.23**, the newest edition, **KiroTux Ohmychadwm v26.12.23** and **KiroTux XFCE v26.12.23** (December 23, 2026), **KiroTux Qtile v26.12.24**, **KiroTux Hyprland DMS v26.12.24** and **KiroTux Niri DMS v26.12.24** (December 24, 2026), and the other five Wayland editions at v26.12.01 (December 1, 2026): Hyprland Noctalia, Niri Noctalia, Wayfire,
+> (December 24, 2026), **KiroTux Cinnamon v26.12.23**, the newest edition, **KiroTux Ohmychadwm v26.12.23** and **KiroTux XFCE v26.12.23** (December 23, 2026), **KiroTux Qtile v26.12.24**, **KiroTux Hyprland DMS v26.12.24**, **KiroTux Hyprland Noctalia v26.12.24**, **KiroTux Niri DMS v26.12.24** and **KiroTux Wayfire v26.12.24** (December 24, 2026), and the other three Wayland editions at v26.12.01 (December 1, 2026): Niri Noctalia,
 > Hyprland Impasto and Hyprland Caelestia. See [Release Notes](Release-Notes) for
 > what is in them and [Donate and Download](Donate-and-Download) to get it.
 

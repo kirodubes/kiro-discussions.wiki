@@ -4,6 +4,8 @@ Every KiroTux ISO release, newest first. The full notes are on each edition's pa
 
 | Date | Version | Edition | Why a new ISO |
 |---|---|---|---|
+| December 24, 2026 | v26.12.24 | [Wayfire](Edition-Wayfire#v261224--december-24-2026) | The installer types on the keyboard you pick, a crash on the partition page is fixed, and low memory no longer closes your whole desktop. And the Print key takes screenshots. For new installs; already installed systems update as usual. |
+| December 24, 2026 | v26.12.24 | [Hyprland Noctalia](Edition-Hyprland-Noctalia#v261224--december-24-2026) | The installer types on the keyboard you pick, a crash on the partition page is fixed, and low memory no longer closes your whole desktop. Plus Noctalia 5.8. For new installs; already installed systems update as usual. |
 | December 24, 2026 | v26.12.24 | [Niri DMS](Edition-Niri-DMS#v261224--december-24-2026) | The installer types on the keyboard you pick, a crash on the partition page is fixed, and low memory no longer closes your whole desktop. Plus DankMaterialShell 2.2. For new installs; already installed systems update as usual. |
 | December 24, 2026 | v26.12.24 | [Hyprland DMS](Edition-Hyprland-DMS#v261224--december-24-2026) | A safer installer: a crash on the partition page is fixed, and low memory no longer closes your whole desktop. Plus DankMaterialShell 2.2. For new installs; already installed systems update as usual. |
 | December 24, 2026 | v26.12.24 | [Qtile](Edition-Qtile#v261224--december-24-2026) | Workspaces switch again after an Arch update broke them, and a safer installer: a crash on the partition page is fixed, and low memory no longer closes your whole desktop. Already installed: no reinstall needed, one command brings the fix. |
