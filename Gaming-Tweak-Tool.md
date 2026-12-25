@@ -10,6 +10,8 @@ while you play: full speed when a game starts, your best moments saved as a clip
 Premium works with a donation, with a minimum. Your donation covers every update of the app. More pictures are on the
 [website](https://kiroproject.be/gaming-tweak-tool.html).
 
+**[See every screen of the app](Gaming-Tweak-Tool-Screens)**, free and Premium.
+
 **Watch:** see it with real games
 
 [![You play, the app does the rest: Gaming Tweak Tool Premium on Arch Linux](https://i.ytimg.com/vi/SUZawKdLoPY/hqdefault.jpg)](https://youtu.be/SUZawKdLoPY)
