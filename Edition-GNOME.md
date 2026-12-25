@@ -10,6 +10,10 @@ More screenshots in the [Gallery](Gallery#gnome).
 
 **[Get KiroTux GNOME on Ko-fi](https://ko-fi.com/s/45fba30fec)**
 
+**Watch:** KIROTUX 064 : Install KiroTux GNOME: offline installer, six desktop layouts, 230 one-click looks (18:28)
+
+[![KIROTUX 064 : Install KiroTux GNOME: offline installer, six desktop layouts, 230 one-click looks](https://i.ytimg.com/vi/ebSqR7eEBW0/hqdefault.jpg)](https://youtu.be/ebSqR7eEBW0)
+
 ## Dark and light
 
 Three of the 230 looks in a dark and a light version, each with another desktop layout. More in the [Gallery](Gallery#gnome).

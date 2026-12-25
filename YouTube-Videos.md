@@ -5,6 +5,7 @@ KiroTux videos are posted on the [Erik Dubois YouTube channel](https://www.youtu
 Jump to the videos of an edition:
 
 **Wayland**
+- **GNOME:** [064](#kirotux-064--install-kirotux-gnome-offline-installer-six-desktop-layouts-230-one-click-looks)
 - **Hyprland Caelestia:** [016](#kirotux-016-kirotux-hyprland-caelestia-install-and-first-look-at-the-new-quickshell-desktop-1156) · [017](#kirotux-017-kirotux-hyprland-caelestia-hands-on-dashboard-wallpapers-premium-app-on-two-screens-2144) · [022](#kirotux-022-kirotux-hyprland-caelestia-premium-app-tour-themes-and-kiro-atelier-wallpapers-1224)
 - **Hyprland DMS:** [001](#kirotux-001-meet-kirotux-434) · [002](#kirotux-002-how-to-install-kirotux-hyprland-dms-619) · [003](#kirotux-003-kirotux-hyprland-dms-first-look-621) · [004](#kirotux-004-hyprland-settings-app-tour-900) · [005](#kirotux-005-rice-hyprland-with-dankmaterialshell-1719) · [019](#kirotux-019-kirotux-hyprland-dms-premium-app-tour-one-click-themes-and-colors-from-your-wallpaper-1343)
 - **Hyprland Impasto:** [015](#kirotux-015-kirotux-hyprland-impasto-is-here-glassy-desktop-widgets-wallpaper-colours-247) · [021](#kirotux-021-kirotux-hyprland-impasto-premium-app-one-click-themes-and-kiro-atelier-wallpapers-1304) · [060](#kirotux-60--install-kirotux-hyprland-impasto-glass-look-widgets-and-242-one-click-themes)
@@ -31,7 +32,15 @@ Jump to the videos of an edition:
 - **Gaming Tweak Tool:** [057](#kirotux-057--teaser---building-a-gaming-app-with-claude-code-gaming-tweak-tool-gets-steam-on-kiro) · [059](#kirotux-059--gaming-tweak-tool-set-up-steam-and-gamemode-on-kiro-free-and-premium)
 - **More than one edition:** [012](#kirotux-012-kirotux-drive-your-kirotux-isos-and-premium-apps-right-in-your-home-folder-1222) · [018](#kirotux-018-teaser-kirotux-hyprland-premium-one-page-welcome-12-themes-island-and-dock-605) · [026](#kirotux-026-new-kirotux-isos-welcome-screen-fixes-your-virtual-machine-resolution-in-one-click-1116)
 
-Newest first. Total running time: 9:42:14.
+Newest first. Total running time: 10:00:42.
+
+## KIROTUX 064 : Install KiroTux GNOME: offline installer, six desktop layouts, 230 one-click looks
+
+Install KiroTux GNOME: the Extras page of the installer, looks in one click and a tour of KiroTux GNOME Premium, page by page. 18:28. [Edition page](Edition-GNOME), [get it on Ko-fi](https://ko-fi.com/s/45fba30fec).
+
+[![KIROTUX 064 : Install KiroTux GNOME: offline installer, six desktop layouts, 230 one-click looks](https://i.ytimg.com/vi/ebSqR7eEBW0/hqdefault.jpg)](https://youtu.be/ebSqR7eEBW0)
+
+https://youtu.be/ebSqR7eEBW0
 
 ## KIROTUX 60 : Install KiroTux Hyprland Impasto: glass look, widgets and 242 one-click themes
 
