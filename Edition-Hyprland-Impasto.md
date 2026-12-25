@@ -15,6 +15,10 @@ More screenshots in the [Gallery](Gallery#hyprland-impasto).
 
 **[Get KiroTux Hyprland Impasto on Ko-fi](https://ko-fi.com/s/a50edacc98)**
 
+**Watch:** KIROTUX 60: Install KiroTux Hyprland Impasto: glass look, widgets and 242 one-click themes (18:19)
+
+[![KIROTUX 60: Install KiroTux Hyprland Impasto](https://i.ytimg.com/vi/YiFVlZ5E1xI/hqdefault.jpg)](https://www.youtube.com/watch?v=YiFVlZ5E1xI)
+
 **Watch:** KIROTUX 015: KiroTux Hyprland Impasto is here: glassy desktop, widgets, wallpaper colours (2:47)
 
 [![KIROTUX 015: KiroTux Hyprland Impasto is here](https://i.ytimg.com/vi/Mqlz8QkReho/hqdefault.jpg)](https://www.youtube.com/watch?v=Mqlz8QkReho)
@@ -116,8 +120,8 @@ the screens black after login with two or more screens.
 - **The screen turns off after 15 minutes idle**, like on Kiro.
 
 #### The premium settings app (Ctrl + Alt + H)
-- **Themes:** save your whole look, or pick one of 13 built-in themes (Kiro default and 12 made on the KiroTux
-  paintings). A theme also sets your Qt apps and the picture on the login screen. **Day and night** switches at the
+- **Themes:** save your whole look, or pick one of 242 ready-made themes: 62 for every day and 180 on the
+  **Seasons** page, for nine occasions through the year. Each one shows a preview, and what is missing is downloaded for you. A theme also sets your Qt apps and the picture on the login screen. **Day and night** switches at the
   times you choose, or at sunrise and sunset for your city.
 - **Welcome:** a Welcome page with your wallpaper, colours, display and Wi-Fi, and **Try it**: a short tour with the
   keys of your own desktop. The **Welcome tour** button brings it back any time.

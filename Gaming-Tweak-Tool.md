@@ -14,6 +14,10 @@ Premium works with a donation, with a minimum. Your donation covers every update
 
 [![You play, the app does the rest: Gaming Tweak Tool Premium on Arch Linux](https://i.ytimg.com/vi/SUZawKdLoPY/hqdefault.jpg)](https://youtu.be/SUZawKdLoPY)
 
+**Watch:** a tour of Gaming Tweak Tool Premium: Steam, games, MangoHud and a full-screen monitor (8:21)
+
+[![Gaming Tweak Tool Premium tour: Steam, games, MangoHud and a full-screen monitor](https://i.ytimg.com/vi/Y9okyI2LPbo/hqdefault.jpg)](https://youtu.be/Y9okyI2LPbo)
+
 ## Start with the free app
 
 - **Steam in one go:** it checks what Steam needs, tells you what is missing and sets it up: the 32-bit repository, the drivers that

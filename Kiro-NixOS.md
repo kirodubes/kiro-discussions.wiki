@@ -15,6 +15,10 @@ the [website](https://kiroproject.be/kiro-nixos.html).
 
 [![Kiro-NixOS: the Kiro desktop on NixOS with Ohmychadwm and Xfce, built with AI](https://i.ytimg.com/vi/ZIYRQvEonIU/hqdefault.jpg)](https://youtu.be/ZIYRQvEonIU)
 
+**Watch:** Install Kiro-NixOS: Calamares, pick your apps, then a first look at Ohmychadwm (13:47)
+
+[![Install Kiro-NixOS: Calamares, pick your apps, then a first look at Ohmychadwm](https://i.ytimg.com/vi/g2ocf0NIw9Y/hqdefault.jpg)](https://youtu.be/g2ocf0NIw9Y)
+
 > It is an experiment next to Kiro. Kiro and KiroTux stay on Arch, and nothing changes for you.
 
 ## Two desktops, you choose at login

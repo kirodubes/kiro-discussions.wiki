@@ -7,7 +7,7 @@ Jump to the videos of an edition:
 **Wayland**
 - **Hyprland Caelestia:** [016](#kirotux-016-kirotux-hyprland-caelestia-install-and-first-look-at-the-new-quickshell-desktop-1156) · [017](#kirotux-017-kirotux-hyprland-caelestia-hands-on-dashboard-wallpapers-premium-app-on-two-screens-2144) · [022](#kirotux-022-kirotux-hyprland-caelestia-premium-app-tour-themes-and-kiro-atelier-wallpapers-1224)
 - **Hyprland DMS:** [001](#kirotux-001-meet-kirotux-434) · [002](#kirotux-002-how-to-install-kirotux-hyprland-dms-619) · [003](#kirotux-003-kirotux-hyprland-dms-first-look-621) · [004](#kirotux-004-hyprland-settings-app-tour-900) · [005](#kirotux-005-rice-hyprland-with-dankmaterialshell-1719) · [019](#kirotux-019-kirotux-hyprland-dms-premium-app-tour-one-click-themes-and-colors-from-your-wallpaper-1343)
-- **Hyprland Impasto:** [015](#kirotux-015-kirotux-hyprland-impasto-is-here-glassy-desktop-widgets-wallpaper-colours-247) · [021](#kirotux-021-kirotux-hyprland-impasto-premium-app-one-click-themes-and-kiro-atelier-wallpapers-1304)
+- **Hyprland Impasto:** [015](#kirotux-015-kirotux-hyprland-impasto-is-here-glassy-desktop-widgets-wallpaper-colours-247) · [021](#kirotux-021-kirotux-hyprland-impasto-premium-app-one-click-themes-and-kiro-atelier-wallpapers-1304) · [060](#kirotux-60--install-kirotux-hyprland-impasto-glass-look-widgets-and-242-one-click-themes)
 - **Hyprland Noctalia:** [009](#kirotux-009-kirotux-hyprland-noctalia-install-walkthrough-1955) · [020](#kirotux-020-kirotux-hyprland-noctalia-premium-app-one-click-themes-and-kiro-atelier-wallpapers-1509)
 - **Niri DMS:** [006](#kirotux-006-niri-scrolling-tiling-on-kirotux-118) · [007](#kirotux-007-kirotux-niri-dms-installation-1123) · [008](#kirotux-008-kirotux-niri-dms-tour-1447) · [023](#kirotux-023-kirotux-niri-dms-premium-app-tour-one-click-themes-and-colors-from-your-wallpaper-1745)
 - **Niri Noctalia:** [010](#kirotux-010-kirotux-niri-noctalia-install-and-first-look-1256) · [011](#kirotux-011-niri-and-noctalia-tour-keybindings-themes-and-the-premium-settings-app-on-kirotux-2534) · [024](#kirotux-024-kirotux-niri-noctalia-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers-1603)
@@ -20,17 +20,26 @@ Jump to the videos of an edition:
 - **Chadwm:** [041](#kirotux-041--kirotux-chadwm-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers) · [042](#kirotux-042--kirotux-chadwm-dwm-with-a-modern-bar-and-230-looks-each-one-click-away)
 - **Cinnamon:** [053](#kirotux-053--kirotux-cinnamon-the-linux-mint-look-and-apps-plus-a-premium-app-with-230-looks) · [052](#kirotux-052--kirotux-cinnamon-pure-cinnamon-on-arch-with-230-looks-one-click-away)
 - **Dusk:** [045](#kirotux-045--kirotux-dusk-is-on-its-way-pick-your-own-workspace-labels) · [046](#kirotux-046--kirotux-dusk-the-dwm-fork-you-set-up-in-one-text-file-with-230-looks-one-click-away) · [047](#kirotux-047--kirotux-dusk-on-three-screens-workspaces-per-screen-and-230-looks)
-- **Herbstluftwm:** [048](#kirotux-048--kirotux-herbstluftwm-cut-your-screen-into-frames-with-230-looks-one-click-away)
+- **Herbstluftwm:** [048](#kirotux-048--kirotux-herbstluftwm-cut-your-screen-into-frames-with-230-looks-one-click-away) · [049](#kirotux-049--kirotux-herbstluftwm-premium-app-tour-one-click-themes-and-kiro-atelier-wallpapers)
 - **i3:** [035](#kirotux-035--kirotux-i3-the-tiling-desktop-with-230-looks-each-one-click-away) · [037](#kirotux-037--kirotux-i3-on-one-screen-10-workspaces-230-looks-and-your-own-app-placement)
 - **Leftwm:** [038](#kirotux-038--kirotux-leftwm-premium-app-tour-one-click-themes-and-a-look-from-any-picture)
 - **Ohmychadwm:** [039](#kirotux-039--kirotux-ohmychadwm-kiros-own-tiling-desktop-with-230-looks-each-one-click-away) · [040](#kirotux-040--kirotux-ohmychadwm-tour-230-looks-three-screens-and-app-placement-in-one-app)
 - **Qtile:** [033](#kirotux-033--kirotux-qtile-the-tiling-desktop-with-230-looks-each-one-click-away) · [034](#kirotux-034--kirotux-qtile-on-real-metal-nvidia-three-screens-230-looks-and-a-dock) · [043](#kirotux-043--qtile-workspace-labels-numbers-roman-numerals-icons-or-japanese-in-one-click)
 - **XFCE:** [027](#kirotux-027-kirotux-xfce-released-new-iso-limine-make-kiro-lean-in-calamares-230-themes-134) · [028](#kirotux-028--install-kirotux-xfce-calamares-extras-page-seasonal-looks-and-the-premium-app)
-- **Xmonad:** [050](#kirotux-050--kirotux-xmonad-tiling-that-arranges-your-windows-with-230-looks-one-click-away)
+- **Xmonad:** [050](#kirotux-050--kirotux-xmonad-tiling-that-arranges-your-windows-with-230-looks-one-click-away) · [051](#kirotux-051--kirotux-xmonad-premium-tour-haskell-tiling-230-one-click-looks-and-three-screens) · [055](#kirotux-055--teaser---building-kirotux-xmonad-with-claude-code-from-viewer-request-to-tested-iso)
 
+- **Gaming Tweak Tool:** [057](#kirotux-057--teaser---building-a-gaming-app-with-claude-code-gaming-tweak-tool-gets-steam-on-kiro) · [059](#kirotux-059--gaming-tweak-tool-set-up-steam-and-gamemode-on-kiro-free-and-premium)
 - **More than one edition:** [012](#kirotux-012-kirotux-drive-your-kirotux-isos-and-premium-apps-right-in-your-home-folder-1222) · [018](#kirotux-018-teaser-kirotux-hyprland-premium-one-page-welcome-12-themes-island-and-dock-605) · [026](#kirotux-026-new-kirotux-isos-welcome-screen-fixes-your-virtual-machine-resolution-in-one-click-1116)
 
-Newest first. Total running time: 8:38:26.
+Newest first. Total running time: 9:42:14.
+
+## KIROTUX 60 : Install KiroTux Hyprland Impasto: glass look, widgets and 242 one-click themes
+
+Install KiroTux Hyprland Impasto in a virtual machine, make it faster, then a tour of the desktop, its widgets and the premium app with 242 themes. 18:19. [Edition page](Edition-Hyprland-Impasto), [get it on Ko-fi](https://ko-fi.com/s/a50edacc98).
+
+[![KIROTUX 60 : Install KiroTux Hyprland Impasto: glass look, widgets and 242 one-click themes](https://i.ytimg.com/vi/YiFVlZ5E1xI/hqdefault.jpg)](https://youtu.be/YiFVlZ5E1xI)
+
+https://youtu.be/YiFVlZ5E1xI
 
 ## KiroTux Plasma: install and premium app tour, one-click themes on KDE Plasma
 
@@ -39,6 +48,30 @@ Install KiroTux Plasma: the boot menu, the Extras page of the installer, looks i
 [![KiroTux Plasma: install and premium app tour, one-click themes on KDE Plasma](https://i.ytimg.com/vi/k90ovBpl1RI/hqdefault.jpg)](https://youtu.be/k90ovBpl1RI)
 
 https://youtu.be/k90ovBpl1RI
+
+## KIROTUX 059 : Gaming Tweak Tool: set up Steam and GameMode on Kiro, free and Premium
+
+Gaming on Linux, made easy: Set up Steam turns on the 32-bit repository, updates the system and installs Steam with the drivers that match your graphics card. What the free app does, and what Premium adds. 8:11. [Gaming Tweak Tool page](Gaming-Tweak-Tool), [Premium on Ko-fi](https://ko-fi.com/s/e7acaa7bfb).
+
+[![KIROTUX 059 : Gaming Tweak Tool: set up Steam and GameMode on Kiro, free and Premium](https://i.ytimg.com/vi/68pqq9aDxYk/hqdefault.jpg)](https://youtu.be/68pqq9aDxYk)
+
+https://youtu.be/68pqq9aDxYk
+
+## KIROTUX 057 : teaser - Building a gaming app with Claude Code: Gaming Tweak Tool gets Steam on Kiro
+
+The first ten minutes of building Gaming Tweak Tool with Claude Code, from a question on our Discussions to an app; the full video is for channel members. 10:00. [Gaming Tweak Tool page](Gaming-Tweak-Tool), [Premium on Ko-fi](https://ko-fi.com/s/e7acaa7bfb).
+
+[![KIROTUX 057 : teaser - Building a gaming app with Claude Code: Gaming Tweak Tool gets Steam on Kiro](https://i.ytimg.com/vi/I6d_LNh-FkE/hqdefault.jpg)](https://youtu.be/I6d_LNh-FkE)
+
+https://youtu.be/I6d_LNh-FkE
+
+## KIROTUX 055 : teaser - Building KiroTux Xmonad with Claude Code: from viewer request to tested ISO
+
+The first ten minutes of building KiroTux Xmonad with Claude Code, from a viewer's request to an ISO tested on a real PC; the full video is for channel members. 10:00. [Edition page](Edition-Xmonad), [get it on Ko-fi](https://ko-fi.com/s/5ae9f3e0fb).
+
+[![KIROTUX 055 : teaser - Building KiroTux Xmonad with Claude Code: from viewer request to tested ISO](https://i.ytimg.com/vi/IgS8qDJTgE8/hqdefault.jpg)](https://youtu.be/IgS8qDJTgE8)
+
+https://youtu.be/IgS8qDJTgE8
 
 ## KIROTUX 053 : KiroTux Cinnamon: the Linux Mint look and apps, plus a premium app with 230 looks
 
@@ -56,6 +89,14 @@ The nineteenth edition: a short showcase of KiroTux Cinnamon, pure Cinnamon on A
 
 https://youtu.be/pkrNpCOaAEE
 
+## KIROTUX 051 : KiroTux Xmonad premium tour: Haskell tiling, 230 one-click looks and three screens
+
+A tour of the desktop and its premium settings app on three real screens: the keys, the lean install and 230 looks in one click. 7:25. [Edition page](Edition-Xmonad), [get it on Ko-fi](https://ko-fi.com/s/5ae9f3e0fb).
+
+[![KIROTUX 051 : KiroTux Xmonad premium tour: Haskell tiling, 230 one-click looks and three screens](https://i.ytimg.com/vi/9G4XTK5zOqU/hqdefault.jpg)](https://youtu.be/9G4XTK5zOqU)
+
+https://youtu.be/9G4XTK5zOqU
+
 ## KIROTUX 050 : KiroTux Xmonad: tiling that arranges your windows, with 230 looks one click away
 
 The eighteenth edition and the tenth X11 tiling one, another Christmas present: a short showcase of KiroTux Xmonad,
@@ -67,6 +108,14 @@ has one. 1:34. [Edition page](Edition-Xmonad), [get it on Ko-fi](https://ko-fi.c
 [![KIROTUX 050 : KiroTux Xmonad: tiling that arranges your windows, with 230 looks one click away](https://i.ytimg.com/vi/gqQ8-VcGWsw/hqdefault.jpg)](https://youtu.be/gqQ8-VcGWsw)
 
 https://youtu.be/gqQ8-VcGWsw
+
+## KIROTUX 049 : KiroTux Herbstluftwm premium app tour: one-click themes and Kiro Atelier wallpapers
+
+Every page of the premium settings app: one-click themes, seasonal looks, drag-and-drop screens, gaps and borders, workspace labels, startup apps and keys. 9:53. [Edition page](Edition-Herbstluftwm), [get it on Ko-fi](https://ko-fi.com/s/81705bfaec).
+
+[![KIROTUX 049 : KiroTux Herbstluftwm premium app tour: one-click themes and Kiro Atelier wallpapers](https://i.ytimg.com/vi/_YdEg1IEahU/hqdefault.jpg)](https://youtu.be/_YdEg1IEahU)
+
+https://youtu.be/_YdEg1IEahU
 
 ## KIROTUX 048 : KiroTux Herbstluftwm: cut your screen into frames, with 230 looks one click away
 
