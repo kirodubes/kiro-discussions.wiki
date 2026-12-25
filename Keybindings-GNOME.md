@@ -1,0 +1,105 @@
+# Keybindings: GNOME
+
+These are the keybindings KiroTux adds to GNOME, followed by GNOME's own. Super is the Windows key. For the other editions, see
+[Keybindings: Hyprland DMS](Keybindings), [Keybindings: Plasma](Keybindings-Plasma) and the other
+Keybindings pages in the sidebar.
+On the desktop, press **Super + Ctrl + S** to show this list.
+The Keys page of KiroTux GNOME Premium (**Ctrl + Alt + H**) lists every GNOME shortcut, with a search box.
+
+KiroTux GNOME has no screen lock: GNOME can only lock the screen with its own login screen (GDM), and KiroTux uses SDDM.
+
+```
+── 1. Applications & Launchers ──────────────────────────────────────────────
+  super + Return            Terminal
+  super + t                 Terminal
+  ctrl + alt + Return       Terminal
+  ctrl + alt + t            Terminal
+  super + shift + Return    File manager
+  super + shift + f         File manager
+  super + F8                File manager
+  super + shift + b         Browser (Vivaldi)
+  super + shift + n         Editor (VS Code)
+  super + e                 Editor (VS Code)
+  super + F2                Editor (VS Code)
+  super + shift + m         Spotify
+  super + F10               Spotify
+  super + F3                Inkscape
+  super + F4                GIMP
+  super + F5                Meld
+  super + F6                VLC
+  super + F7                VirtualBox
+  super + F9                Virt-manager
+  ctrl + alt + v            Vivaldi
+  ctrl + alt + f            Firefox
+  ctrl + alt + b            Brave
+  ctrl + alt + c            Chromium
+  ctrl + alt + g            Chromium
+  ctrl + alt + o            Opera
+  ctrl + alt + d            OBS Studio
+  ctrl + alt + End          btop (system monitor)
+  ctrl + shift + Escape     Task manager
+  ctrl + alt + e            ArchLinux Tweak Tool
+  ctrl + alt + a            Alacritty Tweak Tool
+  ctrl + alt + s            Fish Tweak Tool
+  ctrl + alt + z            Fastfetch Tweak Tool
+  ctrl + alt + p            Pamac
+  ctrl + alt + i            Kiro ISO Builder
+  ctrl + alt + m            Mintstick (ISO writer)
+  super + ctrl + shift + a  AI agent (claude)
+  super + KP_Enter          Terminal
+  super + shift + KP_Enter  File manager
+  F12                       Terminal
+  ctrl + alt + q            Alacritty Tweak Tool
+  ctrl + alt + w            Fastfetch Tweak Tool
+  ctrl + alt + comma        Mintstick (ISO writer)
+  ctrl + Print              Screenshot (flameshot)
+  ctrl + shift + Print      Screenshot (flameshot)
+  super + ctrl + Print      Screenshot (flameshot)
+  super + ctrl + shift + g  Gaming Tweak Tool
+
+── 2. Window Management ──────────────────────────────────────────────────────
+  super + q                 close window
+  super + shift + q         close window
+  alt + F4                  close window
+
+── 6. Multimedia & Hardware ─────────────────────────────────────────────────
+  ctrl + alt + u            Pavucontrol
+  super + ctrl + a          Pavucontrol
+  super + alt + n           Variety next wallpaper
+  super + alt + p           Variety previous wallpaper
+  super + alt + f           Variety favorite wallpaper
+  alt + n                   Variety next wallpaper
+  alt + p                   Variety previous wallpaper
+  alt + f                   Variety favorite wallpaper
+  alt + t                   Variety trash wallpaper
+  alt + Left                Variety previous wallpaper
+  alt + Right               Variety next wallpaper
+  alt + Up                  Variety pause / resume
+  alt + Down                Variety resume
+  super + ctrl + space      Variety wallpaper selector
+
+── 8. System & Session ──────────────────────────────────────────────────────
+  super + x                 Logout menu
+  ctrl + alt + k            Logout menu
+  ctrl + alt + l            Logout settings
+  super + ctrl + s          Show keybindings
+  super + k                 Show keybindings
+
+── 9. GNOME's own keys (unchanged) ───────────────────────────────────────────
+  super                     Activities overview
+  super + a                 app grid
+  super + s                 quick settings
+  super + v / super + m     notifications
+  super + h                 hide window
+  super + Up / Down         maximize / restore
+  super + Left / Right      tile left / right
+  super + 1..9              open the dock app 1..9
+  super + Tab / alt + Tab   switch applications
+  super + space             switch keyboard layout
+  super + F1                help
+  ctrl + alt + Delete       log out
+  alt + F2                  run a command
+  alt + F4                  close window
+  Print                     screenshot
+  volume / mute / mic keys  GNOME's media keys
+```
