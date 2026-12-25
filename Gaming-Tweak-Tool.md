@@ -22,7 +22,7 @@ Premium works with a donation, with a minimum. Your donation covers every update
 
 - **Steam in one go:** it checks what Steam needs, tells you what is missing and sets it up: the 32-bit repository, the drivers that
   match your graphics card, Steam itself and GameMode.
-- **59 games, emulators and game engines,** from 0 A.D. and SuperTuxKart to Minecraft and Xonotic, each with Install and Play.
+- **57 games, emulators and game engines,** from 0 A.D. and SuperTuxKart to OpenTTD and Xonotic, each with Install and Play.
 - **Plain words:** a small i next to every technical name tells you what it is, when you need it and what happens if you skip it.
 
 | | |
