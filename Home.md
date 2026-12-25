@@ -21,7 +21,7 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 **KiroTux Cinnamon** (pure Cinnamon, on Arch, with Cinnamon's own apps and 230 looks),
 **KiroTux Plasma** (KDE Plasma, on Arch, with KDE's own apps, desktop effects and 230 looks),
 **KiroTux GNOME** (GNOME, the way you like it, on Arch, with six desktop layouts and 230 looks) and
-**KiroTux MATE** (MATE, the way you like it, on Arch, with nine layouts and 230 looks).
+**KiroTux MATE** (MATE, the way you like it, on Arch, with nine layouts and 230 looks; coming soon).
 
 > **Current releases:** **KiroTux GNOME v26.12.25**, the newest edition, **KiroTux Plasma v26.12.24**, **KiroTux awesome**, **KiroTux Bspwm**, **KiroTux Chadwm**, **KiroTux Dusk**, **KiroTux Herbstluftwm**, **KiroTux i3**, **KiroTux Leftwm** and **KiroTux Xmonad** at v26.12.23
 > (December 24, 2026), **KiroTux Cinnamon v26.12.23**, **KiroTux Ohmychadwm v26.12.23** and **KiroTux XFCE v26.12.23** (December 23, 2026), **KiroTux Qtile v26.12.24**, **KiroTux Hyprland DMS v26.12.24**, **KiroTux Hyprland Noctalia v26.12.24**, **KiroTux Niri DMS v26.12.24**, **KiroTux Wayfire v26.12.24**, **KiroTux Hyprland Caelestia v26.12.24**, **KiroTux Hyprland Impasto v26.12.24** and
@@ -63,6 +63,7 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 - [Herbstluftwm](Edition-Herbstluftwm) · [keys](Keybindings-Herbstluftwm)
 - [i3](Edition-i3) · [keys](Keybindings-i3)
 - [Leftwm](Edition-Leftwm) · [keys](Keybindings-Leftwm)
+- [MATE](Edition-MATE) · [keys](Keybindings-MATE)
 - [Ohmychadwm](Edition-Ohmychadwm) · [keys](Keybindings-Ohmychadwm)
 - [Qtile](Edition-Qtile) · [keys](Keybindings-Qtile)
 - [XFCE](Edition-XFCE) · [keys](Keybindings-XFCE)

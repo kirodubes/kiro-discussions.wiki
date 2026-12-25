@@ -38,7 +38,7 @@ The difference is the ISO itself: an image put together and tested for one deskt
 | KiroTux Cinnamon | Cinnamon (X11, and a Wayland session) |
 | KiroTux Plasma | KDE Plasma (Wayland) |
 | KiroTux GNOME | GNOME (Wayland) |
-| KiroTux MATE | MATE (X11) |
+| KiroTux MATE (coming soon) | MATE (X11) |
 
 More editions follow. Each compositor has its own premium settings app: the four Hyprland editions share one, the two Niri editions share one, Wayfire, XFCE, Cinnamon, Plasma and GNOME each have their own, and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium.
 

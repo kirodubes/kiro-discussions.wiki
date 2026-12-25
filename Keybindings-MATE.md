@@ -1,0 +1,100 @@
+# Keybindings: MATE
+
+These are the default keybindings of KiroTux MATE. Super is the Windows key. For the other editions, see
+[Keybindings: Hyprland DMS](Keybindings), [Keybindings: XFCE](Keybindings-XFCE) and the other
+Keybindings pages in the sidebar.
+On the desktop, press **Super + Ctrl + S** to show this list.
+**Ctrl + Alt + H** opens KiroTux MATE Premium; its Keys page lists every MATE shortcut, with a search box, and a button to
+change them.
+
+```
+── 1. Applications & Launchers ──────────────────────────────────────────────
+  super + Return            Terminal
+  super + t                 Terminal
+  ctrl + alt + Return       Terminal
+  ctrl + alt + t            Terminal
+  super + shift + Return    File manager
+  super + shift + f         File manager
+  super + F8                File manager
+  super + shift + b         Browser (Vivaldi)
+  super + shift + n         Editor (VS Code)
+  super + e                 Editor (VS Code)
+  super + F1                Browser (Vivaldi)
+  super + F2                Editor (VS Code)
+  super + shift + m         Spotify
+  super + F10               Spotify
+  super + F3                Inkscape
+  super + F4                GIMP
+  super + F5                Meld
+  super + F6                VLC
+  super + F7                VirtualBox
+  super + F9                Virt-manager
+  ctrl + alt + v            Vivaldi
+  ctrl + alt + f            Firefox
+  ctrl + alt + b            Brave
+  ctrl + alt + c            Chromium
+  ctrl + alt + g            Chromium
+  ctrl + alt + o            Opera
+  ctrl + alt + End          btop (system monitor)
+  ctrl + shift + Escape     Task manager
+  ctrl + alt + e            ArchLinux Tweak Tool
+  ctrl + alt + a            Alacritty Tweak Tool
+  ctrl + alt + s            Fish Tweak Tool
+  ctrl + alt + z            Fastfetch Tweak Tool
+  ctrl + alt + p            Pamac
+  ctrl + alt + i            Kiro ISO Builder
+  ctrl + alt + m            Mintstick (ISO writer)
+  super + ctrl + shift + a  AI agent (claude)
+  super + KP_Enter          Terminal
+  super + shift + KP_Enter  File manager
+  F12                       Terminal
+  ctrl + alt + q            Alacritty Tweak Tool
+  ctrl + alt + w            Fastfetch Tweak Tool
+  ctrl + alt + comma        Mintstick (ISO writer)
+  super + shift + Escape    Kill a window (xkill)
+  ctrl + Print              Screenshot (MATE)
+  ctrl + shift + Print      Screenshot (gnome-screenshot)
+  super + ctrl + Print      Screenshot (flameshot)
+  super + ctrl + shift + g  Gaming Tweak Tool
+
+── 2. Window Management ─────────────────────────────────────────────────────
+  super + q                 Close window
+  super + shift + q         Close window
+
+── 6. Multimedia & Hardware ─────────────────────────────────────────────────
+  ctrl + alt + u            Pavucontrol
+  super + ctrl + a          Pavucontrol
+  super + alt + n           Variety next wallpaper
+  super + alt + p           Variety previous wallpaper
+  super + alt + f           Variety favorite wallpaper
+  alt + n                   Variety next wallpaper
+  alt + p                   Variety previous wallpaper
+  alt + f                   Variety favorite wallpaper
+  alt + t                   Variety trash wallpaper
+  super + v                 Pavucontrol
+  alt + Left                Variety previous wallpaper
+  alt + Right               Variety next wallpaper
+  alt + Up                  Variety pause / resume
+  alt + Down                Variety resume
+  super + ctrl + space      Variety wallpaper selector
+
+── 8. System & Session ──────────────────────────────────────────────────────
+  super + ctrl + l          Lock screen
+  super + x                 Logout menu
+  ctrl + alt + k            Logout menu
+  super + ctrl + s          Show keybindings
+  super + k                 Show keybindings
+
+── 9. MATE's own keys (unchanged) ────────────────────────────────────────────
+  alt + F1                  applications menu
+  alt + F2                  run dialog
+  ctrl + alt + l            lock screen
+  ctrl + alt + d            show desktop
+  ctrl + alt + arrows       switch workspace
+  ctrl + alt + Delete       log out / shut down
+  alt + Tab                 switch windows
+  alt + F4                  close window
+  alt + F10                 maximize window
+  Print / alt + Print       screenshot full / window
+  volume / mute / mic keys  MATE's media keys
+```
