@@ -2,7 +2,7 @@
 
 Screenshots of KiroTux, taken on real hardware. Jump to an edition:
 
-**Wayland:** [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Plasma](#plasma) · [Wayfire](#wayfire)
+**Wayland:** [GNOME](#gnome) · [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Plasma](#plasma) · [Wayfire](#wayfire)
 
 **X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Cinnamon](#cinnamon) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce) · [Xmonad](#xmonad)
 
@@ -156,6 +156,25 @@ Niri with the Noctalia shell, in a dark and a light setup. See [Edition: Niri No
 | The package manager and the Kiro keybindings app (Super + Ctrl + S) | Meld comparing pacman.conf, keybindings.txt in Sublime Text |
 | ![Fish Tweak Tool and the logout settings](images/gallery/50-niri-noctalia-light-tweak-tools.jpg) | ![Kirotux Niri Premium and the Noctalia launcher](images/gallery/52-niri-noctalia-light-premium-launcher.jpg) |
 | Fish Tweak Tool and the ArchLinux Logout settings | Kirotux Niri Premium and the Noctalia launcher (Super + D) |
+
+## GNOME
+
+GNOME with KiroTux GNOME Premium: GNOME, the way you like it, on Arch, with 230 looks in one click. See [Edition: GNOME](Edition-GNOME).
+
+| | |
+|---|---|
+| ![A dark look: Files and the terminal](images/gallery/207-gnome-dark-files-terminal.jpg) | ![A light look: Files and the terminal](images/gallery/208-gnome-light-files-terminal.jpg) |
+| A dark look: Files and the terminal | A light look: Files and the terminal |
+| ![A dark look with a taskbar: Text Editor and the image viewer](images/gallery/209-gnome-dark-taskbar.jpg) | ![A light look with a taskbar: Text Editor and the image viewer](images/gallery/210-gnome-light-taskbar.jpg) |
+| A dark look with a taskbar: Text Editor and the image viewer | A light look with a taskbar: Text Editor and the image viewer |
+| ![A dark look with the dock on the left: Files and Calculator](images/gallery/211-gnome-dark-dock-left.jpg) | ![A light look with the dock on the left: Files and Calculator](images/gallery/212-gnome-light-dock-left.jpg) |
+| A dark look with the dock on the left: Files and Calculator | A light look with the dock on the left: Files and Calculator |
+| ![A dark look with the Layouts page of KiroTux GNOME Premium](images/gallery/213-gnome-dark-premium-layouts.jpg) | ![A light look with the Extensions page of KiroTux GNOME Premium](images/gallery/214-gnome-light-premium-extensions.jpg) |
+| A dark look with the Layouts page of KiroTux GNOME Premium | A light look with the Extensions page of KiroTux GNOME Premium |
+| ![A dark look: the image viewer and the terminal](images/gallery/215-gnome-dark-viewer-terminal.jpg) | ![A light look: Files and the image viewer](images/gallery/216-gnome-light-files-viewer.jpg) |
+| A dark look: the image viewer and the terminal | A light look: Files and the image viewer |
+| ![The Themes page of KiroTux GNOME Premium](images/gallery/217-gnome-premium-themes.jpg) | ![KiroTux GNOME: Files, the terminal and the dock](images/gallery/218-gnome-files-terminal-dock.jpg) |
+| The Themes page of KiroTux GNOME Premium | KiroTux GNOME: Files, the terminal and the dock |
 
 ## Plasma
 

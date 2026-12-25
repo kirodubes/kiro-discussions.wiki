@@ -89,3 +89,12 @@ the Summary page and the "Continue with Installation?" question. The installed s
 translations aren't complete yet for every language.
 
 **Fixed** in KiroTux awesome v26.12.16: every install step and the tabs follow your language.
+
+## GNOME: no screen lock
+
+**Who:** KiroTux GNOME. There is no lock in the menu, and the lock shortcut does nothing.
+
+**Why:** GNOME can only lock the screen when its own login screen, GDM, runs. KiroTux uses SDDM on every edition.
+
+**What does work:** the screen goes dark by itself after 15 minutes, and you can log out with `Super + X`. After a suspend your
+desktop is back without a password, so log out first if other people can reach your computer.

@@ -17,6 +17,7 @@
 - [Hyprland Noctalia](Edition-Hyprland-Noctalia) · [keys](Keybindings-Hyprland-Noctalia)
 - [Niri DMS](Edition-Niri-DMS) · [keys](Keybindings-Niri-DMS)
 - [Niri Noctalia](Edition-Niri-Noctalia) · [keys](Keybindings-Niri-Noctalia)
+- [GNOME](Edition-GNOME) · [keys](Keybindings-GNOME)
 - [Plasma](Edition-Plasma) · [keys](Keybindings-Plasma)
 - [Wayfire](Edition-Wayfire) · [keys](Keybindings-Wayfire)
 

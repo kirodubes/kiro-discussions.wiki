@@ -27,6 +27,7 @@ Each edition is its own donation:
 - **[Get KiroTux Xmonad on Ko-fi](https://ko-fi.com/s/5ae9f3e0fb)**: another Christmas present
 - **[Get KiroTux Cinnamon on Ko-fi](https://ko-fi.com/s/1c4480bbdb)**
 - **[Get KiroTux Plasma on Ko-fi](https://ko-fi.com/s/db64dcc422)**
+- **[Get KiroTux GNOME on Ko-fi](https://ko-fi.com/s/45fba30fec)**
 
 ## Verify the download
 

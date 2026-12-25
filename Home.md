@@ -4,7 +4,7 @@ KiroTux is built on [Kiro](https://kiroproject.be): ready-made ISOs you get with
 straight into a tuned desktop, installs it with its own installer, and comes with a premium settings app built for
 that desktop.
 
-Twenty editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
+Twenty-one editions so far: **KiroTux Hyprland DMS** (Hyprland with DankMaterialShell), **KiroTux Niri DMS** (Niri with
 DankMaterialShell), **KiroTux Hyprland Noctalia** (Hyprland with Noctalia), **KiroTux Niri Noctalia** (Niri with
 Noctalia), **KiroTux Wayfire** (Wayfire with its 3D effects and waybar), **KiroTux Hyprland Impasto** (Hyprland
 with the impasto shell), **KiroTux Hyprland Caelestia** (Hyprland with the Caelestia shell), **KiroTux XFCE**
@@ -18,10 +18,11 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 **KiroTux Dusk** (the dwm fork you set up in one text file, with 230 looks, another Christmas present),
 **KiroTux Herbstluftwm** (cut your screen into frames yourself, with 230 looks, another Christmas present),
 **KiroTux Xmonad** (the tiling window manager that arranges your windows for you, with 230 looks, another Christmas present),
-**KiroTux Cinnamon** (pure Cinnamon, on Arch, with Cinnamon's own apps and 230 looks) and
-**KiroTux Plasma** (KDE Plasma, on Arch, with KDE's own apps, desktop effects and 230 looks).
+**KiroTux Cinnamon** (pure Cinnamon, on Arch, with Cinnamon's own apps and 230 looks),
+**KiroTux Plasma** (KDE Plasma, on Arch, with KDE's own apps, desktop effects and 230 looks) and
+**KiroTux GNOME** (GNOME, the way you like it, on Arch, with six desktop layouts and 230 looks).
 
-> **Current releases:** **KiroTux Plasma v26.12.24**, the newest edition, **KiroTux awesome**, **KiroTux Bspwm**, **KiroTux Chadwm**, **KiroTux Dusk**, **KiroTux Herbstluftwm**, **KiroTux i3**, **KiroTux Leftwm** and **KiroTux Xmonad** at v26.12.23
+> **Current releases:** **KiroTux GNOME v26.12.25**, the newest edition, **KiroTux Plasma v26.12.24**, **KiroTux awesome**, **KiroTux Bspwm**, **KiroTux Chadwm**, **KiroTux Dusk**, **KiroTux Herbstluftwm**, **KiroTux i3**, **KiroTux Leftwm** and **KiroTux Xmonad** at v26.12.23
 > (December 24, 2026), **KiroTux Cinnamon v26.12.23**, **KiroTux Ohmychadwm v26.12.23** and **KiroTux XFCE v26.12.23** (December 23, 2026), **KiroTux Qtile v26.12.24**, **KiroTux Hyprland DMS v26.12.24**, **KiroTux Hyprland Noctalia v26.12.24**, **KiroTux Niri DMS v26.12.24**, **KiroTux Wayfire v26.12.24**, **KiroTux Hyprland Caelestia v26.12.24**, **KiroTux Hyprland Impasto v26.12.24** and
 > **KiroTux Niri Noctalia v26.12.24** (December 24, 2026). See [Release Notes](Release-Notes) for
 > what is in them and [Donate and Download](Donate-and-Download) to get it.
@@ -47,6 +48,7 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 - [Hyprland Noctalia](Edition-Hyprland-Noctalia) · [keys](Keybindings-Hyprland-Noctalia)
 - [Niri DMS](Edition-Niri-DMS) · [keys](Keybindings-Niri-DMS)
 - [Niri Noctalia](Edition-Niri-Noctalia) · [keys](Keybindings-Niri-Noctalia)
+- [GNOME](Edition-GNOME) · [keys](Keybindings-GNOME)
 - [Plasma](Edition-Plasma) · [keys](Keybindings-Plasma)
 - [Wayfire](Edition-Wayfire) · [keys](Keybindings-Wayfire)
 

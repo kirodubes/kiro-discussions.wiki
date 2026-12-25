@@ -4,7 +4,7 @@ These are the keybindings KiroTux adds to GNOME, followed by GNOME's own. Super 
 [Keybindings: Hyprland DMS](Keybindings), [Keybindings: Plasma](Keybindings-Plasma) and the other
 Keybindings pages in the sidebar.
 On the desktop, press **Super + Ctrl + S** to show this list.
-The Keys page of KiroTux GNOME Premium (**Ctrl + Alt + H**) lists every GNOME shortcut, with a search box.
+The Keys page of the [Premium Settings App](Premium-Settings-App#kirotux-gnome-premium) lists every GNOME shortcut, with a search box.
 
 KiroTux GNOME has no screen lock: GNOME can only lock the screen with its own login screen (GDM), and KiroTux uses SDDM.
 

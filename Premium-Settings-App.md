@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), KiroTux Cinnamon Premium in KiroTux Cinnamon (see [KiroTux Cinnamon Premium](#kirotux-cinnamon-premium) below), KiroTux Plasma Premium in KiroTux Plasma (see [KiroTux Plasma Premium](#kirotux-plasma-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Hyprland, Niri and Wayfire apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), KiroTux Cinnamon Premium in KiroTux Cinnamon (see [KiroTux Cinnamon Premium](#kirotux-cinnamon-premium) below), KiroTux Plasma Premium in KiroTux Plasma (see [KiroTux Plasma Premium](#kirotux-plasma-premium) below), KiroTux GNOME Premium in KiroTux GNOME (see [KiroTux GNOME Premium](#kirotux-gnome-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Hyprland, Niri and Wayfire apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -336,6 +336,34 @@ KiroTux Cinnamon has its own app, built for Cinnamon: **230 looks**, each a whol
 | ![Cinnamon settings — Cinnamon](images/premium/2026-12/cinnamon/cinnamon-settings.png) | ![Update and News — Cinnamon](images/premium/2026-12/cinnamon/update-news.png) |
 
 The Themes and Seasons pages are in the [Gallery](Gallery#cinnamon).
+
+## KiroTux GNOME Premium
+
+KiroTux GNOME has its own app, built for GNOME: **230 looks**, each a whole look in one click. It opens on a Welcome page
+the first time you open it. Its pages:
+
+- **Themes:** 50 ready-made looks for every day, and **Look from a picture**, which builds a matching look around any picture. Mix looks and save your own.
+- **Seasons:** 180 more looks for nine occasions through the year, each on its own painting.
+- **Look:** theme, icons, cursor, font and GNOME's accent colour one by one, and a light look by day and a dark one by night.
+- **Layouts:** a dock below, on the left or on the right, a taskbar with a start menu, only the top bar, or pure GNOME; and Focus mode.
+- **Extensions:** a switch for every GNOME extension on your computer.
+- **Windows:** title bar buttons, animations and workspaces.
+- **Wallpaper:** Kiro Atelier, KiroTux and Kiro wallpapers or Variety.
+- **Keys** (every GNOME shortcut, searchable), **Keyboard**, **Mouse & touchpad**, **GNOME settings**, **Update & News** and **Status**, in 14 languages.
+
+| Layouts | Extensions |
+|---|---|
+| ![Layouts — GNOME](images/premium/2026-12/gnome/layouts.png) | ![Extensions — GNOME](images/premium/2026-12/gnome/extensions.png) |
+
+| Look | Windows |
+|---|---|
+| ![Look — GNOME](images/premium/2026-12/gnome/look.png) | ![Windows — GNOME](images/premium/2026-12/gnome/windows.png) |
+
+| Wallpaper | Keys |
+|---|---|
+| ![Wallpaper — GNOME](images/premium/2026-12/gnome/wallpaper.png) | ![Keys — GNOME](images/premium/2026-12/gnome/keys.png) |
+
+The Themes page is in the [Gallery](Gallery#gnome).
 
 ## KiroTux Plasma Premium
 
