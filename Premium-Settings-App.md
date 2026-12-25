@@ -25,13 +25,34 @@ panels too, so everything is light or dark together.
 
 ## Themes
 
-Whole looks painted with [Kiro Atelier](Kiro-Atelier). One click changes the whole desktop: wallpaper, colours, light or dark,
+**242 ready-made looks**, each on its own [Kiro Atelier](Kiro-Atelier) painting: 62 for every day on this page and 180 on the
+[Seasons](#seasons) page. One click changes the whole desktop: wallpaper, colours, light or dark,
 icons, cursor, windows, Qt apps and the login screen, not only the wallpaper. Your keyboard, screens and apps stay as
 they are, and **Back to my previous look** undoes it.
 
-| Hyprland | Niri |
+- **See it first:** every look has a picture of a real desktop, with a large preview. Search by name, or show only the
+  dark or the light ones.
+- **The bar and the dock:** on Hyprland DMS and Niri DMS a look also changes the bar and the dock. On Niri Noctalia and
+  Wayfire your bar keeps its layout; on Wayfire it takes its colours from the painting.
+- **Icons and cursors on demand:** when a look needs something you don't have yet, the app shows what it downloads and how
+  big it is, and asks before it starts. Cancel, and nothing changes.
+
+| Hyprland: Teal Quill | Niri: Moon Cat |
 |---|---|
-| ![Themes — Hyprland](images/premium/2026-11/hyprland-dms/themes.png) | ![Themes — Niri](images/premium/2026-11/niri-dms/themes.png) |
+| ![The Teal Quill look on Hyprland DMS](images/premium/2026-12/wayland/hyprland-teal-quill.jpg) | ![The Moon Cat look on Niri DMS](images/premium/2026-12/wayland/niri-moon-cat.jpg) |
+
+These looks came with Kirotux Hyprland Premium 26.12-09, Kirotux Niri Premium 26.12-07 and Kirotux Wayfire Premium 26.12-06.
+An older version? See [Updating](Updating).
+
+## Seasons
+
+180 looks for nine occasions through the year, 20 for each: winter, Christmas, Carnival, Valentine's Day, spring, Easter,
+summer, autumn and Halloween. The page shows the occasions that are on now, and the rest under **Coming**. You get a
+notification in the last days of an occasion: save the look you like and it stays yours.
+
+| Hyprland: Frozen Canal (winter) | Niri: Cyan Hollow (Halloween) |
+|---|---|
+| ![The Frozen Canal look on Hyprland DMS](images/premium/2026-12/wayland/hyprland-winter-frozen-canal.jpg) | ![The Cyan Hollow look on Niri DMS](images/premium/2026-12/wayland/niri-halloween-cyan-hollow.jpg) |
 
 ## Presets
 
@@ -189,7 +210,13 @@ What the app detected: the edition, its config file and the shell.
 KiroTux Wayfire has its own app with the same pages, made for Wayfire. **Light or Dark** on the Look page also
 recolours waybar, the notifications and Alacritty from your wallpaper. The **Windows** page sets borders, gaps,
 blur and the open/close animations; wobbly windows, the cube and expo stay on, they are this edition's signature.
-**App placement** chooses on which screen an app opens.
+**App placement** chooses on which screen an app opens. It has the same 242 looks on the **Themes** and **Seasons** pages; the bar and
+the window borders take their colours from the painting, and the clock, the volume and the workspace numbers stay easy to
+read on light looks too.
+
+| Ringed Planet | Cloud Plain (spring) |
+|---|---|
+| ![The Ringed Planet look on Wayfire](images/premium/2026-12/wayland/wayfire-ringed-planet.jpg) | ![The Cloud Plain look on Wayfire](images/premium/2026-12/wayland/wayfire-spring-cloud-plain.jpg) |
 
 | Look | Windows |
 |---|---|
