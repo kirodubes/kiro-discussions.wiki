@@ -88,7 +88,6 @@ Newest first. The same list for every edition: [Release Notes](Release-Notes).
   during the install.
 - **A faster live start:** without an NVIDIA card you no longer wait up to 30 seconds.
 - **The logout screen with more than one screen:** all screens go dark now, and you choose which one gets the buttons.
-- **A new news page:** a picture with every item, and filters for the topics you like.
 - **Fresh software:** the newest Linux kernels, the December firmware and the latest Arch updates.
 
 Tested with a live start in a virtual machine. The installer is the same on every edition, and got full installs on other KiroTux editions.
