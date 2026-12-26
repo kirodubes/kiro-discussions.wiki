@@ -81,6 +81,18 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v27.01.01 — December 26, 2026
+**Why a new ISO:** The installer shows you what you are getting, and everything on the ISO is up to date. Already installed? No need to reinstall: update as usual. This ISO is for new installs.
+
+- **A new installer slideshow** with real pictures, and a **Discover** button that shows everything on board, before or
+  during the install.
+- **A faster live start:** without an NVIDIA card you no longer wait up to 30 seconds.
+- **The logout screen with more than one screen:** all screens go dark now, and you choose which one gets the buttons.
+- **A new news page:** a picture with every item, and filters for the topics you like.
+- **Fresh software:** the newest Linux kernels, the December firmware and the latest Arch updates.
+
+Tested with a live start in a virtual machine. The installer is the same on every edition, and got full installs on other KiroTux editions.
+
 ### v26.12.25 — December 25, 2026
 The first KiroTux GNOME release, the twenty-first KiroTux edition.
 
