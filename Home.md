@@ -23,9 +23,7 @@ present), **KiroTux i3** (the i3 tiling window manager with 230 looks, another C
 **KiroTux GNOME** (GNOME, the way you like it, on Arch, with six desktop layouts and 230 looks) and
 **KiroTux MATE** (MATE, the way you like it, on Arch, with nine layouts and 230 looks).
 
-> **Current releases:** **KiroTux XFCE**, **KiroTux Plasma** and **KiroTux GNOME** at v27.01.01 (December 26, 2026), **KiroTux MATE v26.12.25**, the newest edition, **KiroTux awesome**, **KiroTux Bspwm**, **KiroTux Chadwm**, **KiroTux Dusk**, **KiroTux Herbstluftwm**, **KiroTux i3**, **KiroTux Leftwm** and **KiroTux Xmonad** at v26.12.23
-> (December 24, 2026), **KiroTux Cinnamon v26.12.23** and **KiroTux Ohmychadwm v26.12.23** (December 23, 2026), **KiroTux Qtile v26.12.24**, **KiroTux Hyprland DMS v26.12.24**, **KiroTux Hyprland Noctalia v26.12.24**, **KiroTux Niri DMS v26.12.24**, **KiroTux Wayfire v26.12.24**, **KiroTux Hyprland Caelestia v26.12.24**, **KiroTux Hyprland Impasto v26.12.24** and
-> **KiroTux Niri Noctalia v26.12.24** (December 24, 2026). See [Release Notes](Release-Notes) for
+> **Current KiroTux releases:** **GNOME**, **Hyprland DMS**, **Plasma** and **XFCE** at v27.01.01; **MATE** at v26.12.25; **Hyprland Caelestia**, **Hyprland Impasto**, **Hyprland Noctalia**, **Niri DMS**, **Niri Noctalia**, **Qtile** and **Wayfire** at v26.12.24; **Awesome**, **Bspwm**, **Chadwm**, **Cinnamon**, **Dusk**, **Herbstluftwm**, **i3**, **Leftwm**, **Ohmychadwm** and **Xmonad** at v26.12.23. See [Release Notes](Release-Notes) for
 > what is in them and [Donate and Download](Donate-and-Download) to get it.
 
 **Watch the launch video:** [KIROTUX 001: Meet KiroTux](https://www.youtube.com/watch?v=-Cb_iqy3rZg)
