@@ -10,6 +10,8 @@ More screenshots in the [Gallery](Gallery#mate).
 
 **[Get KiroTux MATE on Ko-fi](https://ko-fi.com/s/9c97ee6952)**
 
+**Video:** [Install KiroTux MATE and a tour of the premium app](https://youtu.be/P6zLoNlhxD8) (13:38)
+
 ## Dark and light
 
 | | |
