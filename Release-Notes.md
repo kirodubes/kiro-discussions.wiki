@@ -4,6 +4,7 @@ Every KiroTux ISO release, newest first. The full notes are on each edition's pa
 
 | Date | Version | Edition | Why a new ISO |
 |---|---|---|---|
+| December 26, 2026 | v27.01.01 | [Awesome](Edition-Awesome#v270101--december-26-2026) | Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. For new installs; already installed systems update as usual. |
 | December 26, 2026 | v27.01.01 | [Xmonad](Edition-Xmonad#v270101--december-26-2026) | Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. For new installs; already installed systems update as usual. |
 | December 26, 2026 | v27.01.01 | [Leftwm](Edition-Leftwm#v270101--december-26-2026) | Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. For new installs; already installed systems update as usual. |
 | December 26, 2026 | v27.01.01 | [Herbstluftwm](Edition-Herbstluftwm#v270101--december-26-2026) | Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. For new installs; already installed systems update as usual. |
