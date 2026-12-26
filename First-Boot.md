@@ -1,6 +1,6 @@
 # First Boot
 
-Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm, Xmonad, Cinnamon, Plasma or GNOME.
+Log in on the KiroTux login screen. You land in your edition's desktop: Hyprland or Niri with DankMaterialShell or Noctalia, Wayfire with waybar, XFCE, awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm, Xmonad, Cinnamon, Plasma, GNOME or MATE.
 
 ## The first five keys to know
 

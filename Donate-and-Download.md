@@ -28,6 +28,7 @@ Each edition is its own donation:
 - **[Get KiroTux Cinnamon on Ko-fi](https://ko-fi.com/s/1c4480bbdb)**
 - **[Get KiroTux Plasma on Ko-fi](https://ko-fi.com/s/db64dcc422)**
 - **[Get KiroTux GNOME on Ko-fi](https://ko-fi.com/s/45fba30fec)**
+- **[Get KiroTux MATE on Ko-fi](https://ko-fi.com/s/9c97ee6952)**
 
 ## Verify the download
 

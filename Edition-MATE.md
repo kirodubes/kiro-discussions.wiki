@@ -1,14 +1,14 @@
 # Edition: MATE
 
-> **Coming soon.** KiroTux MATE is in its last tests. The donation link comes here as soon as the ISO is ready.
-
 **[MATE](https://wiki.archlinux.org/title/MATE)** is a full desktop: a bar, a menu, windows you move and resize yourself,
 and its own apps for everyday work. KiroTux MATE is **MATE, the way you like it, on Arch**, built on Kiro, with its own
 premium settings app: **230 looks**, each one click away. It runs on X11.
 
 ![KiroTux MATE: Caja, the terminal and the menu](images/desktop/mate.webp)
 
-More pictures on the [KiroTux MATE page](https://kiroproject.be/kirotux-mate.html).
+More screenshots in the [Gallery](Gallery#mate).
+
+**[Get KiroTux MATE on Ko-fi](https://ko-fi.com/s/9c97ee6952)**
 
 ## Dark and light
 
@@ -26,7 +26,7 @@ More pictures on the [KiroTux MATE page](https://kiroproject.be/kirotux-mate.htm
 - **Variety** for the wallpaper: Alt + N (next), Alt + P (previous), Alt + F (favorite), Alt + T (trash);
   [Kiro Atelier](Kiro-Atelier) paintings come with it
 - **Logout menu** (Super + X) and the lock screen (Ctrl + Alt + L)
-- **Premium settings app** (Ctrl + Alt + H)
+- **Premium settings app** (Ctrl + Alt + H), see [Premium Settings App](Premium-Settings-App#kirotux-mate-premium)
 
 ## KiroTux MATE Premium
 
@@ -49,6 +49,11 @@ Super + Shift + Return Caja.
 
 Press **Super + Ctrl + S** for the searchable list of all keys. All keys are on [Keybindings: MATE](Keybindings-MATE).
 
+## Install less
+
+On the installer's **Extras** page the apps sit in groups, all ticked. Untick **MATE apps**, or press **Customize…** and untick
+single ones, and the installer leaves them out.
+
 ## Upstream projects
 
 KiroTux packages and configures these projects; their own docs go deeper.
@@ -57,4 +62,15 @@ KiroTux packages and configures these projects; their own docs go deeper.
 
 ## Releases
 
-The first release follows soon. The same list for every edition: [Release Notes](Release-Notes).
+Newest first. The same list for every edition: [Release Notes](Release-Notes).
+
+### v26.12.25 — December 26, 2026
+The first KiroTux MATE release, the twenty-second KiroTux edition.
+
+- **MATE, the way you like it, on Arch:** MATE 1.28 with its own apps, on its own 6.7 GB ISO, UEFI and BIOS.
+- **KiroTux MATE Premium** (Ctrl + Alt + H): 230 looks, Look from a picture, nine layouts for your bars and dock, Focus mode,
+  wallpaper and every MATE shortcut, in 14 languages.
+- **The installer:** GRUB, systemd-boot or Limine; ext4, btrfs or xfs, encrypted or not. The **Extras** page lets you untick
+  MATE's apps or single apps; no internet needed.
+- **Tested** on desktops with NVIDIA graphics (three screens) and Intel graphics, on a laptop with Intel and AMD graphics, and in virtual machines with UEFI and BIOS, with real suspend and hibernate.
+- **Get it:** [KiroTux MATE on Ko-fi](https://ko-fi.com/s/9c97ee6952).

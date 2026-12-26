@@ -4,7 +4,7 @@ Screenshots of KiroTux, taken on real hardware. Jump to an edition:
 
 **Wayland:** [GNOME](#gnome) · [Hyprland Caelestia](#hyprland-caelestia) · [Hyprland DMS](#hyprland-dms-dark-and-light) · [Hyprland Impasto](#hyprland-impasto) · [Hyprland Noctalia](#hyprland-noctalia) · [Niri DMS](#niri-dms) · [Niri Noctalia](#niri-noctalia) · [Plasma](#plasma) · [Wayfire](#wayfire)
 
-**X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Cinnamon](#cinnamon) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce) · [Xmonad](#xmonad)
+**X11:** [Awesome](#awesome) · [Bspwm](#bspwm) · [Chadwm](#chadwm) · [Cinnamon](#cinnamon) · [Dusk](#dusk) · [Herbstluftwm](#herbstluftwm) · [i3](#i3) · [Leftwm](#leftwm) · [MATE](#mate) · [Ohmychadwm](#ohmychadwm) · [Qtile](#qtile) · [XFCE](#xfce) · [Xmonad](#xmonad)
 
 ## Hyprland Caelestia
 
@@ -353,6 +353,25 @@ screen, and 230 looks that colour the bars and the window borders in one click. 
 | A light look: pick the picture of your lock screen | leftwm.org and Thunar, one above the other |
 | ![Thunar, the Qt settings and a calendar side by side](images/gallery/129-leftwm-light-thunar-qt-settings-calendar.jpg) | ![The key sheet on Leftwm, searched for tag keys, over a winter painting](images/gallery/130-leftwm-light-keybindings.jpg) |
 | Main and horizontal stack: Thunar, the Qt settings and a calendar | Super + Ctrl + S: every key, searchable |
+
+## MATE
+
+MATE with KiroTux MATE Premium: MATE, the way you like it, on Arch, with 230 looks in one click. See [Edition: MATE](Edition-MATE).
+
+| | |
+|---|---|
+| ![A dark look: Caja, the terminal and the ArchLinux Tweak Tool](images/gallery/219-mate-dark-tweak-tool.jpg) | ![A light look: Eye of MATE, Caja and the terminal, with the bar on the left](images/gallery/220-mate-light-bar-left.jpg) |
+| A dark look: Caja, the terminal and the ArchLinux Tweak Tool | A light look: Eye of MATE, Caja and the terminal, with the bar on the left |
+| ![A dark look: the Gaming Tweak Tool, Caja and the terminal, with the bar on the right](images/gallery/221-mate-dark-bar-right.jpg) | ![A light look: Caja, the terminal and the Fastfetch Tweak Tool](images/gallery/222-mate-light-fastfetch.jpg) |
+| A dark look: the Gaming Tweak Tool, Caja and the terminal, with the bar on the right | A light look: Caja, the terminal and the Fastfetch Tweak Tool |
+| ![A dark look: the Alacritty Tweak Tool, Caja and the terminal, with a narrow bar on the left](images/gallery/223-mate-dark-narrow-bar.jpg) | ![A light look: Kiro Keybindings, Caja and the terminal](images/gallery/224-mate-light-keybindings.jpg) |
+| A dark look: the Alacritty Tweak Tool, Caja and the terminal, with a narrow bar on the left | A light look: Kiro Keybindings, Caja and the terminal |
+| ![A dark look: the Kiro ISO Builder, Caja and the terminal](images/gallery/225-mate-dark-iso-builder.jpg) | ![A light look: the ArchLinux Logout settings, Caja and the terminal](images/gallery/226-mate-light-logout.jpg) |
+| A dark look: the Kiro ISO Builder, Caja and the terminal | A light look: the ArchLinux Logout settings, Caja and the terminal |
+| ![A dark look: the Fish Tweak Tool, Caja and the terminal](images/gallery/227-mate-dark-fish.jpg) | ![A light look: KiroTux Drive, Caja and the terminal](images/gallery/228-mate-light-drive.jpg) |
+| A dark look: the Fish Tweak Tool, Caja and the terminal | A light look: KiroTux Drive, Caja and the terminal |
+| ![The Themes page of KiroTux MATE Premium](images/gallery/229-mate-premium-themes.jpg) | ![KiroTux MATE: Caja, the terminal and the menu](images/gallery/230-mate-caja-terminal-menu.jpg) |
+| The Themes page of KiroTux MATE Premium | KiroTux MATE: Caja, the terminal and the menu |
 
 ## Ohmychadwm
 

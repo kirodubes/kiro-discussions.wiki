@@ -26,7 +26,7 @@ sudo pacman -U kirotux-hyprland-premium-26.10-16-any.pkg.tar.zst
 ```
 
 Use the real file name; for Niri it starts with `kirotux-niri-premium-`, for Wayfire with `kirotux-wayfire-premium-`,
-for XFCE with `kirotux-xfce-premium-`, for Cinnamon with `kirotux-cinnamon-premium-`, for Plasma with `kirotux-plasma-premium-`, for GNOME with `kirotux-gnome-premium-`, for awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad with `kiro-twm-tweak-tool-premium-`.
+for XFCE with `kirotux-xfce-premium-`, for Cinnamon with `kirotux-cinnamon-premium-`, for Plasma with `kirotux-plasma-premium-`, for GNOME with `kirotux-gnome-premium-`, for MATE with `kirotux-mate-premium-`, for awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad with `kiro-twm-tweak-tool-premium-`.
 
 Your own settings stay as they are; restart the app (Ctrl + Alt + H) to use the new version.
 

@@ -3,7 +3,7 @@
 Every KiroTux edition ships its own settings app. You set up the desktop without editing config files.
 It opens with **Ctrl+Alt+H**: Kirotux Hyprland Premium in KiroTux Hyprland DMS, KiroTux Hyprland Noctalia, KiroTux Hyprland Impasto and KiroTux Hyprland Caelestia,
 Kirotux Niri Premium in KiroTux Niri DMS and KiroTux Niri Noctalia, Kirotux Wayfire Premium in KiroTux Wayfire, and
-KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), KiroTux Cinnamon Premium in KiroTux Cinnamon (see [KiroTux Cinnamon Premium](#kirotux-cinnamon-premium) below), KiroTux Plasma Premium in KiroTux Plasma (see [KiroTux Plasma Premium](#kirotux-plasma-premium) below), KiroTux GNOME Premium in KiroTux GNOME (see [KiroTux GNOME Premium](#kirotux-gnome-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Hyprland, Niri and Wayfire apps
+KiroTux XFCE Premium in KiroTux XFCE (see [KiroTux XFCE Premium](#kirotux-xfce-premium) below), KiroTux Cinnamon Premium in KiroTux Cinnamon (see [KiroTux Cinnamon Premium](#kirotux-cinnamon-premium) below), KiroTux Plasma Premium in KiroTux Plasma (see [KiroTux Plasma Premium](#kirotux-plasma-premium) below), KiroTux GNOME Premium in KiroTux GNOME (see [KiroTux GNOME Premium](#kirotux-gnome-premium) below), KiroTux MATE Premium in KiroTux MATE (see [KiroTux MATE Premium](#kirotux-mate-premium) below), and the X11 tiling editions (awesome, Bspwm, Qtile, i3, Leftwm, Ohmychadwm, Chadwm, Dusk, Herbstluftwm and Xmonad) all have a premium settings app, Kiro TWM Tweak Tool Premium (see [Kiro TWM Tweak Tool Premium](#kiro-twm-tweak-tool-premium) below). The Hyprland, Niri and Wayfire apps
 have the same pages; the Niri app shows only what Niri supports (no blur). In Wayfire, Light or Dark also recolours
 waybar, the notifications and Alacritty (see [Kirotux Wayfire Premium](#kirotux-wayfire-premium) below), and the
 Windows page sets borders, gaps, blur and the open/close animations. The screenshots below are from the DMS editions;
@@ -364,6 +364,34 @@ the first time you open it. Its pages:
 | ![Wallpaper — GNOME](images/premium/2026-12/gnome/wallpaper.png) | ![Keys — GNOME](images/premium/2026-12/gnome/keys.png) |
 
 The Themes page is in the [Gallery](Gallery#gnome).
+
+## KiroTux MATE Premium
+
+KiroTux MATE has its own app, built for MATE: **230 looks**, each a whole look in one click. It opens on a Welcome page
+the first time you open it. Its pages:
+
+- **Themes:** 50 ready-made looks for every day, and **Look from a picture**, which builds a matching look around any picture. Save your own looks.
+- **Seasons:** 180 more looks for nine occasions through the year, each on its own painting.
+- **Look:** theme, window borders, icons, cursor and font one by one, and a light look by day and a dark one by night.
+- **Panel & dock:** nine layouts (Kiro's own, a taskbar, MATE's classic two bars, a top bar for a dock, a minimal one, and a bar on the left or
+  right, narrow or wide), the dock, and Focus mode.
+- **Windows:** title bar buttons, shadows and snapping.
+- **Wallpaper:** Kiro Atelier, KiroTux and Kiro wallpapers or Variety.
+- **Mouse & touchpad**, **Keyboard**, **Keys** (every MATE shortcut, searchable), **MATE settings** and **Update & News**, in 14 languages.
+
+| Panel & dock | Seasons |
+|---|---|
+| ![Panel & dock — MATE](images/premium/2026-12/mate/panel.png) | ![Seasons — MATE](images/premium/2026-12/mate/seasons.png) |
+
+| Look | Windows |
+|---|---|
+| ![Look — MATE](images/premium/2026-12/mate/look.png) | ![Windows — MATE](images/premium/2026-12/mate/windows.png) |
+
+| Wallpaper | Keys |
+|---|---|
+| ![Wallpaper — MATE](images/premium/2026-12/mate/wallpaper.png) | ![Keys — MATE](images/premium/2026-12/mate/keys.png) |
+
+The Themes page is in the [Gallery](Gallery#mate).
 
 ## KiroTux Plasma Premium
 
