@@ -4,6 +4,9 @@ Every KiroTux ISO release, newest first. The full notes are on each edition's pa
 
 | Date | Version | Edition | Why a new ISO |
 |---|---|---|---|
+| December 26, 2026 | v27.01.01 | [Herbstluftwm](Edition-Herbstluftwm#v270101--december-26-2026) | Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. For new installs; already installed systems update as usual. |
+| December 26, 2026 | v27.01.01 | [Dusk](Edition-Dusk#v270101--december-26-2026) | Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. For new installs; already installed systems update as usual. |
+| December 26, 2026 | v27.01.01 | [Chadwm](Edition-Chadwm#v270101--december-26-2026) | Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. For new installs; already installed systems update as usual. |
 | December 26, 2026 | v27.01.01 | [Niri Noctalia](Edition-Niri-Noctalia#v270101--december-26-2026) | The installer shows you what you are getting, and everything on the ISO is up to date. For new installs; already installed systems update as usual. |
 | December 26, 2026 | v27.01.01 | [Niri DMS](Edition-Niri-DMS#v270101--december-26-2026) | The installer shows you what you are getting, and everything on the ISO is up to date. For new installs; already installed systems update as usual. |
 | December 26, 2026 | v27.01.01 | [Hyprland Caelestia](Edition-Hyprland-Caelestia#v270101--december-26-2026) | The installer shows you what you are getting, and everything on the ISO is up to date. For new installs; already installed systems update as usual. |

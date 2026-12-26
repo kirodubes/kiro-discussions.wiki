@@ -97,6 +97,22 @@ developers.
 
 Newest first. The same list for every edition: [Release Notes](Release-Notes).
 
+### v27.01.01 — December 26, 2026
+**Why a new ISO:** Some laptops with two graphics chips got a black screen instead of a desktop. This ISO fixes that, and the installer shows you what you are getting. Already installed? No need to reinstall: update as usual. This ISO is for new installs.
+
+- **No more black screen on laptops with two graphics chips.** The new X.Org crashes when the second chip has no screen
+  connected to it. The system sees that at start-up and avoids it, on the live ISO and after install.
+- **A new installer slideshow** with real pictures, and a **Discover** button that shows everything on board, before or
+  during the install.
+- **Gaming Tweak Tool is on board:** it sets up Steam and the right drivers for your graphics card, with 57 games one click
+  away. You don't play? Untick it on the Extras page.
+- **A faster live start:** without an NVIDIA card you no longer wait up to 30 seconds.
+- **The logout screen with more than one screen:** all screens go dark now, and you choose which one gets the buttons.
+- **A new news page:** a picture with every item, and filters for the topics you like.
+- **Fresh software:** the newest Linux kernels, the December firmware and the latest Arch updates.
+
+Tested with a live start in a virtual machine. The installer is the same on every edition, and got full installs on other KiroTux editions.
+
 ### v26.12.23 — December 24, 2026
 **Why a new ISO:** a safer installer. Already installed? No need to reinstall: your apps and the premium app keep
 updating as usual. This ISO is for new installs.
